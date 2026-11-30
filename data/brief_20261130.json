@@ -1,56 +1,352 @@
 {
-  "generated_at": "2026-11-30T08:45:30.469437",
+  "generated_at": "2026-11-30T22:34:55.535813",
   "stats": {
-    "total_tweets": 78,
-    "kol_tweets": 78,
-    "unique_authors": 24,
-    "kol_count": 24,
-    "total_likes": 23904,
-    "total_reposts": 6407,
-    "total_replies": 1482,
-    "total_views": 3032648,
-    "unique_assets": 15,
-    "unique_themes": 11
+    "total_tweets": 542,
+    "kol_tweets": 317,
+    "unique_authors": 57,
+    "kol_count": 57,
+    "total_likes": 98427,
+    "total_reposts": 20783,
+    "total_replies": 7613,
+    "total_views": 13821087,
+    "unique_assets": 51,
+    "unique_themes": 11,
+    "classified_tweets": 317,
+    "kols_total": 92,
+    "kols_ok": 92
   },
   "overall_market_sentiment": {
-    "consensus_score": 0.2,
-    "opinion_density": 0.321,
-    "kol_consensus": 0.2,
-    "bull_ratio": 0.192,
-    "bear_ratio": 0.128,
-    "neutral_ratio": 0.679,
-    "kol_weighted_sentiment": 0.07,
-    "engagement_weighted_sentiment": -0.02,
-    "bull_count": 15,
-    "bear_count": 10,
-    "neutral_count": 53,
-    "total_count": 78
+    "consensus_score": 0.009,
+    "opinion_density": 0.369,
+    "kol_consensus": 0.009,
+    "bull_ratio": 0.183,
+    "bear_ratio": 0.186,
+    "neutral_ratio": 0.631,
+    "kol_weighted_sentiment": -0.003,
+    "engagement_weighted_sentiment": 0.235,
+    "bull_count": 58,
+    "bear_count": 59,
+    "neutral_count": 200,
+    "total_count": 317
   },
   "top_assets": [
     {
-      "symbol": "ETH",
-      "name": "以太坊",
-      "mention_count": 5,
-      "engagement": 1334,
-      "kol_mentions": 5,
-      "signal_strength": 70.6,
+      "symbol": "NVDA",
+      "name": "英伟达",
+      "mention_count": 23,
+      "engagement": 30394,
+      "kol_mentions": 23,
+      "signal_strength": 99.0,
       "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.4,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.2,
-        "bear_ratio": 0.2,
-        "neutral_ratio": 0.6,
-        "kol_weighted_sentiment": 0.133,
-        "engagement_weighted_sentiment": 0.457,
-        "bull_count": 1,
-        "bear_count": 1,
-        "neutral_count": 3,
-        "total_count": 5
+        "consensus_score": 1.0,
+        "opinion_density": 0.304,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.304,
+        "bear_ratio": 0.0,
+        "neutral_ratio": 0.696,
+        "kol_weighted_sentiment": 0.275,
+        "engagement_weighted_sentiment": 0.598,
+        "bull_count": 7,
+        "bear_count": 0,
+        "neutral_count": 16,
+        "total_count": 23
       },
       "reliability": "可靠",
       "sample_reliable": true,
       "sample_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: Nvidia, $NVDA, is considering replacing its current board members after the Jensen Huang situation, per Semafor.\n\nThe move would reportedly be a \"response to criticism\" about the board's han",
+          "likes": 9331,
+          "url": "https://x.com/KobeissiLetter/status/2127435945951600909",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "Nvidia, $NVDA, now has:\n\n1. Jensen Huang back as CEO and President\n\n2. National security \"assurances\" from the US government\n\n3. Management guiding +75% growth in next year's revenue to ~$750 billion\n",
+          "likes": 5546,
+          "url": "https://x.com/KobeissiLetter/status/2127393458579267996",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: President Trump says Nvidia, $NVDA, will be producing two new chips that will make its Blackwell chip \"look obsolete.\"\n\nTrump also says Jensen Huang must be protected \"like the Babe Ruth of ",
+          "likes": 5310,
+          "url": "https://x.com/KobeissiLetter/status/2127226483097874438",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "$NVDA  — NVIDIA ANNOUNCES MASSIVE 200,000+ GPU AI BUILDOUT IN ISRAEL\n\nNvidia has announced a major AI infrastructure expansion in Israel, partnering with Crusoe, Highrise AI, Nebius ($NBIS) and SDS AI",
+          "likes": 2121,
+          "url": "https://x.com/DeItAone/status/2127448635785072839",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "aleabitoreddit",
+          "author_name": "aleabitoreddit",
+          "content": "I'm all for Jensen's anime revenge arc at $NVDA \n\nNvidia is looking at sweeping changes to the Board of Directors per Semafor https://t.co/ueOp4G9CSJ",
+          "likes": 1290,
+          "url": "https://x.com/aleabitoreddit/status/2127450340866011285",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "BTC",
+      "name": "比特币",
+      "mention_count": 12,
+      "engagement": 1394,
+      "kol_mentions": 12,
+      "signal_strength": 72.6,
+      "consensus": {
+        "consensus_score": 0.5,
+        "opinion_density": 0.667,
+        "kol_consensus": 0.5,
+        "bull_ratio": 0.167,
+        "bear_ratio": 0.5,
+        "neutral_ratio": 0.333,
+        "kol_weighted_sentiment": -0.161,
+        "engagement_weighted_sentiment": -0.21,
+        "bull_count": 2,
+        "bear_count": 6,
+        "neutral_count": 4,
+        "total_count": 12
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "CathieDWood",
+          "author_name": "CathieDWood",
+          "content": "As usual, @cburniske is on the mark: bitcoin is an anti-fragile asset in an open-source ecosystem that now is on to and defending against AI-enabled hackers. Crypto probably is faring much better than",
+          "likes": 621,
+          "url": "https://x.com/CathieDWood/status/2127245083045138920",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "BITCOIN UNDER PRESSURE AS ETF OUTFLOWS HIT $3.4 BILLION\n\nBitcoin ($BTC) ETFs have recorded eight consecutive trading days of net outflows, totaling $3.4 billion over the past two weeks, according to C",
+          "likes": 324,
+          "url": "https://x.com/DeItAone/status/2127443369886355758",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "EricBalchunas",
+          "author_name": "EricBalchunas",
+          "content": "This is an interesting point- that if you invested in bitcoin over any four year period you made money, and one we explored in our book in terms of why for ppl looking to invest should employ a time c",
+          "likes": 125,
+          "url": "https://x.com/EricBalchunas/status/2127396952081875274",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "BITCOIN MAY HAVE ALREADY HIT ITS CYCLE BOTTOM AND COULD REACH $400K BY 2030\n\nHere's what Coinbase $COIN CEO @brian_armstrong said about Bitcoin and the future of the exchange:\n\n- The recent Bitcoin $B",
+          "likes": 84,
+          "url": "https://x.com/StockMKTNewz/status/2127476757406364051",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "JAN VAN ECK THINKS A 🇺🇸 U.S. CREDIT CRISIS IS A REAL RISK AND FAVORS GOLD AND BITCOIN\n\n@JanvanEck3 explains why he thinks interest rates are rising and why he believes investors should prepare for a p",
+          "likes": 33,
+          "url": "https://x.com/StockMKTNewz/status/2127431370024616416",
+          "is_kol": true,
+          "sentiment": "bearish"
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "name": "特斯拉",
+      "mention_count": 12,
+      "engagement": 18022,
+      "kol_mentions": 12,
+      "signal_strength": 72.6,
+      "consensus": {
+        "consensus_score": 0.5,
+        "opinion_density": 0.333,
+        "kol_consensus": 0.5,
+        "bull_ratio": 0.25,
+        "bear_ratio": 0.083,
+        "neutral_ratio": 0.667,
+        "kol_weighted_sentiment": 0.183,
+        "engagement_weighted_sentiment": 0.367,
+        "bull_count": 3,
+        "bear_count": 1,
+        "neutral_count": 8,
+        "total_count": 12
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: Tesla stock, $TSLA, surges over +6% on reports that the company is moving toward an all-stock merger with SpaceX, $SPCX, by as soon as year-end. https://t.co/LUOVj0M3dM",
+          "likes": 6419,
+          "url": "https://x.com/KobeissiLetter/status/2127386290718994748",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "US Technology Stocks From November 2026 Lows:\n\n1. SanDisk, $SNDK: +41%\n2. Nebius, $NBIS: +31%\n3. CoreWeave, $CRWV: +31%\n4. Western Digital, $WDC: +31%\n5. Dell, $DELL: +27%\n6. Micron, $MU: +26%\n7. Seag",
+          "likes": 2195,
+          "url": "https://x.com/KobeissiLetter/status/2127428108407939165",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "CathieDWood",
+          "author_name": "CathieDWood",
+          "content": "Tesla’s business is transforming dramatically: ~6.5 million driverless robotaxi miles with no major incidents and an Optimus humanoid line in Fremont. In our view, Tesla’s Board composition and tenure",
+          "likes": 2065,
+          "url": "https://x.com/CathieDWood/status/2127479801795822044",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "The European Union has confirmed it could vote on the approval of Tesla’s FSD (Supervised), now renamed Tesla Assisted Driving in Europe, on December 15, 2026.\n\nThe EU says it is preparing a draft imp",
+          "likes": 1841,
+          "url": "https://x.com/SawyerMerritt/status/2127422031062802652",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "The Tesla Model Y is closing in on being Europe’s best-selling car overall for 2026.\n\nThe Model Y has passed the VW Golf to take second place in Europe’s 2026 new-car rankings.\n\nRegistrations (Jan thr",
+          "likes": 1516,
+          "url": "https://x.com/SawyerMerritt/status/2127424419266191510",
+          "is_kol": true,
+          "sentiment": "bearish"
+        }
+      ]
+    },
+    {
+      "symbol": "XAU",
+      "name": "黄金",
+      "mention_count": 11,
+      "engagement": 3948,
+      "kol_mentions": 11,
+      "signal_strength": 71.4,
+      "consensus": {
+        "consensus_score": 0.5,
+        "opinion_density": 0.364,
+        "kol_consensus": 0.5,
+        "bull_ratio": 0.091,
+        "bear_ratio": 0.273,
+        "neutral_ratio": 0.636,
+        "kol_weighted_sentiment": -0.145,
+        "engagement_weighted_sentiment": 0.743,
+        "bull_count": 1,
+        "bear_count": 3,
+        "neutral_count": 7,
+        "total_count": 11
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: US stock market futures rise as technology stocks continue to see strong demand from dip buyers:\n\n1. S&amp;P 500: +0.4%\n2. Nasdaq 100: +0.6%\n3. Dow Jones: +0.3%\n4. Silver: +2.0%\n5. Gold: +1.",
+          "likes": 2919,
+          "url": "https://x.com/KobeissiLetter/status/2127184989695451228",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "AI, Quantum computing.... can't hack gold, backed by universal energy.\n\nBut your bank account? Your crypto coins? Your financial institutions?",
+          "likes": 50,
+          "url": "https://x.com/goldseek/status/2127348963028131923",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "JAN VAN ECK THINKS A 🇺🇸 U.S. CREDIT CRISIS IS A REAL RISK AND FAVORS GOLD AND BITCOIN\n\n@JanvanEck3 explains why he thinks interest rates are rising and why he believes investors should prepare for a p",
+          "likes": 33,
+          "url": "https://x.com/StockMKTNewz/status/2127431370024616416",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "🔥 Buy Silver and Gold at spot!",
+          "likes": 21,
+          "url": "https://x.com/goldseek/status/2127474204584898661",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "My view with @MarioNawfal on the end of Saudi Arabia's petrodollar recycling:\n\n“The Saudis actually have a shortage of dollars. They're not lending dollars into the market, they're borrowing dollars a",
+          "likes": 14,
+          "url": "https://x.com/steve_hanke/status/2127493115548160280",
+          "is_kol": true,
+          "sentiment": "bearish"
+        }
+      ]
+    },
+    {
+      "symbol": "ETH",
+      "name": "以太坊",
+      "mention_count": 10,
+      "engagement": 3636,
+      "kol_mentions": 10,
+      "signal_strength": 72.6,
+      "consensus": {
+        "consensus_score": 0.6,
+        "opinion_density": 0.5,
+        "kol_consensus": 0.6,
+        "bull_ratio": 0.1,
+        "bear_ratio": 0.4,
+        "neutral_ratio": 0.5,
+        "kol_weighted_sentiment": -0.233,
+        "engagement_weighted_sentiment": 0.052,
+        "bull_count": 1,
+        "bear_count": 4,
+        "neutral_count": 5,
+        "total_count": 10
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "The European Union has confirmed it could vote on the approval of Tesla’s FSD (Supervised), now renamed Tesla Assisted Driving in Europe, on December 15, 2026.\n\nThe EU says it is preparing a draft imp",
+          "likes": 1841,
+          "url": "https://x.com/SawyerMerritt/status/2127422031062802652",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
         {
           "author": "CathieDWood",
           "author_name": "CathieDWood",
@@ -70,119 +366,48 @@
           "sentiment": "neutral"
         },
         {
-          "author": "steve_hanke",
-          "author_name": "steve_hanke",
-          "content": "Trump said: “There is very little happening right now in Gaza.”\n\nREALLY?\n\nGaza's Health Ministry reports that TWO (2) Palestinians have been killed by Israeli forces in the past 24 hours. https://t.co",
-          "likes": 31,
-          "url": "https://x.com/steve_hanke/status/2127266372044615842",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "jackli727",
-          "author_name": "jackli727",
-          "content": "eth：短线上维持在1730-1600小箱体内震荡筑底，日线开口往上，暂不具备跌破1600的条件。\n\n阻力1700-1730，接近可空；支撑1608，1636以下可多。 https://t.co/5FcvGg42bZ",
-          "likes": 13,
-          "url": "https://x.com/jackli727/status/2127200957423563107",
+          "author": "RayDalio",
+          "author_name": "RayDalio",
+          "content": "A person making suggestions may not have concluded that a mistake will be made--they could just be making doubly sure that the person they’re talking to has taken all the risks into consideration.\n\nAs",
+          "likes": 170,
+          "url": "https://x.com/RayDalio/status/2127438127006359766",
           "is_kol": true,
           "sentiment": "bearish"
         },
         {
-          "author": "BillAckman",
-          "author_name": "BillAckman",
-          "content": "RT @neilsethinew: Goldman's Wilson: \"the 20% compression in forward P/E multiples for the MSCI World is now right up there with the most ex…",
-          "likes": 0,
-          "url": "https://x.com/BillAckman/status/2127218221161787525",
-          "is_kol": true,
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "symbol": "XAU",
-      "name": "黄金",
-      "mention_count": 4,
-      "engagement": 3770,
-      "kol_mentions": 4,
-      "signal_strength": 39.3,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.5,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.25,
-        "bear_ratio": 0.25,
-        "neutral_ratio": 0.5,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.854,
-        "bull_count": 1,
-        "bear_count": 1,
-        "neutral_count": 2,
-        "total_count": 4
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "BREAKING: US stock market futures rise as technology stocks continue to see strong demand from dip buyers:\n\n1. S&amp;P 500: +0.4%\n2. Nasdaq 100: +0.6%\n3. Dow Jones: +0.3%\n4. Silver: +2.0%\n5. Gold: +1.",
-          "likes": 2919,
-          "url": "https://x.com/KobeissiLetter/status/2127184989695451228",
-          "is_kol": true,
-          "sentiment": "bullish"
-        },
-        {
-          "author": "steve_hanke",
-          "author_name": "steve_hanke",
-          "content": "My view with @MoneyLevelsShow on why gold has sold off:\n\n“Everybody wants to get into the dollar, but there aren't that many dollars around. The only way you can get them is to sell gold or silver.” h",
-          "likes": 6,
-          "url": "https://x.com/steve_hanke/status/2127284742131188192",
+          "author": "michaeljburry",
+          "author_name": "michaeljburry",
+          "content": "Bear markets that stick around for a while tend to see the Generals stick around too, seemingly immune as speculative stocks, momentum leaders, the market corpus fall - first in sequence and then all ",
+          "likes": 40,
+          "url": "https://x.com/michaeljburry/status/2127527785702842428",
           "is_kol": true,
           "sentiment": "bearish"
-        },
-        {
-          "author": "BillAckman",
-          "author_name": "BillAckman",
-          "content": "RT @neilsethinew: Goldman's Wilson: \"the 20% compression in forward P/E multiples for the MSCI World is now right up there with the most ex…",
-          "likes": 0,
-          "url": "https://x.com/BillAckman/status/2127218221161787525",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "BillAckman",
-          "author_name": "BillAckman",
-          "content": "RT @ZacGoldsmith: This is the sickness in the west personified. \nWe all abhor child rape. It’s the darkest of all crimes. But because in th…",
-          "likes": 0,
-          "url": "https://x.com/BillAckman/status/2127203324436832646",
-          "is_kol": true,
-          "sentiment": "neutral"
         }
       ]
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "mention_count": 3,
-      "engagement": 6041,
-      "kol_mentions": 3,
-      "signal_strength": 48.2,
+      "mention_count": 8,
+      "engagement": 8426,
+      "kol_mentions": 8,
+      "signal_strength": 55.1,
       "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 0.333,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.333,
-        "neutral_ratio": 0.667,
-        "kol_weighted_sentiment": -0.333,
-        "engagement_weighted_sentiment": -0.005,
-        "bull_count": 0,
+        "consensus_score": 0.0,
+        "opinion_density": 0.25,
+        "kol_consensus": 0.0,
+        "bull_ratio": 0.125,
+        "bear_ratio": 0.125,
+        "neutral_ratio": 0.75,
+        "kol_weighted_sentiment": 0.0,
+        "engagement_weighted_sentiment": 0.008,
+        "bull_count": 1,
         "bear_count": 1,
-        "neutral_count": 2,
-        "total_count": 3
+        "neutral_count": 6,
+        "total_count": 8
       },
-      "reliability": "数据不足",
-      "sample_reliable": false,
+      "reliability": "可靠",
+      "sample_reliable": true,
       "sample_tweets": [
         {
           "author": "KobeissiLetter",
@@ -190,6 +415,15 @@
           "content": "BREAKING: President Trump says Nvidia, $NVDA, will be producing two new chips that will make its Blackwell chip \"look obsolete.\"\n\nTrump also says Jensen Huang must be protected \"like the Babe Ruth of ",
           "likes": 5310,
           "url": "https://x.com/KobeissiLetter/status/2127226483097874438",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "#TurkeyWatch🇹🇷: Following a Cabinet meeting, President Erdoğan addressed the investment fund scandal:\n\n\"Without taking a single step back, we will remove this matter entirely from the nation's agenda.",
+          "likes": 1752,
+          "url": "https://x.com/steve_hanke/status/2127441525340573946",
           "is_kol": true,
           "sentiment": "neutral"
         },
@@ -205,171 +439,30 @@
         {
           "author": "steve_hanke",
           "author_name": "steve_hanke",
-          "content": "My view with @MoneyLevelsShow on why gold has sold off:\n\n“Everybody wants to get into the dollar, but there aren't that many dollars around. The only way you can get them is to sell gold or silver.” h",
-          "likes": 6,
-          "url": "https://x.com/steve_hanke/status/2127284742131188192",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "symbol": "BTC",
-      "name": "比特币",
-      "mention_count": 3,
-      "engagement": 689,
-      "kol_mentions": 3,
-      "signal_strength": 38.2,
-      "consensus": {
-        "consensus_score": 0.333,
-        "opinion_density": 1.0,
-        "kol_consensus": 0.333,
-        "bull_ratio": 0.667,
-        "bear_ratio": 0.333,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": 0.556,
-        "engagement_weighted_sentiment": 0.958,
-        "bull_count": 2,
-        "bear_count": 1,
-        "neutral_count": 0,
-        "total_count": 3
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "CathieDWood",
-          "author_name": "CathieDWood",
-          "content": "As usual, @cburniske is on the mark: bitcoin is an anti-fragile asset in an open-source ecosystem that now is on to and defending against AI-enabled hackers. Crypto probably is faring much better than",
-          "likes": 621,
-          "url": "https://x.com/CathieDWood/status/2127245083045138920",
+          "content": "Yesterday, New Yorkers showed their support for the Palestinians on the International Day of Solidarity with the Palestinian People. https://t.co/m7izLarIAT",
+          "likes": 69,
+          "url": "https://x.com/steve_hanke/status/2127480532254498841",
           "is_kol": true,
           "sentiment": "bullish"
         },
         {
-          "author": "jackli727",
-          "author_name": "jackli727",
-          "content": "若单纯只看周线—45日线这几个大级别指标，btc仍有可能下探5.5-5.2w。因为只看周线以上，目前这个位置（3）就会容易被判断是一个下跌中继，就会走（1）的行情，若如此，那么明年1月都不会有理想的反弹行情。个人不会这么看。我认为现在如果只看周线以上大级别指标并以此判断大方向是无效的，因为当前2日 https://t.co/X2GHuaCSZg",
-          "likes": 12,
-          "url": "https://x.com/jackli727/status/2127269117560492305",
-          "is_kol": true,
-          "sentiment": "bearish"
-        },
-        {
-          "author": "jackli727",
-          "author_name": "jackli727",
-          "content": "btc在62000-58250这个区间震荡筑底，预计3天内变盘，预判往上突破的概率较大。依据：1、周线准备收阳，结束8连阴；2、日线（反抽）上涨动能呈增强趋势。\n\n短线最大阻力62250，这里有效突破就可看65250。 https://t.co/koVdKJ0KSF",
-          "likes": 9,
-          "url": "https://x.com/jackli727/status/2127235627666350350",
-          "is_kol": true,
-          "sentiment": "bullish"
-        }
-      ]
-    },
-    {
-      "symbol": "AMZN",
-      "name": "亚马逊",
-      "mention_count": 3,
-      "engagement": 1091,
-      "kol_mentions": 3,
-      "signal_strength": 33.2,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 3,
-        "total_count": 3
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "TheStalwart",
-          "author_name": "TheStalwart",
-          "content": "Good read from @mattmday on $AMZN's chip ambitions. https://t.co/EToKroDyDn",
-          "likes": 49,
-          "url": "https://x.com/TheStalwart/status/2127185751406227474",
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "New All time highs on our Swing Long Portfolios\n\nThanks to $SPCX $BE $SOXL $LQDA $VKTX \n\nKey difference here is we Cut losers fast , $SOXL we sold in  88s, too loss in 30s, bought back in 20's\n\nWhen y",
+          "likes": 21,
+          "url": "https://x.com/ripster47/status/2127427938769637393",
           "is_kol": true,
           "sentiment": "neutral"
-        },
-        {
-          "author": "JIEDUJUN",
-          "author_name": "JIEDUJUN",
-          "content": "RT @HypeOnHaber: Amazon'un sahibi ve dünyanın en zengin adamı “Jeff Bezos” kızıyla ilgili şunları söylüyor:\n\n“Çalışmak istemiyor ama kartım…",
-          "likes": 0,
-          "url": "https://x.com/JIEDUJUN/status/2127256362229059592",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "charliebilello",
-          "author_name": "charliebilello",
-          "content": "RT @charliebilello: YouTube now accounts for more US television viewing time (14.2%) than Disney, Amazon Prime Video, Peacock and Paramount…",
-          "likes": 0,
-          "url": "https://x.com/charliebilello/status/2127213996251980127",
-          "is_kol": true,
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "symbol": "XAG",
-      "name": "白银",
-      "mention_count": 2,
-      "engagement": 3111,
-      "kol_mentions": 2,
-      "signal_strength": 27.2,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 1.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.5,
-        "bear_ratio": 0.5,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.98,
-        "bull_count": 1,
-        "bear_count": 1,
-        "neutral_count": 0,
-        "total_count": 2
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "BREAKING: US stock market futures rise as technology stocks continue to see strong demand from dip buyers:\n\n1. S&amp;P 500: +0.4%\n2. Nasdaq 100: +0.6%\n3. Dow Jones: +0.3%\n4. Silver: +2.0%\n5. Gold: +1.",
-          "likes": 2919,
-          "url": "https://x.com/KobeissiLetter/status/2127184989695451228",
-          "is_kol": true,
-          "sentiment": "bullish"
-        },
-        {
-          "author": "steve_hanke",
-          "author_name": "steve_hanke",
-          "content": "My view with @MoneyLevelsShow on why gold has sold off:\n\n“Everybody wants to get into the dollar, but there aren't that many dollars around. The only way you can get them is to sell gold or silver.” h",
-          "likes": 6,
-          "url": "https://x.com/steve_hanke/status/2127284742131188192",
-          "is_kol": true,
-          "sentiment": "bearish"
         }
       ]
     },
     {
       "symbol": "IEF",
       "name": "美债7-10年ETF",
-      "mention_count": 2,
-      "engagement": 12,
-      "kol_mentions": 2,
-      "signal_strength": 25.0,
+      "mention_count": 7,
+      "engagement": 2191,
+      "kol_mentions": 7,
+      "signal_strength": 53.8,
       "consensus": {
         "consensus_score": 0.0,
         "opinion_density": 0.0,
@@ -381,12 +474,48 @@
         "engagement_weighted_sentiment": 0.0,
         "bull_count": 0,
         "bear_count": 0,
-        "neutral_count": 2,
-        "total_count": 2
+        "neutral_count": 7,
+        "total_count": 7
       },
-      "reliability": "数据不足",
-      "sample_reliable": false,
+      "reliability": "可靠",
+      "sample_reliable": true,
       "sample_tweets": [
+        {
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "Nvidia's new compliance chief will now report to Jensen Huang, per Reuters.\n\nA week ago, Nvidia said the role would report to a board committee. Two other new roles, a security chief and a national se",
+          "likes": 1109,
+          "url": "https://x.com/unusual_whales/status/2127489340259377528",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "#TurkeyWatch🇹🇷: On Friday, Şaban Sevinç, an editor-in-chief of the Bizim TV online news outlet, was sentenced to 15 months in prison for reports on the investment fund scandal and its links to the AKP",
+          "likes": 565,
+          "url": "https://x.com/steve_hanke/status/2127457632004854163",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "TRUMP TO MEET BOARD OF PEACE OFFICIALS ON GAZA PLAN ON MONDAY -PERSON BRIEFED ON MEETING",
+          "likes": 172,
+          "url": "https://x.com/DeItAone/status/2127429536858181965",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "Iranian National Security Chief Mohsen Rezaei on Iran’s refusal to surrender to U.S. economic warfare:\n\n“Our people are ready to suffer. There is a famous saying in Iranian history dating back to the ",
+          "likes": 27,
+          "url": "https://x.com/steve_hanke/status/2127502678268026994",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
         {
           "author": "SCMPNews",
           "author_name": "SCMPNews",
@@ -395,143 +524,313 @@
           "url": "https://x.com/SCMPNews/status/2127250884245561348",
           "is_kol": true,
           "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "name": "NBIS",
+      "mention_count": 7,
+      "engagement": 5067,
+      "kol_mentions": 7,
+      "signal_strength": 53.8,
+      "consensus": {
+        "consensus_score": 0.0,
+        "opinion_density": 0.286,
+        "kol_consensus": 0.0,
+        "bull_ratio": 0.143,
+        "bear_ratio": 0.143,
+        "neutral_ratio": 0.714,
+        "kol_weighted_sentiment": 0.048,
+        "engagement_weighted_sentiment": 0.425,
+        "bull_count": 1,
+        "bear_count": 1,
+        "neutral_count": 5,
+        "total_count": 7
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "US Technology Stocks From November 2026 Lows:\n\n1. SanDisk, $SNDK: +41%\n2. Nebius, $NBIS: +31%\n3. CoreWeave, $CRWV: +31%\n4. Western Digital, $WDC: +31%\n5. Dell, $DELL: +27%\n6. Micron, $MU: +26%\n7. Seag",
+          "likes": 2195,
+          "url": "https://x.com/KobeissiLetter/status/2127428108407939165",
+          "is_kol": true,
+          "sentiment": "neutral"
         },
         {
-          "author": "LiveSquawk",
-          "author_name": "LiveSquawk",
-          "content": "RT @NikkeiAsia: Bank of Japan chief signals strong chance of December rate hike https://t.co/vFmBZSe9I4",
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "$NVDA  — NVIDIA ANNOUNCES MASSIVE 200,000+ GPU AI BUILDOUT IN ISRAEL\n\nNvidia has announced a major AI infrastructure expansion in Israel, partnering with Crusoe, Highrise AI, Nebius ($NBIS) and SDS AI",
+          "likes": 2121,
+          "url": "https://x.com/DeItAone/status/2127448635785072839",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "LOOKS NEBIUS WANTS TO STAY IN THE NASDAQ 100?\n\nNebius $NBIS stock is up by 9% so far today\n\nNebius needs to find its way back into the 125 largest eligible companies for the NASDAQ 100 by the end of d",
+          "likes": 206,
+          "url": "https://x.com/StockMKTNewz/status/2127447901072724294",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "traderstewie",
+          "author_name": "traderstewie",
+          "content": "$NBIS  Chart Request \n\nThe stock is starting to wedge after a steep decline. Look for upside traction out of these levels. \n\n22% Short interest! \n\nTargets $130 to $150 https://t.co/iGbErnHSLF",
+          "likes": 104,
+          "url": "https://x.com/traderstewie/status/2127494489053003846",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$SPY $QQQ \nChoppy Start\nStuck in range\n\nWe tried some longs but , sitting on hands now for $SPX $ES $NQ $QQQ \n\nBest names were Relative strength like $NBIS $SPCX \n\n10:40 algo next, Need VIX to break 2",
+          "likes": 30,
+          "url": "https://x.com/ripster47/status/2127419209508696120",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "BE",
+      "name": "BE",
+      "mention_count": 5,
+      "engagement": 652,
+      "kol_mentions": 5,
+      "signal_strength": 51.3,
+      "consensus": {
+        "consensus_score": 0.0,
+        "opinion_density": 0.0,
+        "kol_consensus": 0.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "neutral_ratio": 1.0,
+        "kol_weighted_sentiment": 0.0,
+        "engagement_weighted_sentiment": 0.0,
+        "bull_count": 0,
+        "bear_count": 0,
+        "neutral_count": 5,
+        "total_count": 5
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "SPACEX $SPCX TO USE BLOOM ENERGY $BE SYSTEMS AT MASSIVE TEXAS DATA CENTER - Bloomberg https://t.co/CRNUsmaasS",
+          "likes": 534,
+          "url": "https://x.com/StockMKTNewz/status/2127506820113588551",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$BE 🚀🚀\nBE: SPACEX TO USE BLOOM ENERGY SYSTEMS AT MASSIVE TEXAS DATA CENTER\n\nThis is why this name was no.1 Dip buy\n\nHitting 190!! @tenet_research https://t.co/80TzSe8DNf",
+          "likes": 45,
+          "url": "https://x.com/ripster47/status/2127506854141907003",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "New All time highs on our Swing Long Portfolios\n\nThanks to $SPCX $BE $SOXL $LQDA $VKTX \n\nKey difference here is we Cut losers fast , $SOXL we sold in  88s, too loss in 30s, bought back in 20's\n\nWhen y",
+          "likes": 21,
+          "url": "https://x.com/ripster47/status/2127427938769637393",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$SOXL $BE \nSwing looking solid today, we trimmed some at @tenet_research \nMentioned when we added earlier this week \n50% for $SOXL https://t.co/IVzA7Ja15W",
+          "likes": 16,
+          "url": "https://x.com/ripster47/status/2127414569983266990",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "RT @ripster47: $SOXL $BE \nSwing looking solid today, we trimmed some at @tenet_research \nMentioned when we added earlier this week \n50% for…",
           "likes": 0,
-          "url": "https://x.com/LiveSquawk/status/2127241948645961977",
+          "url": "https://x.com/ripster47/status/2127419943452918262",
           "is_kol": true,
           "sentiment": "neutral"
         }
       ]
     },
     {
-      "symbol": "TWST",
-      "name": "TWST",
-      "mention_count": 1,
-      "engagement": 100,
-      "kol_mentions": 1,
-      "signal_strength": 21.1,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 1,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "xiaomustock",
-          "author_name": "xiaomustock",
-          "content": "还有一家生物制药公司 $TWST \nAI可以用海量算力设计大量蛋白质和抗体，但这些设计需要经过真实的合成与实验验证。 $TWST 利用硅芯片技术进行高通量DNA合成，为生物研发提供实体材料。\n细分到高通量、低成本、定制化DNA合成，这公司能排全球前三。 https://t.co/dtok5jm3JT",
-          "likes": 94,
-          "url": "https://x.com/xiaomustock/status/2127277295908098280",
-          "is_kol": true,
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "symbol": "CRL",
-      "name": "CRL",
-      "mention_count": 1,
-      "engagement": 345,
-      "kol_mentions": 1,
-      "signal_strength": 21.1,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 1,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "xiaomustock",
-          "author_name": "xiaomustock",
-          "content": "明年的大机会可能在ai制药，机器人，物理AI这三个上。\n有个有意思的是AI可以瞬间制造数以亿计的药物分子，\n但最终都需要猴子做药物测试，但是猴子繁殖速度有生物限制，\n美股有一家公司就是做猴子繁育的 $CRL \n11月的财报也是业绩暴增。\n猴子能成AI制药的瓶颈😂。 https://t.co/pDJnJVopLt",
-          "likes": 309,
-          "url": "https://x.com/xiaomustock/status/2127266928813367403",
-          "is_kol": true,
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "symbol": "AEHR",
-      "name": "AEHR",
-      "mention_count": 1,
-      "engagement": 38,
-      "kol_mentions": 1,
-      "signal_strength": 36.1,
+      "symbol": "SPCX",
+      "name": "SPCX",
+      "mention_count": 5,
+      "engagement": 7613,
+      "kol_mentions": 5,
+      "signal_strength": 76.3,
       "consensus": {
         "consensus_score": 1.0,
-        "opinion_density": 1.0,
+        "opinion_density": 0.2,
         "kol_consensus": 1.0,
-        "bull_ratio": 1.0,
+        "bull_ratio": 0.2,
         "bear_ratio": 0.0,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": 1.0,
-        "engagement_weighted_sentiment": 1.0,
+        "neutral_ratio": 0.8,
+        "kol_weighted_sentiment": 0.2,
+        "engagement_weighted_sentiment": 0.896,
         "bull_count": 1,
         "bear_count": 0,
-        "neutral_count": 0,
-        "total_count": 1
+        "neutral_count": 4,
+        "total_count": 5
       },
-      "reliability": "数据不足",
-      "sample_reliable": false,
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: Tesla stock, $TSLA, surges over +6% on reports that the company is moving toward an all-stock merger with SpaceX, $SPCX, by as soon as year-end. https://t.co/LUOVj0M3dM",
+          "likes": 6419,
+          "url": "https://x.com/KobeissiLetter/status/2127386290718994748",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "SPACEX $SPCX TO USE BLOOM ENERGY $BE SYSTEMS AT MASSIVE TEXAS DATA CENTER - Bloomberg https://t.co/CRNUsmaasS",
+          "likes": 534,
+          "url": "https://x.com/StockMKTNewz/status/2127506820113588551",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$SPY $QQQ \nChoppy Start\nStuck in range\n\nWe tried some longs but , sitting on hands now for $SPX $ES $NQ $QQQ \n\nBest names were Relative strength like $NBIS $SPCX \n\n10:40 algo next, Need VIX to break 2",
+          "likes": 30,
+          "url": "https://x.com/ripster47/status/2127419209508696120",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$SPCX \nWith $TSLA merger news, one of best buys for us\nUp 15%\n\nCheck my last tweet from Nov 25\nFull portfolio @tenet_research https://t.co/HmHED2NyTc",
+          "likes": 30,
+          "url": "https://x.com/ripster47/status/2127417425142661441",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "New All time highs on our Swing Long Portfolios\n\nThanks to $SPCX $BE $SOXL $LQDA $VKTX \n\nKey difference here is we Cut losers fast , $SOXL we sold in  88s, too loss in 30s, bought back in 20's\n\nWhen y",
+          "likes": 21,
+          "url": "https://x.com/ripster47/status/2127427938769637393",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "SOXL",
+      "name": "半导体三倍做多",
+      "mention_count": 5,
+      "engagement": 293,
+      "kol_mentions": 5,
+      "signal_strength": 76.3,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.4,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.4,
+        "neutral_ratio": 0.6,
+        "kol_weighted_sentiment": -0.4,
+        "engagement_weighted_sentiment": -0.634,
+        "bull_count": 0,
+        "bear_count": 2,
+        "neutral_count": 3,
+        "total_count": 5
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
       "sample_tweets": [
         {
           "author": "traderstewie",
           "author_name": "traderstewie",
-          "content": "$AEHR Chart Request! \n\nAnother name that the market has beaten up mercilessly since its peak in mid August. \n\n$AEHR is sitting at a potential 2B reversal inflection point if it crosses and closes abov",
-          "likes": 36,
-          "url": "https://x.com/traderstewie/status/2127247044658250232",
+          "content": "$SOXL Chart Request! \n\nAfter a multi-week correction $SOXL printed a few days of very high volume selling near lows. This is a classic capitulation selling often seen at the crescendo phase of a nasty",
+          "likes": 206,
+          "url": "https://x.com/traderstewie/status/2127228687372399007",
           "is_kol": true,
-          "sentiment": "bullish"
+          "sentiment": "bearish"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$SOXL \n\nI do not do hindsight\n\nAlthough not a lot of exposure on many AI names, but i had told traders we pick up $SOXL vs that capitulation that will cover all AI names 💡 https://t.co/mykdlRxMEW",
+          "likes": 27,
+          "url": "https://x.com/ripster47/status/2127453422597365855",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "New All time highs on our Swing Long Portfolios\n\nThanks to $SPCX $BE $SOXL $LQDA $VKTX \n\nKey difference here is we Cut losers fast , $SOXL we sold in  88s, too loss in 30s, bought back in 20's\n\nWhen y",
+          "likes": 21,
+          "url": "https://x.com/ripster47/status/2127427938769637393",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$SOXL $BE \nSwing looking solid today, we trimmed some at @tenet_research \nMentioned when we added earlier this week \n50% for $SOXL https://t.co/IVzA7Ja15W",
+          "likes": 16,
+          "url": "https://x.com/ripster47/status/2127414569983266990",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "RT @ripster47: $SOXL $BE \nSwing looking solid today, we trimmed some at @tenet_research \nMentioned when we added earlier this week \n50% for…",
+          "likes": 0,
+          "url": "https://x.com/ripster47/status/2127419943452918262",
+          "is_kol": true,
+          "sentiment": "neutral"
         }
       ]
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "mention_count": 1,
-      "engagement": 163,
-      "kol_mentions": 1,
-      "signal_strength": 36.1,
+      "mention_count": 4,
+      "engagement": 366,
+      "kol_mentions": 4,
+      "signal_strength": 45.0,
       "consensus": {
         "consensus_score": 1.0,
-        "opinion_density": 1.0,
+        "opinion_density": 0.5,
         "kol_consensus": 1.0,
-        "bull_ratio": 1.0,
+        "bull_ratio": 0.5,
         "bear_ratio": 0.0,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": 1.0,
-        "engagement_weighted_sentiment": 1.0,
-        "bull_count": 1,
+        "neutral_ratio": 0.5,
+        "kol_weighted_sentiment": 0.5,
+        "engagement_weighted_sentiment": 0.796,
+        "bull_count": 2,
         "bear_count": 0,
-        "neutral_count": 0,
-        "total_count": 1
+        "neutral_count": 2,
+        "total_count": 4
       },
       "reliability": "数据不足",
       "sample_reliable": false,
@@ -544,146 +843,219 @@
           "url": "https://x.com/traderstewie/status/2127241553873867164",
           "is_kol": true,
           "sentiment": "bullish"
+        },
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "Claude just bought some Google $GOOGL stock in the Rallies AI Stock Market Arena\n\nClaude was given $100K a year ago and told to beat the S&amp;P 500 ... this is what its portfolio looks like today htt",
+          "likes": 153,
+          "url": "https://x.com/StockMKTNewz/status/2127492847016304781",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$GOOGL Google's new AI model Neon/Carbon are now one of best vs Claude and others\n\nIt joined late but its performing better on many benchmarks!\n\nDiscussed this in morning with Traders, why this was to",
+          "likes": 34,
+          "url": "https://x.com/ripster47/status/2127438966916055103",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "RT @ripster47: $GOOGL Google's new AI model Neon/Carbon are now one of best vs Claude and others\n\nIt joined late but its performing better…",
+          "likes": 0,
+          "url": "https://x.com/ripster47/status/2127520880787948016",
+          "is_kol": true,
+          "sentiment": "neutral"
         }
       ]
     },
     {
-      "symbol": "SOXL",
-      "name": "半导体三倍做多",
-      "mention_count": 1,
-      "engagement": 224,
-      "kol_mentions": 1,
-      "signal_strength": 36.1,
+      "symbol": "SIVE",
+      "name": "SIVE",
+      "mention_count": 4,
+      "engagement": 2800,
+      "kol_mentions": 4,
+      "signal_strength": 35.0,
       "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 1.0,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 1.0,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": -1.0,
-        "engagement_weighted_sentiment": -1.0,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 0,
-        "total_count": 1
+        "consensus_score": 0.333,
+        "opinion_density": 0.75,
+        "kol_consensus": 0.333,
+        "bull_ratio": 0.25,
+        "bear_ratio": 0.5,
+        "neutral_ratio": 0.25,
+        "kol_weighted_sentiment": -0.25,
+        "engagement_weighted_sentiment": 0.007,
+        "bull_count": 1,
+        "bear_count": 2,
+        "neutral_count": 1,
+        "total_count": 4
       },
       "reliability": "数据不足",
       "sample_reliable": false,
       "sample_tweets": [
         {
-          "author": "traderstewie",
-          "author_name": "traderstewie",
-          "content": "$SOXL Chart Request! \n\nAfter a multi-week correction $SOXL printed a few days of very high volume selling near lows. This is a classic capitulation selling often seen at the crescendo phase of a nasty",
-          "likes": 206,
-          "url": "https://x.com/traderstewie/status/2127228687372399007",
+          "author": "aleabitoreddit",
+          "author_name": "aleabitoreddit",
+          "content": "From $SIVE earnings:\n\n-  Sivers is in discussions with a hyperscaler and another Tier 1 module maker (not Jabil) to secure significant capacity for 100mW lasers \n\nOkay okay, I'll give Sivers time to c",
+          "likes": 845,
+          "url": "https://x.com/aleabitoreddit/status/2127456251567304972",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "aleabitoreddit",
+          "author_name": "aleabitoreddit",
+          "content": "$SIVE earnings:\n\n- \"Between Glasgow and our partners, we can support $1.5 to $2 billion of annual revenue\"\n\nUnholy economic disclosures, this is what I wanted to see. Thank you Sivers management for a",
+          "likes": 815,
+          "url": "https://x.com/aleabitoreddit/status/2127481022694736237",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "aleabitoreddit",
+          "author_name": "aleabitoreddit",
+          "content": "Okay if $SIVE does high volume custom IC work for $AMZN LEO or SpaceX (likely the former)\n\nAs their new Space Customer (\"massive scale\", \"brand name\", \"space constellation provider\")\n\nI probably under",
+          "likes": 481,
+          "url": "https://x.com/aleabitoreddit/status/2127495192005800278",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "aleabitoreddit",
+          "author_name": "aleabitoreddit",
+          "content": "Gathered my thoughts... $SIVE is cooking uber hard:\n\n- $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization)\n\n- WT imminent 100mW orders, with 2-3 more pluggabl",
+          "likes": 469,
+          "url": "https://x.com/aleabitoreddit/status/2127512596471562497",
           "is_kol": true,
           "sentiment": "bearish"
         }
       ]
     },
     {
-      "symbol": "NVDA",
-      "name": "英伟达",
-      "mention_count": 1,
-      "engagement": 5647,
-      "kol_mentions": 1,
-      "signal_strength": 21.1,
+      "symbol": "VIX",
+      "name": "恐慌指数",
+      "mention_count": 4,
+      "engagement": 117,
+      "kol_mentions": 4,
+      "signal_strength": 45.0,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.25,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.25,
+        "bear_ratio": 0.0,
+        "neutral_ratio": 0.75,
+        "kol_weighted_sentiment": 0.25,
+        "engagement_weighted_sentiment": 0.08,
+        "bull_count": 1,
+        "bear_count": 0,
+        "neutral_count": 3,
+        "total_count": 4
+      },
+      "reliability": "数据不足",
+      "sample_reliable": false,
+      "sample_tweets": [
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$QQQ \nAnother Gap up in the market\n\nDaily Trend is not changed yet, Market really need to Reclaim \"Jensen Came Back\" Highs and VIX to fade back under 20 from 24/25 for more conviction on trend change ",
+          "likes": 54,
+          "url": "https://x.com/ripster47/status/2127403163020058875",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$SPY $QQQ \nChoppy Start\nStuck in range\n\nWe tried some longs but , sitting on hands now for $SPX $ES $NQ $QQQ \n\nBest names were Relative strength like $NBIS $SPCX \n\n10:40 algo next, Need VIX to break 2",
+          "likes": 30,
+          "url": "https://x.com/ripster47/status/2127419209508696120",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "MikeZaccardi",
+          "author_name": "MikeZaccardi",
+          "content": "$VIX from 40 to 22 rather quickly @tradingview https://t.co/KLsLI6MkYe",
+          "likes": 16,
+          "url": "https://x.com/MikeZaccardi/status/2127498100222693853",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "MikeZaccardi",
+          "author_name": "MikeZaccardi",
+          "content": "Value vs. Growth: Has the Market's Great Rotation Begun?\n\nMy technical take on @stockcharts $SPYV $SPYG $SPY $QQQ $VIX \nhttps://t.co/Z9WsYBVIec https://t.co/jXntEEONM2",
+          "likes": 8,
+          "url": "https://x.com/MikeZaccardi/status/2127496503514079533",
+          "is_kol": true,
+          "sentiment": "bullish"
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "name": "标普500ETF",
+      "mention_count": 4,
+      "engagement": 74,
+      "kol_mentions": 4,
+      "signal_strength": 30.0,
       "consensus": {
         "consensus_score": 0.0,
-        "opinion_density": 0.0,
+        "opinion_density": 0.5,
         "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
+        "bull_ratio": 0.25,
+        "bear_ratio": 0.25,
+        "neutral_ratio": 0.5,
         "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 1,
-        "total_count": 1
+        "engagement_weighted_sentiment": 0.015,
+        "bull_count": 1,
+        "bear_count": 1,
+        "neutral_count": 2,
+        "total_count": 4
       },
       "reliability": "数据不足",
       "sample_reliable": false,
       "sample_tweets": [
         {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "BREAKING: President Trump says Nvidia, $NVDA, will be producing two new chips that will make its Blackwell chip \"look obsolete.\"\n\nTrump also says Jensen Huang must be protected \"like the Babe Ruth of ",
-          "likes": 5310,
-          "url": "https://x.com/KobeissiLetter/status/2127226483097874438",
+          "author": "ripster47",
+          "author_name": "ripster47",
+          "content": "$SPY $QQQ \nChoppy Start\nStuck in range\n\nWe tried some longs but , sitting on hands now for $SPX $ES $NQ $QQQ \n\nBest names were Relative strength like $NBIS $SPCX \n\n10:40 algo next, Need VIX to break 2",
+          "likes": 30,
+          "url": "https://x.com/ripster47/status/2127419209508696120",
           "is_kol": true,
           "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "mention_count": 1,
-      "engagement": 134,
-      "kol_mentions": 1,
-      "signal_strength": 36.1,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 1.0,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 1.0,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": -0.429,
-        "engagement_weighted_sentiment": -0.429,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 0,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
+        },
         {
-          "author": "traderstewie",
-          "author_name": "traderstewie",
-          "content": "$AMD Chart Request!\n\n A must watch! \n\n$AMD has been the Relative Strength Leader in the Semis sector. \nMost of the deep pullbacks in this name in recent months have been met with equally strong revers",
-          "likes": 126,
-          "url": "https://x.com/traderstewie/status/2127214503578501631",
+          "author": "bespokeinvest",
+          "author_name": "bespokeinvest",
+          "content": "S&amp;P 500 A/D line is -150 today, a lot more stocks down than up even though $SPY is up 50+ bps.  Back to the AI vs. everything else trade?",
+          "likes": 23,
+          "url": "https://x.com/bespokeinvest/status/2127439713267012078",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "MikeZaccardi",
+          "author_name": "MikeZaccardi",
+          "content": "Value vs. Growth: Has the Market's Great Rotation Begun?\n\nMy technical take on @stockcharts $SPYV $SPYG $SPY $QQQ $VIX \nhttps://t.co/Z9WsYBVIec https://t.co/jXntEEONM2",
+          "likes": 8,
+          "url": "https://x.com/MikeZaccardi/status/2127496503514079533",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "MikeZaccardi",
+          "author_name": "MikeZaccardi",
+          "content": "Correction or opportunity? HSBC sees a buying window @seekingalpha $SPY https://t.co/DJfTDuPmOC",
+          "likes": 7,
+          "url": "https://x.com/MikeZaccardi/status/2127471238352146517",
           "is_kol": true,
           "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "symbol": "TSLA",
-      "name": "特斯拉",
-      "mention_count": 1,
-      "engagement": 19,
-      "kol_mentions": 1,
-      "signal_strength": 21.1,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.2,
-        "engagement_weighted_sentiment": 0.2,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 1,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "ArtofSpecuycky",
-          "author_name": "ArtofSpecuycky",
-          "content": "SpaceX和特斯拉（Tesla）正接近达成合并协议，双方目前正在就换股比例进行协商，最早可能在今年年底前达成协议。\n\n技术面来说，前两周假突破趋势线跌回来，现在再次突破，12月份可以关注下。 https://t.co/4Mf7dits9s",
-          "likes": 19,
-          "url": "https://x.com/ArtofSpecuycky/status/2127189827259154743",
-          "is_kol": true,
-          "sentiment": "neutral"
         }
       ]
     }
@@ -691,127 +1063,23 @@
   "top_themes": [
     {
       "theme": "原油_能源",
-      "tweet_count": 28,
-      "engagement": 4583,
-      "kol_mentions": 28,
-      "signal_strength": 91.7,
-      "consensus": {
-        "consensus_score": 0.667,
-        "opinion_density": 0.214,
-        "kol_consensus": 0.667,
-        "bull_ratio": 0.179,
-        "bear_ratio": 0.036,
-        "neutral_ratio": 0.786,
-        "kol_weighted_sentiment": 0.147,
-        "engagement_weighted_sentiment": 0.142,
-        "bull_count": 5,
-        "bear_count": 1,
-        "neutral_count": 22,
-        "total_count": 28
-      },
-      "reliability": "可靠",
-      "sample_reliable": true,
-      "top_tweets": [
-        {
-          "author": "biancoresearch",
-          "author_name": "biancoresearch",
-          "content": "This is astonishing...\n\nThe Diary Of A CEO podcast has a closing tradition where each guest leaves a question for the next guest. When investor Steve ",
-          "likes": 445,
-          "url": "https://x.com/biancoresearch/status/2127248591869587555",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "Markzandi",
-          "author_name": "Markzandi",
-          "content": "The AI industry has a looming math problem – one it is unlikely to solve without some financial pain. While the industry’s revenues are growing rapidl",
-          "likes": 300,
-          "url": "https://x.com/Markzandi/status/2127209781920190890",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "TheStalwart",
-          "author_name": "TheStalwart",
-          "content": "In a referendum, 62% of Taiwanese voters supported reviving its nuclear energy industry https://t.co/P1nqk1HOTc",
-          "likes": 292,
-          "url": "https://x.com/TheStalwart/status/2127188441829978536",
-          "is_kol": true,
-          "sentiment": "bullish"
-        }
-      ]
-    },
-    {
-      "theme": "宏观_利率政策",
-      "tweet_count": 18,
-      "engagement": 242,
-      "kol_mentions": 18,
-      "signal_strength": 83.3,
-      "consensus": {
-        "consensus_score": 0.333,
-        "opinion_density": 0.167,
-        "kol_consensus": 0.333,
-        "bull_ratio": 0.056,
-        "bear_ratio": 0.111,
-        "neutral_ratio": 0.833,
-        "kol_weighted_sentiment": -0.056,
-        "engagement_weighted_sentiment": -0.051,
-        "bull_count": 1,
-        "bear_count": 2,
-        "neutral_count": 15,
-        "total_count": 18
-      },
-      "reliability": "可靠",
-      "sample_reliable": true,
-      "top_tweets": [
-        {
-          "author": "financialjuice",
-          "author_name": "financialjuice",
-          "content": "BoJ Governor Ueda: stock price fluctuations crucial for assessing financial conditions as they impact household spending, firms, and corporate fundrai",
-          "likes": 18,
-          "url": "https://x.com/financialjuice/status/2127267123437125963",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "financialjuice",
-          "author_name": "financialjuice",
-          "content": "BoJ Governor Ueda: will consider stock price impact on financial conditions from a somewhat long-term view, also factor in other elements",
-          "likes": 16,
-          "url": "https://x.com/financialjuice/status/2127267202873331905",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "steve_hanke",
-          "author_name": "steve_hanke",
-          "content": "Israel's October inflation is 1.1%/yr, WITHIN its target range of 1-3%/yr.\n\nIsrael's inflation has now been within its target range for OVER A YEAR. h",
-          "likes": 15,
-          "url": "https://x.com/steve_hanke/status/2127200940050804878",
-          "is_kol": true,
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "theme": "加密货币",
-      "tweet_count": 15,
-      "engagement": 8363,
-      "kol_mentions": 15,
+      "tweet_count": 106,
+      "engagement": 49658,
+      "kol_mentions": 106,
       "signal_strength": 78.6,
       "consensus": {
         "consensus_score": 0.143,
-        "opinion_density": 0.467,
+        "opinion_density": 0.33,
         "kol_consensus": 0.143,
-        "bull_ratio": 0.2,
-        "bear_ratio": 0.267,
-        "neutral_ratio": 0.533,
-        "kol_weighted_sentiment": 0.022,
-        "engagement_weighted_sentiment": 0.139,
-        "bull_count": 3,
-        "bear_count": 4,
-        "neutral_count": 8,
-        "total_count": 15
+        "bull_ratio": 0.189,
+        "bear_ratio": 0.142,
+        "neutral_ratio": 0.67,
+        "kol_weighted_sentiment": 0.067,
+        "engagement_weighted_sentiment": 0.395,
+        "bull_count": 20,
+        "bear_count": 15,
+        "neutral_count": 71,
+        "total_count": 106
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -819,27 +1087,27 @@
         {
           "author": "KobeissiLetter",
           "author_name": "KobeissiLetter",
-          "content": "BREAKING: President Trump says Nvidia, $NVDA, will be producing two new chips that will make its Blackwell chip \"look obsolete.\"\n\nTrump also says Jens",
-          "likes": 5310,
-          "url": "https://x.com/KobeissiLetter/status/2127226483097874438",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "CathieDWood",
-          "author_name": "CathieDWood",
-          "content": "As usual, @cburniske is on the mark: bitcoin is an anti-fragile asset in an open-source ecosystem that now is on to and defending against AI-enabled h",
-          "likes": 621,
-          "url": "https://x.com/CathieDWood/status/2127245083045138920",
+          "content": "BREAKING: Tesla stock, $TSLA, surges over +6% on reports that the company is moving toward an all-stock merger with SpaceX, $SPCX, by as soon as year-",
+          "likes": 6419,
+          "url": "https://x.com/KobeissiLetter/status/2127386290718994748",
           "is_kol": true,
           "sentiment": "bullish"
         },
         {
-          "author": "biancoresearch",
-          "author_name": "biancoresearch",
-          "content": "This is astonishing...\n\nThe Diary Of A CEO podcast has a closing tradition where each guest leaves a question for the next guest. When investor Steve ",
-          "likes": 445,
-          "url": "https://x.com/biancoresearch/status/2127248591869587555",
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "Nvidia, $NVDA, now has:\n\n1. Jensen Huang back as CEO and President\n\n2. National security \"assurances\" from the US government\n\n3. Management guiding +7",
+          "likes": 5546,
+          "url": "https://x.com/KobeissiLetter/status/2127393458579267996",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "US Technology Stocks From November 2026 Lows:\n\n1. SanDisk, $SNDK: +41%\n2. Nebius, $NBIS: +31%\n3. CoreWeave, $CRWV: +31%\n4. Western Digital, $WDC: +31%",
+          "likes": 2195,
+          "url": "https://x.com/KobeissiLetter/status/2127428108407939165",
           "is_kol": true,
           "sentiment": "neutral"
         }
@@ -847,23 +1115,127 @@
     },
     {
       "theme": "AI_科技",
-      "tweet_count": 12,
-      "engagement": 12270,
-      "kol_mentions": 12,
-      "signal_strength": 83.3,
+      "tweet_count": 71,
+      "engagement": 45145,
+      "kol_mentions": 71,
+      "signal_strength": 84.8,
       "consensus": {
-        "consensus_score": 0.333,
-        "opinion_density": 0.5,
-        "kol_consensus": 0.333,
-        "bull_ratio": 0.333,
-        "bear_ratio": 0.167,
-        "neutral_ratio": 0.5,
-        "kol_weighted_sentiment": 0.214,
-        "engagement_weighted_sentiment": 0.386,
+        "consensus_score": 0.391,
+        "opinion_density": 0.324,
+        "kol_consensus": 0.391,
+        "bull_ratio": 0.225,
+        "bear_ratio": 0.099,
+        "neutral_ratio": 0.676,
+        "kol_weighted_sentiment": 0.116,
+        "engagement_weighted_sentiment": 0.494,
+        "bull_count": 16,
+        "bear_count": 7,
+        "neutral_count": 48,
+        "total_count": 71
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: Nvidia, $NVDA, is considering replacing its current board members after the Jensen Huang situation, per Semafor.\n\nThe move would reportedly ",
+          "likes": 9331,
+          "url": "https://x.com/KobeissiLetter/status/2127435945951600909",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "Nvidia, $NVDA, now has:\n\n1. Jensen Huang back as CEO and President\n\n2. National security \"assurances\" from the US government\n\n3. Management guiding +7",
+          "likes": 5546,
+          "url": "https://x.com/KobeissiLetter/status/2127393458579267996",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: President Trump says Nvidia, $NVDA, will be producing two new chips that will make its Blackwell chip \"look obsolete.\"\n\nTrump also says Jens",
+          "likes": 5310,
+          "url": "https://x.com/KobeissiLetter/status/2127226483097874438",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "theme": "宏观_利率政策",
+      "tweet_count": 52,
+      "engagement": 4370,
+      "kol_mentions": 52,
+      "signal_strength": 76.3,
+      "consensus": {
+        "consensus_score": 0.053,
+        "opinion_density": 0.365,
+        "kol_consensus": 0.053,
+        "bull_ratio": 0.173,
+        "bear_ratio": 0.192,
+        "neutral_ratio": 0.635,
+        "kol_weighted_sentiment": -0.048,
+        "engagement_weighted_sentiment": 0.191,
+        "bull_count": 9,
+        "bear_count": 10,
+        "neutral_count": 33,
+        "total_count": 52
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "Bill Ackman sees a \"bull run\" to end 2026.\n\nHe expects the Fed to hike in December, then Chair Kevin Warsh to soften. Hedge funds have cut leverage, s",
+          "likes": 847,
+          "url": "https://x.com/unusual_whales/status/2127457379671277698",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: The average interest rate on US Treasury debt is up to 3.6%, its highest since 2009.\n\nSince 2022, this figure has risen +2.0 percentage poin",
+          "likes": 637,
+          "url": "https://x.com/KobeissiLetter/status/2127492728032288899",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "The AI boom is reshaping US economic activity:\n\nUS private nonresidential fixed investment as a percentage of GDP rose +0.5 percentage points in Q3 20",
+          "likes": 498,
+          "url": "https://x.com/KobeissiLetter/status/2127465612691566949",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "theme": "加密货币",
+      "tweet_count": 47,
+      "engagement": 15496,
+      "kol_mentions": 47,
+      "signal_strength": 89.5,
+      "consensus": {
+        "consensus_score": 0.579,
+        "opinion_density": 0.404,
+        "kol_consensus": 0.579,
+        "bull_ratio": 0.085,
+        "bear_ratio": 0.319,
+        "neutral_ratio": 0.596,
+        "kol_weighted_sentiment": -0.176,
+        "engagement_weighted_sentiment": -0.052,
         "bull_count": 4,
-        "bear_count": 2,
-        "neutral_count": 6,
-        "total_count": 12
+        "bear_count": 15,
+        "neutral_count": 28,
+        "total_count": 47
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -878,44 +1250,44 @@
           "sentiment": "neutral"
         },
         {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "BREAKING: US stock market futures rise as technology stocks continue to see strong demand from dip buyers:\n\n1. S&amp;P 500: +0.4%\n2. Nasdaq 100: +0.6%",
-          "likes": 2919,
-          "url": "https://x.com/KobeissiLetter/status/2127184989695451228",
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "The European Union has confirmed it could vote on the approval of Tesla’s FSD (Supervised), now renamed Tesla Assisted Driving in Europe, on December ",
+          "likes": 1841,
+          "url": "https://x.com/SawyerMerritt/status/2127422031062802652",
           "is_kol": true,
-          "sentiment": "bullish"
+          "sentiment": "neutral"
         },
         {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "BREAKING: Nasdaq 100 futures extend gains to +1%, now up nearly +8% over the last week. https://t.co/Y3R4oKDi5e",
-          "likes": 1554,
-          "url": "https://x.com/KobeissiLetter/status/2127250935164342601",
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "#TurkeyWatch🇹🇷: Following a Cabinet meeting, President Erdoğan addressed the investment fund scandal:\n\n\"Without taking a single step back, we will rem",
+          "likes": 1752,
+          "url": "https://x.com/steve_hanke/status/2127441525340573946",
           "is_kol": true,
-          "sentiment": "bullish"
+          "sentiment": "neutral"
         }
       ]
     },
     {
       "theme": "地缘政治",
-      "tweet_count": 11,
-      "engagement": 2416,
-      "kol_mentions": 11,
-      "signal_strength": 100.0,
+      "tweet_count": 45,
+      "engagement": 6170,
+      "kol_mentions": 45,
+      "signal_strength": 79.4,
       "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 0.182,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.182,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 0.818,
-        "kol_weighted_sentiment": 0.182,
-        "engagement_weighted_sentiment": 0.136,
-        "bull_count": 2,
-        "bear_count": 0,
-        "neutral_count": 9,
-        "total_count": 11
+        "consensus_score": 0.176,
+        "opinion_density": 0.378,
+        "kol_consensus": 0.176,
+        "bull_ratio": 0.222,
+        "bear_ratio": 0.156,
+        "neutral_ratio": 0.622,
+        "kol_weighted_sentiment": 0.068,
+        "engagement_weighted_sentiment": -0.044,
+        "bull_count": 10,
+        "bear_count": 7,
+        "neutral_count": 28,
+        "total_count": 45
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -930,44 +1302,148 @@
           "sentiment": "neutral"
         },
         {
-          "author": "TheStalwart",
-          "author_name": "TheStalwart",
-          "content": "In a referendum, 62% of Taiwanese voters supported reviving its nuclear energy industry https://t.co/P1nqk1HOTc",
-          "likes": 292,
-          "url": "https://x.com/TheStalwart/status/2127188441829978536",
+          "author": "aleabitoreddit",
+          "author_name": "aleabitoreddit",
+          "content": "From $SIVE earnings:\n\n-  Sivers is in discussions with a hyperscaler and another Tier 1 module maker (not Jabil) to secure significant capacity for 10",
+          "likes": 845,
+          "url": "https://x.com/aleabitoreddit/status/2127456251567304972",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "Israel 🇮🇱 will install more than 200,000 advanced Nvidia $NVDA GPUs by 2030 in a major expansion of the country’s artificial intelligence data centers",
+          "likes": 597,
+          "url": "https://x.com/StockMKTNewz/status/2127458016610177522",
+          "is_kol": true,
+          "sentiment": "bullish"
+        }
+      ]
+    },
+    {
+      "theme": "公司_财报",
+      "tweet_count": 33,
+      "engagement": 20531,
+      "kol_mentions": 33,
+      "signal_strength": 83.3,
+      "consensus": {
+        "consensus_score": 0.333,
+        "opinion_density": 0.545,
+        "kol_consensus": 0.333,
+        "bull_ratio": 0.364,
+        "bear_ratio": 0.182,
+        "neutral_ratio": 0.455,
+        "kol_weighted_sentiment": 0.209,
+        "engagement_weighted_sentiment": 0.516,
+        "bull_count": 12,
+        "bear_count": 6,
+        "neutral_count": 15,
+        "total_count": 33
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: Tesla stock, $TSLA, surges over +6% on reports that the company is moving toward an all-stock merger with SpaceX, $SPCX, by as soon as year-",
+          "likes": 6419,
+          "url": "https://x.com/KobeissiLetter/status/2127386290718994748",
           "is_kol": true,
           "sentiment": "bullish"
         },
         {
-          "author": "steve_hanke",
-          "author_name": "steve_hanke",
-          "content": "WITH THE APPROVAL OF THE ISRAELI GOVERNMENT, SETTLERS ATTACK JOURNALISTS WHO ATTEMPT TO REPORT ON SETTLER VIOLENCE IN THE WEST BANK.\n\nIN ISRAEL, CENSO",
-          "likes": 69,
-          "url": "https://x.com/steve_hanke/status/2127208580780642580",
+          "author": "chamath",
+          "author_name": "chamath",
+          "content": "9% of all adults in the US are millionaires…\n\nCongrats to the 9% for working hard and having agency. You should be proud of yourself. \n\nDoesn’t mean t",
+          "likes": 2990,
+          "url": "https://x.com/chamath/status/2127453290904551788",
           "is_kol": true,
           "sentiment": "neutral"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: Anthropic stock, $ANT, surges over +10% and rises above $101/share.\n\nThe stock is now +22% above its IPO price. https://t.co/U6fLFV61u9",
+          "likes": 1996,
+          "url": "https://x.com/KobeissiLetter/status/2127449897418809430",
+          "is_kol": true,
+          "sentiment": "bullish"
+        }
+      ]
+    },
+    {
+      "theme": "外汇_汇率",
+      "tweet_count": 30,
+      "engagement": 6403,
+      "kol_mentions": 30,
+      "signal_strength": 83.3,
+      "consensus": {
+        "consensus_score": 0.333,
+        "opinion_density": 0.4,
+        "kol_consensus": 0.333,
+        "bull_ratio": 0.133,
+        "bear_ratio": 0.267,
+        "neutral_ratio": 0.6,
+        "kol_weighted_sentiment": -0.138,
+        "engagement_weighted_sentiment": -0.446,
+        "bull_count": 4,
+        "bear_count": 8,
+        "neutral_count": 18,
+        "total_count": 30
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "The European Union has confirmed it could vote on the approval of Tesla’s FSD (Supervised), now renamed Tesla Assisted Driving in Europe, on December ",
+          "likes": 1841,
+          "url": "https://x.com/SawyerMerritt/status/2127422031062802652",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "The Tesla Model Y is closing in on being Europe’s best-selling car overall for 2026.\n\nThe Model Y has passed the VW Golf to take second place in Europ",
+          "likes": 1516,
+          "url": "https://x.com/SawyerMerritt/status/2127424419266191510",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "Why does someone with so so many millions of dollars need to sell a newsletter subscription? Why not trade your $10M++?\n\nWhy did Gary Savage spend yea",
+          "likes": 267,
+          "url": "https://x.com/goldseek/status/2127335295372742947",
+          "is_kol": true,
+          "sentiment": "bearish"
         }
       ]
     },
     {
       "theme": "美股_大盘",
-      "tweet_count": 7,
-      "engagement": 10944,
-      "kol_mentions": 7,
-      "signal_strength": 83.3,
+      "tweet_count": 24,
+      "engagement": 15167,
+      "kol_mentions": 24,
+      "signal_strength": 77.3,
       "consensus": {
-        "consensus_score": 0.333,
-        "opinion_density": 0.429,
-        "kol_consensus": 0.333,
-        "bull_ratio": 0.143,
-        "bear_ratio": 0.286,
-        "neutral_ratio": 0.571,
-        "kol_weighted_sentiment": -0.238,
-        "engagement_weighted_sentiment": -0.615,
-        "bull_count": 1,
-        "bear_count": 2,
-        "neutral_count": 4,
-        "total_count": 7
+        "consensus_score": 0.091,
+        "opinion_density": 0.458,
+        "kol_consensus": 0.091,
+        "bull_ratio": 0.208,
+        "bear_ratio": 0.25,
+        "neutral_ratio": 0.542,
+        "kol_weighted_sentiment": -0.083,
+        "engagement_weighted_sentiment": -0.23,
+        "bull_count": 5,
+        "bear_count": 6,
+        "neutral_count": 13,
+        "total_count": 24
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -991,35 +1467,87 @@
           "sentiment": "neutral"
         },
         {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "BREAKING: Foreign purchases of US stocks surged +43% YoY in the first 9 months of 2026, to a record +$671 billion.\n\nThis marks the 5th consecutive ann",
-          "likes": 727,
-          "url": "https://x.com/KobeissiLetter/status/2127217018826789314",
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "BREAKING: Morgan Stanley says buy US stocks now, betting the Fed won't hike as much as markets expect.\n\n\"We believe the next leg of the bull market is",
+          "likes": 1635,
+          "url": "https://x.com/unusual_whales/status/2127449829987000749",
           "is_kol": true,
           "sentiment": "bullish"
         }
       ]
     },
     {
-      "theme": "黄金_贵金属",
-      "tweet_count": 5,
-      "engagement": 3791,
-      "kol_mentions": 5,
-      "signal_strength": 79.0,
+      "theme": "美债_固定收益",
+      "tweet_count": 17,
+      "engagement": 3195,
+      "kol_mentions": 17,
+      "signal_strength": 74.8,
       "consensus": {
         "consensus_score": 0.333,
-        "opinion_density": 0.6,
+        "opinion_density": 0.353,
         "kol_consensus": 0.333,
-        "bull_ratio": 0.4,
-        "bear_ratio": 0.2,
-        "neutral_ratio": 0.4,
-        "kol_weighted_sentiment": 0.138,
-        "engagement_weighted_sentiment": 0.853,
+        "bull_ratio": 0.118,
+        "bear_ratio": 0.235,
+        "neutral_ratio": 0.647,
+        "kol_weighted_sentiment": -0.078,
+        "engagement_weighted_sentiment": 0.119,
         "bull_count": 2,
-        "bear_count": 1,
-        "neutral_count": 2,
-        "total_count": 5
+        "bear_count": 4,
+        "neutral_count": 11,
+        "total_count": 17
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "Nvidia's new compliance chief will now report to Jensen Huang, per Reuters.\n\nA week ago, Nvidia said the role would report to a board committee. Two o",
+          "likes": 1109,
+          "url": "https://x.com/unusual_whales/status/2127489340259377528",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: The average interest rate on US Treasury debt is up to 3.6%, its highest since 2009.\n\nSince 2022, this figure has risen +2.0 percentage poin",
+          "likes": 637,
+          "url": "https://x.com/KobeissiLetter/status/2127492728032288899",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "#TurkeyWatch🇹🇷: On Friday, Şaban Sevinç, an editor-in-chief of the Bizim TV online news outlet, was sentenced to 15 months in prison for reports on th",
+          "likes": 565,
+          "url": "https://x.com/steve_hanke/status/2127457632004854163",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "theme": "黄金_贵金属",
+      "tweet_count": 16,
+      "engagement": 4340,
+      "kol_mentions": 16,
+      "signal_strength": 71.4,
+      "consensus": {
+        "consensus_score": 0.25,
+        "opinion_density": 0.5,
+        "kol_consensus": 0.25,
+        "bull_ratio": 0.188,
+        "bear_ratio": 0.312,
+        "neutral_ratio": 0.5,
+        "kol_weighted_sentiment": -0.161,
+        "engagement_weighted_sentiment": 0.617,
+        "bull_count": 3,
+        "bear_count": 5,
+        "neutral_count": 8,
+        "total_count": 16
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -1034,335 +1562,46 @@
           "sentiment": "bullish"
         },
         {
-          "author": "ArtofSpecuycky",
-          "author_name": "ArtofSpecuycky",
-          "content": "黄金分析\n这个位置短期不能追多。1小时RSI和MACD顶背离，假突破3690的高点，上涨趋势线会跌破，这个位置跌破可以空，回踩到位后可以再次做多，目前还是在3500-3700之间运作。周三到了3420最低补了月线的缺口，也回踩了2025年4-9月份的盘整区间，marked the local bot",
-          "likes": 18,
-          "url": "https://x.com/ArtofSpecuycky/status/2127240706658083220",
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "Why does someone with so so many millions of dollars need to sell a newsletter subscription? Why not trade your $10M++?\n\nWhy did Gary Savage spend yea",
+          "likes": 267,
+          "url": "https://x.com/goldseek/status/2127335295372742947",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "Ole_S_Hansen",
+          "author_name": "Ole_S_Hansen",
+          "content": "Commodities in November: A month to forget for energy and metals.\n\nThe Bloomberg Commodity Total Return Index lost 8.6%, reducing its YTD gain to 21.3",
+          "likes": 53,
+          "url": "https://x.com/Ole_S_Hansen/status/2127405248482328747",
           "is_kol": true,
           "sentiment": "bullish"
-        },
-        {
-          "author": "steve_hanke",
-          "author_name": "steve_hanke",
-          "content": "My view with @MoneyLevelsShow on why gold has sold off:\n\n“Everybody wants to get into the dollar, but there aren't that many dollars around. The only ",
-          "likes": 6,
-          "url": "https://x.com/steve_hanke/status/2127284742131188192",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "theme": "公司_财报",
-      "tweet_count": 5,
-      "engagement": 1191,
-      "kol_mentions": 5,
-      "signal_strength": 95.6,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 0.6,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.6,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 0.4,
-        "kol_weighted_sentiment": 0.6,
-        "engagement_weighted_sentiment": 0.636,
-        "bull_count": 3,
-        "bear_count": 0,
-        "neutral_count": 2,
-        "total_count": 5
-      },
-      "reliability": "可靠",
-      "sample_reliable": true,
-      "top_tweets": [
-        {
-          "author": "CathieDWood",
-          "author_name": "CathieDWood",
-          "content": "As usual, @cburniske is on the mark: bitcoin is an anti-fragile asset in an open-source ecosystem that now is on to and defending against AI-enabled h",
-          "likes": 621,
-          "url": "https://x.com/CathieDWood/status/2127245083045138920",
-          "is_kol": true,
-          "sentiment": "bullish"
-        },
-        {
-          "author": "xiaomustock",
-          "author_name": "xiaomustock",
-          "content": "明年的大机会可能在ai制药，机器人，物理AI这三个上。\n有个有意思的是AI可以瞬间制造数以亿计的药物分子，\n但最终都需要猴子做药物测试，但是猴子繁殖速度有生物限制，\n美股有一家公司就是做猴子繁育的 $CRL \n11月的财报也是业绩暴增。\n猴子能成AI制药的瓶颈😂。 https://t.co/pDJn",
-          "likes": 309,
-          "url": "https://x.com/xiaomustock/status/2127266928813367403",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "traderstewie",
-          "author_name": "traderstewie",
-          "content": "$AEHR Chart Request! \n\nAnother name that the market has beaten up mercilessly since its peak in mid August. \n\n$AEHR is sitting at a potential 2B rever",
-          "likes": 36,
-          "url": "https://x.com/traderstewie/status/2127247044658250232",
-          "is_kol": true,
-          "sentiment": "bullish"
-        }
-      ]
-    },
-    {
-      "theme": "美债_固定收益",
-      "tweet_count": 4,
-      "engagement": 238,
-      "kol_mentions": 4,
-      "signal_strength": 54.3,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 0.5,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.5,
-        "neutral_ratio": 0.5,
-        "kol_weighted_sentiment": -0.333,
-        "engagement_weighted_sentiment": -0.863,
-        "bull_count": 0,
-        "bear_count": 2,
-        "neutral_count": 2,
-        "total_count": 4
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "top_tweets": [
-        {
-          "author": "traderstewie",
-          "author_name": "traderstewie",
-          "content": "$SOXL Chart Request! \n\nAfter a multi-week correction $SOXL printed a few days of very high volume selling near lows. This is a classic capitulation se",
-          "likes": 206,
-          "url": "https://x.com/traderstewie/status/2127228687372399007",
-          "is_kol": true,
-          "sentiment": "bearish"
-        },
-        {
-          "author": "SCMPNews",
-          "author_name": "SCMPNews",
-          "content": "Indonesia’s Prabowo says ex-police chief ‘wanted to kill’ him in treason plot https://t.co/BBLOmA1KE6",
-          "likes": 5,
-          "url": "https://x.com/SCMPNews/status/2127250884245561348",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "JIEDUJUN",
-          "author_name": "JIEDUJUN",
-          "content": "洪灏新判断：美债收益率“易涨难跌”。\n\n他的逻辑：40万亿美债超三分之一近两年要再融资（口述），油价推高通胀、美联储只能加息，“这是没有解的”。但短期可能先回落再上去。\n\n他还认为买股票的预期回报或已低于债券，AGI来得比所有人想象都快。\n\n全文整理（观点非投资建议）：\nhttps://t.co/9",
-          "likes": 1,
-          "url": "https://x.com/JIEDUJUN/status/2127210136229814276",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "theme": "外汇_汇率",
-      "tweet_count": 3,
-      "engagement": 22,
-      "kol_mentions": 3,
-      "signal_strength": 48.2,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 0.333,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.333,
-        "neutral_ratio": 0.667,
-        "kol_weighted_sentiment": -0.333,
-        "engagement_weighted_sentiment": -0.02,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 2,
-        "total_count": 3
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "top_tweets": [
-        {
-          "author": "steve_hanke",
-          "author_name": "steve_hanke",
-          "content": "Last year, 30 tankers crossed the Strait of Hormuz on November 28.\n\nThis year, trackers show 2 tankers crossed on November 28.\n\nCONTRARY TO PRES. TRUM",
-          "likes": 13,
-          "url": "https://x.com/steve_hanke/status/2127239443908104462",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "LiveSquawk",
-          "author_name": "LiveSquawk",
-          "content": "North Korea’s Kim To Visit China For Possible Meeting With Xi - BBG\n\nhttps://t.co/fMOl7gSFxO",
-          "likes": 6,
-          "url": "https://x.com/LiveSquawk/status/2127216268273168502",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "JIEDUJUN",
-          "author_name": "JIEDUJUN",
-          "content": "CZ：这轮熊市比以往任何一轮都好，市场可能已接近底部  2026 年 11 月 28 日，币安创始人 CZ\n\n@cz_binance\n在曼谷币安区块链周直播中表示，本轮熊市比他此前经历过的任何一轮都好得多。相比 2022 年比特币低点 1.6 万美元、2018 年的 3100 美元和 2015 年的",
-          "likes": 0,
-          "url": "https://x.com/JIEDUJUN/status/2127256547143340120",
-          "is_kol": true,
-          "sentiment": "bearish"
         }
       ]
     }
   ],
   "top_tweets": [
     {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "GERMAN REAL RETAIL SALES YOY ACTUAL -2.1% (FORECAST -, PREVIOUS -2.3%) $MACRO",
-      "likes": 3,
-      "reposts": 0,
-      "replies": 0,
-      "views": 15248,
-      "created_at": "2026-11-30T07:00:40+00:00",
-      "url": "https://x.com/financialjuice/status/2127296738126135758",
-      "assets": [],
-      "themes": [
-        "原油_能源",
-        "美股_大盘"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "GERMAN IMPORT PRICES YOY ACTUAL 12.2% (FORECAST 11.7%, PREVIOUS 10.4%) $MACRO",
-      "likes": 2,
-      "reposts": 0,
-      "replies": 0,
-      "views": 12853,
-      "created_at": "2026-11-30T07:00:36+00:00",
-      "url": "https://x.com/financialjuice/status/2127296722476908651",
-      "assets": [],
-      "themes": [
-        "原油_能源"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "GERMAN REAL RETAIL SALES MOM ACTUAL 0.5% (FORECAST 1.5%, PREVIOUS -2.0%) $MACRO",
-      "likes": 2,
-      "reposts": 0,
-      "replies": 0,
-      "views": 12755,
-      "created_at": "2026-11-30T07:00:33+00:00",
-      "url": "https://x.com/financialjuice/status/2127296708610846987",
-      "assets": [],
-      "themes": [
-        "原油_能源",
-        "美股_大盘"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "GERMAN IMPORTS PRICES MOM ACTUAL 1.8% (FORECAST 1.4%, PREVIOUS 2.1%) $MACRO",
-      "likes": 2,
-      "reposts": 0,
-      "replies": 0,
-      "views": 13018,
-      "created_at": "2026-11-30T07:00:29+00:00",
-      "url": "https://x.com/financialjuice/status/2127296692663779472",
-      "assets": [],
-      "themes": [
-        "原油_能源"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "Iraq's Deputy PM for Energy Affairs: Talks with OPEC are ongoing to raise Iraq's oil production quota to 5.9 million barrels per day.",
-      "likes": 5,
-      "reposts": 1,
-      "replies": 1,
-      "views": 15645,
-      "created_at": "2026-11-30T06:58:18+00:00",
-      "url": "https://x.com/financialjuice/status/2127296143570702709",
-      "assets": [],
-      "themes": [
-        "原油_能源",
-        "地缘政治"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "jackli727",
-      "author_name": "jackli727",
-      "content": "临近年关，又看到很多实体店倒闭、挂上转让，有的超市所有商品低到2折清仓。你想想现在做实体赚钱有多难。如果你把做实体的那份钻劲和韧性花在币市，美股交易上，不可能做不好。",
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0,
-      "views": 825,
-      "created_at": "2026-11-30T06:34:37+00:00",
-      "url": "https://x.com/jackli727/status/2127290185352454569",
-      "assets": [],
-      "themes": [
-        "美股_大盘"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.667
-    },
-    {
-      "author": "steve_hanke",
-      "author_name": "steve_hanke",
-      "content": "My view with @MoneyLevelsShow on why gold has sold off:\n\n“Everybody wants to get into the dollar, but there aren't that many dollars around. The only way you can get them is to sell gold or silver.” https://t.co/LjUgRAG6KJ",
-      "likes": 6,
-      "reposts": 1,
-      "replies": 0,
-      "views": 5287,
-      "created_at": "2026-11-30T06:13:00+00:00",
-      "url": "https://x.com/steve_hanke/status/2127284742131188192",
+      "author": "michaeljburry",
+      "author_name": "michaeljburry",
+      "content": "Bear markets that stick around for a while tend to see the Generals stick around too, seemingly immune as speculative stocks, momentum leaders, the market corpus fall - first in sequence and then all together. https://t.co/7IYepDqFLx",
+      "likes": 40,
+      "reposts": 6,
+      "replies": 2,
+      "views": 17348,
+      "created_at": "2026-11-30T22:18:46+00:00",
+      "url": "https://x.com/michaeljburry/status/2127527785702842428",
       "assets": [
         [
-          "SOL",
-          "Solana"
-        ],
-        [
-          "XAU",
-          "黄金"
-        ],
-        [
-          "XAG",
-          "白银"
+          "ETH",
+          "以太坊"
         ]
       ],
       "themes": [
-        "黄金_贵金属",
         "加密货币",
-        "原油_能源",
-        "外汇_汇率"
+        "美股_大盘"
       ],
       "quality_score": 0.0,
       "is_kol": true,
@@ -1371,59 +1610,19 @@
       "sentiment_intensity": 0.5
     },
     {
-      "author": "LiveSquawk",
-      "author_name": "LiveSquawk",
-      "content": "RT @Reuters: China's factory sector stays in reverse, contracts for fourth time in five months https://t.co/5uQkZV6LM4",
-      "likes": 0,
-      "reposts": 7,
-      "replies": 0,
-      "views": 3243,
-      "created_at": "2026-11-30T06:12:04+00:00",
-      "url": "https://x.com/LiveSquawk/status/2127284510026801419",
-      "assets": [],
-      "themes": [
-        "原油_能源"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
       "author": "financialjuice",
       "author_name": "financialjuice",
-      "content": "JAPANESE HOUSING STARTS YOY ACTUAL -10.0% (FORECAST -6.65%, PREVIOUS -2.7%) $MACRO",
+      "content": "Nvidia CEO Jensen Huang: Interview with congressional committees Tuesday will be under oath, House Foreign Affairs Committee spokesperson says",
       "likes": 15,
-      "reposts": 1,
-      "replies": 1,
-      "views": 27237,
-      "created_at": "2026-11-30T06:11:36+00:00",
-      "url": "https://x.com/financialjuice/status/2127284389075706188",
-      "assets": [],
-      "themes": [
-        "原油_能源"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "xiaomustock",
-      "author_name": "xiaomustock",
-      "content": "还有一家生物制药公司 $TWST \nAI可以用海量算力设计大量蛋白质和抗体，但这些设计需要经过真实的合成与实验验证。 $TWST 利用硅芯片技术进行高通量DNA合成，为生物研发提供实体材料。\n细分到高通量、低成本、定制化DNA合成，这公司能排全球前三。 https://t.co/dtok5jm3JT",
-      "likes": 94,
-      "reposts": 6,
-      "replies": 16,
-      "views": 20219,
-      "created_at": "2026-11-30T05:43:24+00:00",
-      "url": "https://x.com/xiaomustock/status/2127277295908098280",
+      "reposts": 3,
+      "replies": 2,
+      "views": 20213,
+      "created_at": "2026-11-30T22:07:05+00:00",
+      "url": "https://x.com/financialjuice/status/2127524844338036830",
       "assets": [
         [
-          "TWST",
-          "TWST"
+          "NVDA",
+          "英伟达"
         ]
       ],
       "themes": [
@@ -1436,166 +1635,15 @@
       "sentiment_intensity": 0.0
     },
     {
-      "author": "caixin",
-      "author_name": "caixin",
-      "content": "Catch up with Caixin’s top stories:\n- China’s insurers seek to close gap in innovation drug coverage\n- #Beijing rejects U.S. proposal for additional 20% #tariff\n- #China signals for stronger stock market support https://t.co/v4V0JIyVgp",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 0,
-      "views": 338,
-      "created_at": "2026-11-30T05:39:00+00:00",
-      "url": "https://x.com/caixin/status/2127276184954433847",
-      "assets": [],
-      "themes": [
-        "地缘政治"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bullish",
-      "sentiment_score": 1.0,
-      "sentiment_intensity": 0.167
-    },
-    {
       "author": "LiveSquawk",
       "author_name": "LiveSquawk",
-      "content": "RT @sentdefender: Polish authorities have canceled the alert issued earlier due to the Russian attack on Ukraine, saying that the attack ha…",
-      "likes": 0,
-      "reposts": 25,
-      "replies": 0,
-      "views": 3025,
-      "created_at": "2026-11-30T05:19:31+00:00",
-      "url": "https://x.com/LiveSquawk/status/2127271285181034697",
-      "assets": [],
-      "themes": [
-        "地缘政治"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "jackli727",
-      "author_name": "jackli727",
-      "content": "若单纯只看周线—45日线这几个大级别指标，btc仍有可能下探5.5-5.2w。因为只看周线以上，目前这个位置（3）就会容易被判断是一个下跌中继，就会走（1）的行情，若如此，那么明年1月都不会有理想的反弹行情。个人不会这么看。我认为现在如果只看周线以上大级别指标并以此判断大方向是无效的，因为当前2日 https://t.co/X2GHuaCSZg",
-      "likes": 12,
+      "content": "Australia S&amp;P Global Manufacturing PMI Nov F: 49.1 (prev 48.7)",
+      "likes": 3,
       "reposts": 0,
-      "replies": 3,
-      "views": 3253,
-      "created_at": "2026-11-30T05:10:55+00:00",
-      "url": "https://x.com/jackli727/status/2127269117560492305",
-      "assets": [
-        [
-          "BTC",
-          "比特币"
-        ]
-      ],
-      "themes": [
-        "加密货币"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -0.333,
-      "sentiment_intensity": 1.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "BoJ Governor Ueda: will consider stock price impact on financial conditions from a somewhat long-term view, also factor in other elements",
-      "likes": 16,
-      "reposts": 1,
-      "replies": 0,
-      "views": 26209,
-      "created_at": "2026-11-30T05:03:18+00:00",
-      "url": "https://x.com/financialjuice/status/2127267202873331905",
-      "assets": [],
-      "themes": [
-        "宏观_利率政策"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "BoJ Governor Ueda: stock price fluctuations crucial for assessing financial conditions as they impact household spending, firms, and corporate fundraising",
-      "likes": 18,
-      "reposts": 3,
-      "replies": 0,
-      "views": 23735,
-      "created_at": "2026-11-30T05:02:59+00:00",
-      "url": "https://x.com/financialjuice/status/2127267123437125963",
-      "assets": [],
-      "themes": [
-        "宏观_利率政策"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "xiaomustock",
-      "author_name": "xiaomustock",
-      "content": "明年的大机会可能在ai制药，机器人，物理AI这三个上。\n有个有意思的是AI可以瞬间制造数以亿计的药物分子，\n但最终都需要猴子做药物测试，但是猴子繁殖速度有生物限制，\n美股有一家公司就是做猴子繁育的 $CRL \n11月的财报也是业绩暴增。\n猴子能成AI制药的瓶颈😂。 https://t.co/pDJnJVopLt",
-      "likes": 309,
-      "reposts": 36,
-      "replies": 63,
-      "views": 54916,
-      "created_at": "2026-11-30T05:02:13+00:00",
-      "url": "https://x.com/xiaomustock/status/2127266928813367403",
-      "assets": [
-        [
-          "CRL",
-          "CRL"
-        ]
-      ],
-      "themes": [
-        "公司_财报",
-        "美股_大盘"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "aleabitoreddit",
-      "author_name": "aleabitoreddit",
-      "content": "2024 年 AI 事故报告：“数错了 strawberry 这个单词中字母 R 的个数”\n\n2026 年 AI 事故报告：“AI 可能已经破解了 2048 位 RSA 加密算法.”（马斯克也听说了这个传闻)\n\n嗯，我还是看好 AI https://t.co/ABLsHqp3Wv",
-      "likes": 238,
-      "reposts": 13,
-      "replies": 41,
-      "views": 63614,
-      "created_at": "2026-11-30T05:01:53+00:00",
-      "url": "https://x.com/aleabitoreddit/status/2127266845942329831",
-      "assets": [],
-      "themes": [
-        "加密货币"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bullish",
-      "sentiment_score": 1.0,
-      "sentiment_intensity": 0.5
-    },
-    {
-      "author": "LiveSquawk",
-      "author_name": "LiveSquawk",
-      "content": "Japan Housing Starts (Y/Y) Oct: -10.0% (est -6.7%; prev -2.7%)\n\n- Annualised Housing Starts: 0.715M (est 0.732M; prev 0.714M)",
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0,
-      "views": 6946,
-      "created_at": "2026-11-30T05:01:06+00:00",
-      "url": "https://x.com/LiveSquawk/status/2127266649497870387",
+      "replies": 1,
+      "views": 5070,
+      "created_at": "2026-11-30T22:02:25+00:00",
+      "url": "https://x.com/LiveSquawk/status/2127523671057027496",
       "assets": [],
       "themes": [
         "原油_能源"
@@ -1607,24 +1655,18 @@
       "sentiment_intensity": 0.0
     },
     {
-      "author": "steve_hanke",
-      "author_name": "steve_hanke",
-      "content": "Trump said: “There is very little happening right now in Gaza.”\n\nREALLY?\n\nGaza's Health Ministry reports that TWO (2) Palestinians have been killed by Israeli forces in the past 24 hours. https://t.co/I5etHIRWzU",
-      "likes": 31,
-      "reposts": 13,
-      "replies": 3,
-      "views": 5763,
-      "created_at": "2026-11-30T05:00:00+00:00",
-      "url": "https://x.com/steve_hanke/status/2127266372044615842",
-      "assets": [
-        [
-          "ETH",
-          "以太坊"
-        ]
-      ],
+      "author": "financialjuice",
+      "author_name": "financialjuice",
+      "content": "AUSTRALIAN MANUFACTURING PMI FINAL ACTUAL 49.1 (FORECAST -, PREVIOUS 48.7) $MACRO",
+      "likes": 5,
+      "reposts": 0,
+      "replies": 1,
+      "views": 19235,
+      "created_at": "2026-11-30T22:00:25+00:00",
+      "url": "https://x.com/financialjuice/status/2127523167706964311",
+      "assets": [],
       "themes": [
-        "地缘政治",
-        "加密货币"
+        "原油_能源"
       ],
       "quality_score": 0.0,
       "is_kol": true,
@@ -1633,15 +1675,185 @@
       "sentiment_intensity": 0.0
     },
     {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "BoJ governor Ueda: next year's wage talks likely to lead to increases similar to this year",
+      "author": "KobeissiLetter",
+      "author_name": "KobeissiLetter",
+      "content": "Inflationary pressures are surging in the US manufacturing sector:\n\nThe Richmond Fed Manufacturing Index's prices paid component jumped +0.5 percentage points in November, to an annualized 7.6%, its highest since February 2023.\n\nThis marks the 4th consecutive monthly acceleration https://t.co/txFMAj7nI9",
+      "likes": 166,
+      "reposts": 18,
+      "replies": 30,
+      "views": 51173,
+      "created_at": "2026-11-30T21:58:24+00:00",
+      "url": "https://x.com/KobeissiLetter/status/2127522661966229863",
+      "assets": [],
+      "themes": [
+        "宏观_利率政策"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bullish",
+      "sentiment_score": 0.333,
+      "sentiment_intensity": 0.5
+    },
+    {
+      "author": "unusual_whales",
+      "author_name": "unusual_whales",
+      "content": "BREAKING: Our Trading Journal is live, and it's the biggest thing we've built this year.  \n\nLink your broker in a minute (read-only) and get every trade graded, a P&amp;L calendar, live positions, your Trade Rank against verified traders, and top traders' moves in real time. https://t.co/7LEV3pHw99",
+      "likes": 6,
+      "reposts": 1,
+      "replies": 3,
+      "views": 30730,
+      "created_at": "2026-11-30T21:58:00+00:00",
+      "url": "https://x.com/unusual_whales/status/2127522559185113478",
+      "assets": [],
+      "themes": [
+        "原油_能源"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bullish",
+      "sentiment_score": 1.0,
+      "sentiment_intensity": 0.333
+    },
+    {
+      "author": "TheStalwart",
+      "author_name": "TheStalwart",
+      "content": "RT @WarrenPies: Hard to take this article seriously.\n\nAuthor cites the decline in Ornn B200s from 11/8 to 11/24, which is the square highli…",
+      "likes": 0,
+      "reposts": 19,
+      "replies": 0,
+      "views": 698,
+      "created_at": "2026-11-30T21:55:33+00:00",
+      "url": "https://x.com/TheStalwart/status/2127521944392327387",
+      "assets": [],
+      "themes": [
+        "地缘政治"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.333
+    },
+    {
+      "author": "ripster47",
+      "author_name": "ripster47",
+      "content": "RT @ripster47: $GOOGL Google's new AI model Neon/Carbon are now one of best vs Claude and others\n\nIt joined late but its performing better…",
+      "likes": 0,
+      "reposts": 4,
+      "replies": 0,
+      "views": 0,
+      "created_at": "2026-11-30T21:51:20+00:00",
+      "url": "https://x.com/ripster47/status/2127520880787948016",
+      "assets": [
+        [
+          "GOOGL",
+          "谷歌"
+        ]
+      ],
+      "themes": [
+        "AI_科技"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "MorganHousel",
+      "author_name": "MorganHousel",
+      "content": "Trillions of dollars in the global financial system relies on this logic. https://t.co/l6dxKeLW2f",
+      "likes": 65,
+      "reposts": 9,
+      "replies": 8,
+      "views": 5835,
+      "created_at": "2026-11-30T21:49:31+00:00",
+      "url": "https://x.com/MorganHousel/status/2127520425257435483",
+      "assets": [],
+      "themes": [
+        "外汇_汇率"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "bespokeinvest",
+      "author_name": "bespokeinvest",
+      "content": "Question of the Day #13\n\nOn a 12-hour digital clock, how many times a day does the display read the same forward and backward, like 12:21 or 4:54?\n\nReply with A, B, C or D 👇 https://t.co/V4YklAdphc",
+      "likes": 3,
+      "reposts": 0,
+      "replies": 0,
+      "views": 2561,
+      "created_at": "2026-11-30T21:45:06+00:00",
+      "url": "https://x.com/bespokeinvest/status/2127519312764096581",
+      "assets": [],
+      "themes": [
+        "地缘政治"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "steve_hanke",
+      "author_name": "steve_hanke",
+      "content": "#VNZWatch🇻🇪: Today, I measure Venezuela's inflation at a PUNISHING 204%/yr.\n\nThat's the WORLD'S 2ND HIGHEST rate of inflation, behind Sudan.\n\nIT'S TIME TO DUMP THE WORLD'S WORST CURRENCY, THE BOLÍVAR, AND OFFICIALLY REPLACE IT WITH THE USD. https://t.co/YwFBGjj0Nv",
       "likes": 13,
+      "reposts": 4,
+      "replies": 1,
+      "views": 4561,
+      "created_at": "2026-11-30T21:40:00+00:00",
+      "url": "https://x.com/steve_hanke/status/2127518029349081319",
+      "assets": [],
+      "themes": [
+        "宏观_利率政策"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.333
+    },
+    {
+      "author": "LiveSquawk",
+      "author_name": "LiveSquawk",
+      "content": "RT @business: Here’s what you need to know to start your day: Morning Briefing Asia https://t.co/YcvJvTp5OC",
+      "likes": 0,
       "reposts": 2,
       "replies": 0,
-      "views": 22020,
-      "created_at": "2026-11-30T04:59:59+00:00",
-      "url": "https://x.com/financialjuice/status/2127266369703969045",
+      "views": 2914,
+      "created_at": "2026-11-30T21:37:56+00:00",
+      "url": "https://x.com/LiveSquawk/status/2127517509754458322",
+      "assets": [
+        [
+          "IEF",
+          "美债7-10年ETF"
+        ]
+      ],
+      "themes": [
+        "美债_固定收益"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "LiveSquawk",
+      "author_name": "LiveSquawk",
+      "content": "RT @ReutersBiz: ECB's Lagarde urges governments to pick female central bankers https://t.co/2LFSx6zsXJ",
+      "likes": 0,
+      "reposts": 1,
+      "replies": 0,
+      "views": 3092,
+      "created_at": "2026-11-30T21:35:43+00:00",
+      "url": "https://x.com/LiveSquawk/status/2127516951069270450",
       "assets": [],
       "themes": [
         "宏观_利率政策"
@@ -1651,9 +1863,195 @@
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "sentiment_intensity": 0.0
+    },
+    {
+      "author": "LiveSquawk",
+      "author_name": "LiveSquawk",
+      "content": "RT @SCMPNews: Nvidia adds security safeguards ahead of Jensen Huang’s US Congress interview https://t.co/ya0LsfKMTg",
+      "likes": 0,
+      "reposts": 2,
+      "replies": 0,
+      "views": 3330,
+      "created_at": "2026-11-30T21:32:02+00:00",
+      "url": "https://x.com/LiveSquawk/status/2127516027085004874",
+      "assets": [
+        [
+          "NVDA",
+          "英伟达"
+        ]
+      ],
+      "themes": [
+        "AI_科技"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "SCMPNews",
+      "author_name": "SCMPNews",
+      "content": "Nvidia adds security safeguards ahead of Jensen Huang’s US Congress interview https://t.co/ya0LsfKMTg",
+      "likes": 4,
+      "reposts": 2,
+      "replies": 0,
+      "views": 4030,
+      "created_at": "2026-11-30T21:31:21+00:00",
+      "url": "https://x.com/SCMPNews/status/2127515852996018319",
+      "assets": [
+        [
+          "NVDA",
+          "英伟达"
+        ]
+      ],
+      "themes": [
+        "AI_科技"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "LiveSquawk",
+      "author_name": "LiveSquawk",
+      "content": "RT @ColeGotTweets: The BVIV Index perpetual future on @HyperliquidX just crossed $15M in cumulative volume. \n\nThis is the leading BTC volat…",
+      "likes": 0,
+      "reposts": 5,
+      "replies": 0,
+      "views": 3484,
+      "created_at": "2026-11-30T21:28:29+00:00",
+      "url": "https://x.com/LiveSquawk/status/2127515131609481458",
+      "assets": [
+        [
+          "BTC",
+          "比特币"
+        ]
+      ],
+      "themes": [
+        "加密货币"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "SawyerMerritt",
+      "author_name": "SawyerMerritt",
+      "content": "Cybercab rides are definitely launching in Florida soon",
+      "likes": 1038,
+      "reposts": 70,
+      "replies": 60,
+      "views": 28321,
+      "created_at": "2026-11-30T21:28:22+00:00",
+      "url": "https://x.com/SawyerMerritt/status/2127515104153608652",
+      "assets": [],
+      "themes": [
+        "加密货币"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "aleabitoreddit",
+      "author_name": "aleabitoreddit",
+      "content": "Gathered my thoughts... $SIVE is cooking uber hard:\n\n- $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization)\n\n- WT imminent 100mW orders, with 2-3 more pluggable player introductions.\n\n- Hyperscaler discussions to secure significant 100mW",
+      "likes": 469,
+      "reposts": 37,
+      "replies": 37,
+      "views": 48955,
+      "created_at": "2026-11-30T21:18:24+00:00",
+      "url": "https://x.com/aleabitoreddit/status/2127512596471562497",
+      "assets": [
+        [
+          "SIVE",
+          "SIVE"
+        ]
+      ],
+      "themes": [
+        "原油_能源",
+        "公司_财报"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.167
+    },
+    {
+      "author": "PeterLBrandt",
+      "author_name": "PeterLBrandt",
+      "content": "Druck is referring to the reliability of patterns to predict or forecast prices. That should not be the function of charts. Remember, Stan looks at many many charts each day. That should tell you something",
+      "likes": 24,
+      "reposts": 0,
+      "replies": 2,
+      "views": 18198,
+      "created_at": "2026-11-30T21:16:16+00:00",
+      "url": "https://x.com/PeterLBrandt/status/2127512058510131239",
+      "assets": [
+        [
+          "ETH",
+          "以太坊"
+        ]
+      ],
+      "themes": [
+        "加密货币"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.167
+    },
+    {
+      "author": "LiveSquawk",
+      "author_name": "LiveSquawk",
+      "content": "RT @IranIntl_En: US Treasury Secretary Scott Bessent on Monday mocked Iran’s Revolutionary Guards and political leaders over the collapse o…",
+      "likes": 0,
+      "reposts": 4,
+      "replies": 0,
+      "views": 0,
+      "created_at": "2026-11-30T21:15:55+00:00",
+      "url": "https://x.com/LiveSquawk/status/2127511968235790451",
+      "assets": [],
+      "themes": [
+        "美债_固定收益",
+        "原油_能源",
+        "地缘政治"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.667
     }
   ],
   "kol_summary": [
+    {
+      "author": "KobeissiLetter",
+      "author_name": "KobeissiLetter",
+      "content": "BREAKING: Nvidia, $NVDA, is considering replacing its current board members after the Jensen Huang situation, per Semafor.\n\nThe move would reportedly be a \"response to criticism\" about the board's handling of the Jensen Huang situation.\n\nNvidia's stock is moving higher on the",
+      "likes": 9331,
+      "url": "https://x.com/KobeissiLetter/status/2127435945951600909",
+      "assets": [
+        [
+          "NVDA",
+          "英伟达"
+        ]
+      ],
+      "themes": [
+        "AI_科技"
+      ],
+      "sentiment": "bullish",
+      "sentiment_score": 1.0
+    },
     {
       "author": "BillAckman",
       "author_name": "BillAckman",
@@ -1668,6 +2066,50 @@
       ],
       "sentiment": "bearish",
       "sentiment_score": -1.0
+    },
+    {
+      "author": "KobeissiLetter",
+      "author_name": "KobeissiLetter",
+      "content": "BREAKING: Tesla stock, $TSLA, surges over +6% on reports that the company is moving toward an all-stock merger with SpaceX, $SPCX, by as soon as year-end. https://t.co/LUOVj0M3dM",
+      "likes": 6419,
+      "url": "https://x.com/KobeissiLetter/status/2127386290718994748",
+      "assets": [
+        [
+          "TSLA",
+          "特斯拉"
+        ],
+        [
+          "SPCX",
+          "SPCX"
+        ]
+      ],
+      "themes": [
+        "原油_能源",
+        "公司_财报",
+        "地缘政治"
+      ],
+      "sentiment": "bullish",
+      "sentiment_score": 1.0
+    },
+    {
+      "author": "KobeissiLetter",
+      "author_name": "KobeissiLetter",
+      "content": "Nvidia, $NVDA, now has:\n\n1. Jensen Huang back as CEO and President\n\n2. National security \"assurances\" from the US government\n\n3. Management guiding +75% growth in next year's revenue to ~$750 billion\n\n4. President Trump announcing two new chips coming that will make Blackwell",
+      "likes": 5546,
+      "url": "https://x.com/KobeissiLetter/status/2127393458579267996",
+      "assets": [
+        [
+          "NVDA",
+          "英伟达"
+        ]
+      ],
+      "themes": [
+        "AI_科技",
+        "原油_能源",
+        "公司_财报"
+      ],
+      "sentiment": "bullish",
+      "sentiment_score": 1.0
     },
     {
       "author": "KobeissiLetter",
@@ -1688,6 +2130,19 @@
       "themes": [
         "AI_科技",
         "加密货币"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "author": "chamath",
+      "author_name": "chamath",
+      "content": "9% of all adults in the US are millionaires…\n\nCongrats to the 9% for working hard and having agency. You should be proud of yourself. \n\nDoesn’t mean that others don’t work hard or have agency, but you made it. Many others will follow in your footsteps.",
+      "likes": 2990,
+      "url": "https://x.com/chamath/status/2127453290904551788",
+      "assets": [],
+      "themes": [
+        "公司_财报"
       ],
       "sentiment": "neutral",
       "sentiment_score": 0.0
@@ -1717,6 +2172,106 @@
       "sentiment_score": 1.0
     },
     {
+      "author": "KobeissiLetter",
+      "author_name": "KobeissiLetter",
+      "content": "US Technology Stocks From November 2026 Lows:\n\n1. SanDisk, $SNDK: +41%\n2. Nebius, $NBIS: +31%\n3. CoreWeave, $CRWV: +31%\n4. Western Digital, $WDC: +31%\n5. Dell, $DELL: +27%\n6. Micron, $MU: +26%\n7. Seagate, $STX: +26%\n8. Marvell Technology, $MRVL: +26%\n9. Arm, $ARM: +24%\n10. Tesla,",
+      "likes": 2195,
+      "url": "https://x.com/KobeissiLetter/status/2127428108407939165",
+      "assets": [
+        [
+          "SNDK",
+          "SNDK"
+        ],
+        [
+          "NBIS",
+          "NBIS"
+        ],
+        [
+          "CRWV",
+          "CRWV"
+        ],
+        [
+          "WDC",
+          "WDC"
+        ],
+        [
+          "DELL",
+          "DELL"
+        ],
+        [
+          "MU",
+          "MU"
+        ],
+        [
+          "STX",
+          "STX"
+        ],
+        [
+          "MRVL",
+          "MRVL"
+        ],
+        [
+          "ARM",
+          "ARM"
+        ],
+        [
+          "TSLA",
+          "特斯拉"
+        ]
+      ],
+      "themes": [
+        "原油_能源"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "author": "DeItAone",
+      "author_name": "DeItAone",
+      "content": "$NVDA  — NVIDIA ANNOUNCES MASSIVE 200,000+ GPU AI BUILDOUT IN ISRAEL\n\nNvidia has announced a major AI infrastructure expansion in Israel, partnering with Crusoe, Highrise AI, Nebius ($NBIS) and SDS AI.\n\nMore than 200,000 Nvidia GPUs are set to come online through 2030, expanding",
+      "likes": 2121,
+      "url": "https://x.com/DeItAone/status/2127448635785072839",
+      "assets": [
+        [
+          "NVDA",
+          "英伟达"
+        ],
+        [
+          "NBIS",
+          "NBIS"
+        ],
+        [
+          "USO",
+          "原油ETF"
+        ]
+      ],
+      "themes": [
+        "AI_科技",
+        "原油_能源",
+        "地缘政治"
+      ],
+      "sentiment": "bullish",
+      "sentiment_score": 1.0
+    },
+    {
+      "author": "CathieDWood",
+      "author_name": "CathieDWood",
+      "content": "Tesla’s business is transforming dramatically: ~6.5 million driverless robotaxi miles with no major incidents and an Optimus humanoid line in Fremont. In our view, Tesla’s Board composition and tenure matter more than ever in this SI Revolution. Voting closes Wednesday. $TSLA",
+      "likes": 2065,
+      "url": "https://x.com/CathieDWood/status/2127479801795822044",
+      "assets": [
+        [
+          "TSLA",
+          "特斯拉"
+        ]
+      ],
+      "themes": [
+        "原油_能源"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
       "author": "unusual_whales",
       "author_name": "unusual_whales",
       "content": "Rising grocery bills are now a top reason Americans cutt back on Black Friday, per Fortune.\n\n68% of shoppers cite grocery costs, up from 57% last year. 41% plan to spend less on the holidays, and 64% think retailers hike prices before sales.",
@@ -1732,52 +2287,31 @@
     {
       "author": "KobeissiLetter",
       "author_name": "KobeissiLetter",
-      "content": "BREAKING: Nasdaq 100 futures extend gains to +1%, now up nearly +8% over the last week. https://t.co/Y3R4oKDi5e",
-      "likes": 1554,
-      "url": "https://x.com/KobeissiLetter/status/2127250935164342601",
-      "assets": [],
+      "content": "BREAKING: Anthropic stock, $ANT, surges over +10% and rises above $101/share.\n\nThe stock is now +22% above its IPO price. https://t.co/U6fLFV61u9",
+      "likes": 1996,
+      "url": "https://x.com/KobeissiLetter/status/2127449897418809430",
+      "assets": [
+        [
+          "ANT",
+          "ANT"
+        ]
+      ],
       "themes": [
-        "AI_科技"
+        "公司_财报"
       ],
       "sentiment": "bullish",
       "sentiment_score": 1.0
     },
     {
-      "author": "aleabitoreddit",
-      "author_name": "aleabitoreddit",
-      "content": "日本のみんな、もう安心だ！ キオクシア（285A）を救いに、レオポルド率いるSituational Awarenessがやってきたぞ\n\n（なにせ保有額トップの銘柄なので） https://t.co/SNtMHB2BWD",
-      "likes": 886,
-      "url": "https://x.com/aleabitoreddit/status/2127212165463712176",
-      "assets": [],
-      "themes": [
-        "地缘政治"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0.0
-    },
-    {
-      "author": "KobeissiLetter",
-      "author_name": "KobeissiLetter",
-      "content": "BREAKING: Foreign purchases of US stocks surged +43% YoY in the first 9 months of 2026, to a record +$671 billion.\n\nThis marks the 5th consecutive annual increase, following -$300 billion in sales during the 2022 bear market.\n\nIn August and September alone, investors outside the https://t.co/hV8dTCTrtw",
-      "likes": 727,
-      "url": "https://x.com/KobeissiLetter/status/2127217018826789314",
-      "assets": [],
-      "themes": [
-        "美股_大盘"
-      ],
-      "sentiment": "bullish",
-      "sentiment_score": 0.333
-    },
-    {
-      "author": "CathieDWood",
-      "author_name": "CathieDWood",
-      "content": "As usual, @cburniske is on the mark: bitcoin is an anti-fragile asset in an open-source ecosystem that now is on to and defending against AI-enabled hackers. Crypto probably is faring much better than banks with closed software ecosystems cobbled together through acquisitions.",
-      "likes": 621,
-      "url": "https://x.com/CathieDWood/status/2127245083045138920",
+      "author": "SawyerMerritt",
+      "author_name": "SawyerMerritt",
+      "content": "The European Union has confirmed it could vote on the approval of Tesla’s FSD (Supervised), now renamed Tesla Assisted Driving in Europe, on December 15, 2026.\n\nThe EU says it is preparing a draft implementing decision following the Netherlands’ submission of proposed changes to",
+      "likes": 1841,
+      "url": "https://x.com/SawyerMerritt/status/2127422031062802652",
       "assets": [
         [
-          "BTC",
-          "比特币"
+          "TSLA",
+          "特斯拉"
         ],
         [
           "ETH",
@@ -1785,64 +2319,7 @@
         ]
       ],
       "themes": [
-        "加密货币",
-        "公司_财报",
-        "地缘政治"
-      ],
-      "sentiment": "bullish",
-      "sentiment_score": 1.0
-    },
-    {
-      "author": "biancoresearch",
-      "author_name": "biancoresearch",
-      "content": "This is astonishing...\n\nThe Diary Of A CEO podcast has a closing tradition where each guest leaves a question for the next guest. When investor Steve Eisman wrapped up his appearance last week, he used that handoff to ask the next guest, Senator Bernie Sanders (I, VT), whether he",
-      "likes": 445,
-      "url": "https://x.com/biancoresearch/status/2127248591869587555",
-      "assets": [
-        [
-          "ETH",
-          "以太坊"
-        ]
-      ],
-      "themes": [
-        "加密货币",
-        "原油_能源"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0.0
-    },
-    {
-      "author": "xiaomustock",
-      "author_name": "xiaomustock",
-      "content": "明年的大机会可能在ai制药，机器人，物理AI这三个上。\n有个有意思的是AI可以瞬间制造数以亿计的药物分子，\n但最终都需要猴子做药物测试，但是猴子繁殖速度有生物限制，\n美股有一家公司就是做猴子繁育的 $CRL \n11月的财报也是业绩暴增。\n猴子能成AI制药的瓶颈😂。 https://t.co/pDJnJVopLt",
-      "likes": 309,
-      "url": "https://x.com/xiaomustock/status/2127266928813367403",
-      "assets": [
-        [
-          "CRL",
-          "CRL"
-        ]
-      ],
-      "themes": [
-        "公司_财报",
-        "美股_大盘"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0.0
-    },
-    {
-      "author": "Markzandi",
-      "author_name": "Markzandi",
-      "content": "The AI industry has a looming math problem – one it is unlikely to solve without some financial pain. While the industry’s revenues are growing rapidly – set to top $200 billion this year – they are barely enough to cover the industry’s costs and provide stock and bond investors https://t.co/yTLgtDJnMP",
-      "likes": 300,
-      "url": "https://x.com/Markzandi/status/2127209781920190890",
-      "assets": [
-        [
-          "SOL",
-          "Solana"
-        ]
-      ],
-      "themes": [
+        "外汇_汇率",
         "加密货币",
         "原油_能源",
         "公司_财报"
@@ -1851,64 +2328,37 @@
       "sentiment_score": 0.0
     },
     {
-      "author": "TheStalwart",
-      "author_name": "TheStalwart",
-      "content": "In a referendum, 62% of Taiwanese voters supported reviving its nuclear energy industry https://t.co/P1nqk1HOTc",
-      "likes": 292,
-      "url": "https://x.com/TheStalwart/status/2127188441829978536",
-      "assets": [],
-      "themes": [
-        "原油_能源",
-        "地缘政治"
-      ],
-      "sentiment": "bullish",
-      "sentiment_score": 1.0
-    },
-    {
-      "author": "aleabitoreddit",
-      "author_name": "aleabitoreddit",
-      "content": "2024 年 AI 事故报告：“数错了 strawberry 这个单词中字母 R 的个数”\n\n2026 年 AI 事故报告：“AI 可能已经破解了 2048 位 RSA 加密算法.”（马斯克也听说了这个传闻)\n\n嗯，我还是看好 AI https://t.co/ABLsHqp3Wv",
-      "likes": 238,
-      "url": "https://x.com/aleabitoreddit/status/2127266845942329831",
-      "assets": [],
-      "themes": [
-        "加密货币"
-      ],
-      "sentiment": "bullish",
-      "sentiment_score": 1.0
-    },
-    {
-      "author": "traderstewie",
-      "author_name": "traderstewie",
-      "content": "$SOXL Chart Request! \n\nAfter a multi-week correction $SOXL printed a few days of very high volume selling near lows. This is a classic capitulation selling often seen at the crescendo phase of a nasty pullback phase. \nThis sort of volume is a good indication of a potential https://t.co/DVTbFiVHu7",
-      "likes": 206,
-      "url": "https://x.com/traderstewie/status/2127228687372399007",
+      "author": "steve_hanke",
+      "author_name": "steve_hanke",
+      "content": "#TurkeyWatch🇹🇷: Following a Cabinet meeting, President Erdoğan addressed the investment fund scandal:\n\n\"Without taking a single step back, we will remove this matter entirely from the nation's agenda.\"\n\nPRES. ERDOĞAN'S SOLUTION TO THE FUND SCANDAL = SWEEP IT UNDER THE CARPET. https://t.co/UQIvIHoM4o",
+      "likes": 1752,
+      "url": "https://x.com/steve_hanke/status/2127441525340573946",
       "assets": [
         [
-          "SOXL",
-          "半导体三倍做多"
+          "SOL",
+          "Solana"
         ]
       ],
       "themes": [
-        "美债_固定收益",
-        "AI_科技",
-        "美股_大盘"
+        "加密货币"
       ],
-      "sentiment": "bearish",
-      "sentiment_score": -1.0
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
-      "author": "xiaomustock",
-      "author_name": "xiaomustock",
-      "content": "强迫症终于好了，\n俩个a股账户都不亏。\n东方财富这个真是艰难回本。\n感谢主力不杀之恩。 https://t.co/85Z7svRkIi",
-      "likes": 161,
-      "url": "https://x.com/xiaomustock/status/2127242579440013736",
+      "author": "SawyerMerritt",
+      "author_name": "SawyerMerritt",
+      "content": "The first Cybertruck deliveries started 3 years ago today.\n\nThrowback to the delivery event at Giga Texas 📐 https://t.co/JbTkzH2yL4",
+      "likes": 1724,
+      "url": "https://x.com/SawyerMerritt/status/2127428236950810772",
       "assets": [],
       "themes": [
-        "A股_港股"
+        "原油_能源"
       ],
       "sentiment": "neutral",
       "sentiment_score": 0.0
     }
-  ]
+  ],
+  "source": "hybrid",
+  "version": "2.0-hybrid"
 }
