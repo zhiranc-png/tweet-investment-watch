@@ -1,56 +1,68 @@
 {
-  "generated_at": "2026-12-06T07:53:00.031398",
+  "generated_at": "2026-12-06T12:01:29.373001",
   "stats": {
-    "total_tweets": 43,
-    "kol_tweets": 43,
-    "unique_authors": 26,
-    "kol_count": 26,
-    "total_likes": 23231,
-    "total_reposts": 1990,
-    "total_replies": 1650,
-    "total_views": 2612284,
+    "total_tweets": 121,
+    "kol_tweets": 68,
+    "unique_authors": 36,
+    "kol_count": 36,
+    "total_likes": 26320,
+    "total_reposts": 8292,
+    "total_replies": 2083,
+    "total_views": 3112646,
     "unique_assets": 12,
-    "unique_themes": 10
+    "unique_themes": 10,
+    "classified_tweets": 68,
+    "kols_total": 92,
+    "kols_ok": 92
   },
   "overall_market_sentiment": {
-    "consensus_score": 0.333,
-    "opinion_density": 0.349,
-    "kol_consensus": 0.333,
-    "bull_ratio": 0.116,
-    "bear_ratio": 0.233,
-    "neutral_ratio": 0.651,
-    "kol_weighted_sentiment": -0.116,
-    "engagement_weighted_sentiment": 0.088,
-    "bull_count": 5,
-    "bear_count": 10,
-    "neutral_count": 28,
-    "total_count": 43
+    "consensus_score": 0.3,
+    "opinion_density": 0.294,
+    "kol_consensus": 0.3,
+    "bull_ratio": 0.103,
+    "bear_ratio": 0.191,
+    "neutral_ratio": 0.706,
+    "kol_weighted_sentiment": -0.079,
+    "engagement_weighted_sentiment": 0.068,
+    "bull_count": 7,
+    "bear_count": 13,
+    "neutral_count": 48,
+    "total_count": 68
   },
   "top_assets": [
     {
       "symbol": "BTC",
       "name": "比特币",
-      "mention_count": 6,
-      "engagement": 164,
-      "kol_mentions": 6,
+      "mention_count": 9,
+      "engagement": 783,
+      "kol_mentions": 9,
       "signal_strength": 83.3,
       "consensus": {
         "consensus_score": 0.333,
-        "opinion_density": 0.5,
+        "opinion_density": 0.333,
         "kol_consensus": 0.333,
-        "bull_ratio": 0.167,
-        "bear_ratio": 0.333,
-        "neutral_ratio": 0.5,
-        "kol_weighted_sentiment": -0.167,
-        "engagement_weighted_sentiment": 0.011,
+        "bull_ratio": 0.111,
+        "bear_ratio": 0.222,
+        "neutral_ratio": 0.667,
+        "kol_weighted_sentiment": -0.111,
+        "engagement_weighted_sentiment": -0.001,
         "bull_count": 1,
         "bear_count": 2,
-        "neutral_count": 3,
-        "total_count": 6
+        "neutral_count": 6,
+        "total_count": 9
       },
       "reliability": "可靠",
       "sample_reliable": true,
       "sample_tweets": [
+        {
+          "author": "charliebilello",
+          "author_name": "charliebilello",
+          "content": "Bitcoin fell 43% over the last 4 weeks, its 4th biggest 4-week decline in history.\n\nFollowing the 14 other biggest 4-week declines, Bitcoin was higher 3 years later every single time.\n\nIs this time di",
+          "likes": 468,
+          "url": "https://x.com/charliebilello/status/2129423714525528084",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
         {
           "author": "RyanDetrick",
           "author_name": "RyanDetrick",
@@ -79,48 +91,39 @@
           "sentiment": "neutral"
         },
         {
-          "author": "MikeZaccardi",
-          "author_name": "MikeZaccardi",
-          "content": "Gold is having a great year in bitcoin terms.. YTD sub-asset class returns GS\n\nRussell 1000 Value putting together a stellar 2026 https://t.co/jMSd2ryb68",
-          "likes": 6,
-          "url": "https://x.com/MikeZaccardi/status/2129380564461289915",
+          "author": "qinbafrank",
+          "author_name": "qinbafrank",
+          "content": "Bitget也开始行动，成立抗量子研究实验室。看介绍核心成员已经在内部干了一年，实验室本身不只盯“什么时候量子机能打穿ECDSA”，还同时评估量子计算和AI驱动的密码分析，跟踪BTC、ETH、SOL的升级提案，并且在自己的钱包、托管架构上做密码学敏捷性准备。",
+          "likes": 16,
+          "url": "https://x.com/qinbafrank/status/2129467309370835022",
           "is_kol": true,
-          "sentiment": "bearish"
-        },
-        {
-          "author": "KitcoNewsNOW",
-          "author_name": "KitcoNewsNOW",
-          "content": "RT @MooninPapa: Bitcoin can print a TBT Wave trough before a TBO Close Short, but that doesn’t make it a buy signal. I walk through real ch…",
-          "likes": 0,
-          "url": "https://x.com/KitcoNewsNOW/status/2129391851136602513",
-          "is_kol": true,
-          "sentiment": "bearish"
+          "sentiment": "neutral"
         }
       ]
     },
     {
       "symbol": "ETH",
       "name": "以太坊",
-      "mention_count": 4,
-      "engagement": 6727,
-      "kol_mentions": 4,
-      "signal_strength": 60.0,
+      "mention_count": 6,
+      "engagement": 6752,
+      "kol_mentions": 6,
+      "signal_strength": 100.0,
       "consensus": {
         "consensus_score": 1.0,
-        "opinion_density": 0.25,
+        "opinion_density": 0.167,
         "kol_consensus": 1.0,
         "bull_ratio": 0.0,
-        "bear_ratio": 0.25,
-        "neutral_ratio": 0.75,
-        "kol_weighted_sentiment": -0.25,
-        "engagement_weighted_sentiment": -0.002,
+        "bear_ratio": 0.167,
+        "neutral_ratio": 0.833,
+        "kol_weighted_sentiment": -0.185,
+        "engagement_weighted_sentiment": -0.003,
         "bull_count": 0,
         "bear_count": 1,
-        "neutral_count": 3,
-        "total_count": 4
+        "neutral_count": 5,
+        "total_count": 6
       },
-      "reliability": "数据不足",
-      "sample_reliable": false,
+      "reliability": "可靠",
+      "sample_reliable": true,
       "sample_tweets": [
         {
           "author": "unusual_whales",
@@ -128,6 +131,24 @@
           "content": "BREAKING: Soldiers at Fort Hood were told to film Nidal Hasan's firing squad execution from multiple angles so Hegseth and other officials may post it on social media, per CBS.",
           "likes": 6291,
           "url": "https://x.com/unusual_whales/status/2129356875967938592",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "qinbafrank",
+          "author_name": "qinbafrank",
+          "content": "Bitget也开始行动，成立抗量子研究实验室。看介绍核心成员已经在内部干了一年，实验室本身不只盯“什么时候量子机能打穿ECDSA”，还同时评估量子计算和AI驱动的密码分析，跟踪BTC、ETH、SOL的升级提案，并且在自己的钱包、托管架构上做密码学敏捷性准备。",
+          "likes": 16,
+          "url": "https://x.com/qinbafrank/status/2129467309370835022",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "jackli727",
+          "author_name": "jackli727",
+          "content": "eth：今天反抽的阻力1404-1434（防守1450）。最大压力1474-1482（防守1500）。短线上空这两个范围。\n\n今天的反弹是8-12小时下跌动能减弱的反抽，起涨点是昨晚低点1242，低点不会一下收到1316之上。故1400以上的空单依然1366、1336、1316分批止盈。1300以下不追。 https://t.co/YjVsB7z3Tv",
+          "likes": 8,
+          "url": "https://x.com/jackli727/status/2129469123977437187",
           "is_kol": true,
           "sentiment": "neutral"
         },
@@ -148,13 +169,234 @@
           "url": "https://x.com/MishGEA/status/2129371052115738686",
           "is_kol": true,
           "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "XAU",
+      "name": "黄金",
+      "mention_count": 4,
+      "engagement": 930,
+      "kol_mentions": 4,
+      "signal_strength": 56.1,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.25,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.25,
+        "neutral_ratio": 0.75,
+        "kol_weighted_sentiment": -0.192,
+        "engagement_weighted_sentiment": 0.019,
+        "bull_count": 0,
+        "bear_count": 1,
+        "neutral_count": 3,
+        "total_count": 4
+      },
+      "reliability": "数据不足",
+      "sample_reliable": false,
+      "sample_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: Global central banks purchased +40 tonnes of gold in October, marking their 7th consecutive monthly purchase.\n\nThis follows +60 tonnes in September and +39 tonnes in August.\n\nThis also bring",
+          "likes": 635,
+          "url": "https://x.com/KobeissiLetter/status/2129364184802439348",
+          "is_kol": true,
+          "sentiment": "neutral"
         },
         {
-          "author": "BillAckman",
-          "author_name": "BillAckman",
-          "content": "RT @daniela__127: This story is even more horrifying. The victim and assailant had two children together, and those children (1 &amp; 4) were p…",
+          "author": "Ole_S_Hansen",
+          "author_name": "Ole_S_Hansen",
+          "content": "Gold: Mounting signs of selling fatigue\n\nTwo major intra-day sell-offs, two weeks apart, have both been met with a strong buying response, in the process forming two bullish hammer candles. These deve",
+          "likes": 156,
+          "url": "https://x.com/Ole_S_Hansen/status/2129497040803500042",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "I spoke with @MarioNawfal on where you should put your extra money right now:\n\n“If you had extra liquidity, I wouldn’t be putting it in the stock market. I’d be putting it in a money market fund. And ",
+          "likes": 25,
+          "url": "https://x.com/steve_hanke/status/2129531043862679669",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "MikeZaccardi",
+          "author_name": "MikeZaccardi",
+          "content": "Gold is having a great year in bitcoin terms.. YTD sub-asset class returns GS\n\nRussell 1000 Value putting together a stellar 2026 https://t.co/jMSd2ryb68",
+          "likes": 6,
+          "url": "https://x.com/MikeZaccardi/status/2129380564461289915",
+          "is_kol": true,
+          "sentiment": "bearish"
+        }
+      ]
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "mention_count": 4,
+      "engagement": 6943,
+      "kol_mentions": 4,
+      "signal_strength": 56.1,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.5,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.5,
+        "neutral_ratio": 0.5,
+        "kol_weighted_sentiment": -0.375,
+        "engagement_weighted_sentiment": -0.022,
+        "bull_count": 0,
+        "bear_count": 2,
+        "neutral_count": 2,
+        "total_count": 4
+      },
+      "reliability": "数据不足",
+      "sample_reliable": false,
+      "sample_tweets": [
+        {
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "BREAKING: Soldiers at Fort Hood were told to film Nidal Hasan's firing squad execution from multiple angles so Hegseth and other officials may post it on social media, per CBS.",
+          "likes": 6291,
+          "url": "https://x.com/unusual_whales/status/2129356875967938592",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "HaoHong_CFA",
+          "author_name": "HaoHong_CFA",
+          "content": "Snow falling on the Forbidden City. Soft snow veils the solemn red walls and green tiles that have borne centuries of weight, turning the ancient capital into a quiet, gentle whisper. \n\n寒风几度轻摇佩，瑞雪初飘乍点",
+          "likes": 207,
+          "url": "https://x.com/HaoHong_CFA/status/2129469400877256783",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "qinbafrank",
+          "author_name": "qinbafrank",
+          "content": "Bitget也开始行动，成立抗量子研究实验室。看介绍核心成员已经在内部干了一年，实验室本身不只盯“什么时候量子机能打穿ECDSA”，还同时评估量子计算和AI驱动的密码分析，跟踪BTC、ETH、SOL的升级提案，并且在自己的钱包、托管架构上做密码学敏捷性准备。",
+          "likes": 16,
+          "url": "https://x.com/qinbafrank/status/2129467309370835022",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "TheBondFreak",
+          "author_name": "TheBondFreak",
+          "content": "RT @TxBoogAlorian: He murdered a soldier begging for the life of her unborn baby. \nI can’t stress this enough, FUCK THIS CUNT",
           "likes": 0,
-          "url": "https://x.com/BillAckman/status/2129315623696306193",
+          "url": "https://x.com/TheBondFreak/status/2129348844492148938",
+          "is_kol": true,
+          "sentiment": "bearish"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "mention_count": 3,
+      "engagement": 380,
+      "kol_mentions": 3,
+      "signal_strength": 34.6,
+      "consensus": {
+        "consensus_score": 0.0,
+        "opinion_density": 0.667,
+        "kol_consensus": 0.0,
+        "bull_ratio": 0.333,
+        "bear_ratio": 0.333,
+        "neutral_ratio": 0.333,
+        "kol_weighted_sentiment": 0.0,
+        "engagement_weighted_sentiment": -0.327,
+        "bull_count": 1,
+        "bear_count": 1,
+        "neutral_count": 1,
+        "total_count": 3
+      },
+      "reliability": "数据不足",
+      "sample_reliable": false,
+      "sample_tweets": [
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "Thousands of people marched across the Brooklyn Bridge demanding justice for Jacky Liang, a chef and father who was jumped and beaten to death in an NYC subway by 2 teenage boys and a teenage girl.\n\nW",
+          "likes": 273,
+          "url": "https://x.com/steve_hanke/status/2129389611646374055",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "Well this is unique.\n\n@ChrisCamillo talks with Unusual Bets about his unusual bet.\n\nDoes he think AI will be safe?\n\n\"We are in a new age where things will be happening, unfortunately... that will put ",
+          "likes": 49,
+          "url": "https://x.com/unusual_whales/status/2129350353892372611",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "SCMPNews",
+          "author_name": "SCMPNews",
+          "content": "Jacky Liang’s subway killing: actor Daniel Kim tells Mamdani to deliver ‘change’\nhttps://t.co/CUwHEggfUC",
+          "likes": 10,
+          "url": "https://x.com/SCMPNews/status/2129513979630456879",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "IEF",
+      "name": "美债7-10年ETF",
+      "mention_count": 3,
+      "engagement": 120,
+      "kol_mentions": 3,
+      "signal_strength": 49.6,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.333,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.333,
+        "bear_ratio": 0.0,
+        "neutral_ratio": 0.667,
+        "kol_weighted_sentiment": 0.333,
+        "engagement_weighted_sentiment": 0.425,
+        "bull_count": 1,
+        "bear_count": 0,
+        "neutral_count": 2,
+        "total_count": 3
+      },
+      "reliability": "数据不足",
+      "sample_reliable": false,
+      "sample_tweets": [
+        {
+          "author": "SCMPNews",
+          "author_name": "SCMPNews",
+          "content": "Chef’s New York subway killing sparks widespread grief and anger on Chinese social media\nhttps://t.co/lMWO9IOKDJ",
+          "likes": 77,
+          "url": "https://x.com/SCMPNews/status/2129419824363409487",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "elerianm",
+          "author_name": "elerianm",
+          "content": "A very happy 25th anniversary to the Center for Global Development.\nFrom its inception, the CGD has been driven by the belief that rigorous, independent research should not just sit on a shelf, but en",
+          "likes": 24,
+          "url": "https://x.com/elerianm/status/2129491660459708671",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "MikeZaccardi",
+          "author_name": "MikeZaccardi",
+          "content": "$TIP vs $IEF ... just about the lowest level since early March... as oil retreats https://t.co/IVKFQ4CWYF",
+          "likes": 7,
+          "url": "https://x.com/MikeZaccardi/status/2129351230799360016",
           "is_kol": true,
           "sentiment": "neutral"
         }
@@ -166,7 +408,7 @@
       "mention_count": 3,
       "engagement": 4011,
       "kol_mentions": 3,
-      "signal_strength": 40.7,
+      "signal_strength": 34.6,
       "consensus": {
         "consensus_score": 0.0,
         "opinion_density": 0.0,
@@ -214,132 +456,44 @@
       ]
     },
     {
-      "symbol": "AMD",
-      "name": "AMD",
+      "symbol": "XAG",
+      "name": "白银",
       "mention_count": 2,
-      "engagement": 96,
+      "engagement": 31,
       "kol_mentions": 2,
-      "signal_strength": 32.2,
+      "signal_strength": 43.1,
       "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 1.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.5,
+        "consensus_score": 1.0,
+        "opinion_density": 0.5,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
         "bear_ratio": 0.5,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": -0.815,
-        "bull_count": 1,
+        "neutral_ratio": 0.5,
+        "kol_weighted_sentiment": -0.5,
+        "engagement_weighted_sentiment": -0.103,
+        "bull_count": 0,
         "bear_count": 1,
-        "neutral_count": 0,
+        "neutral_count": 1,
         "total_count": 2
       },
       "reliability": "数据不足",
       "sample_reliable": false,
       "sample_tweets": [
-        {
-          "author": "unusual_whales",
-          "author_name": "unusual_whales",
-          "content": "Well this is unique.\n\n@ChrisCamillo talks with Unusual Bets about his unusual bet.\n\nDoes he think AI will be safe?\n\n\"We are in a new age where things will be happening, unfortunately... that will put ",
-          "likes": 49,
-          "url": "https://x.com/unusual_whales/status/2129350353892372611",
-          "is_kol": true,
-          "sentiment": "bearish"
-        },
         {
           "author": "steve_hanke",
           "author_name": "steve_hanke",
-          "content": "Thousands of people marched across the Brooklyn Bridge demanding justice for Jacky Liang, a chef and father who was jumped and beaten to death in an NYC subway by 2 teenage boys and a teenage girl.\n\nW",
-          "likes": 34,
-          "url": "https://x.com/steve_hanke/status/2129389611646374055",
-          "is_kol": true,
-          "sentiment": "bullish"
-        }
-      ]
-    },
-    {
-      "symbol": "XAU",
-      "name": "黄金",
-      "mention_count": 2,
-      "engagement": 722,
-      "kol_mentions": 2,
-      "signal_strength": 47.2,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 0.5,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.5,
-        "neutral_ratio": 0.5,
-        "kol_weighted_sentiment": -0.5,
-        "engagement_weighted_sentiment": -0.019,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 1,
-        "total_count": 2
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "BREAKING: Global central banks purchased +40 tonnes of gold in October, marking their 7th consecutive monthly purchase.\n\nThis follows +60 tonnes in September and +39 tonnes in August.\n\nThis also bring",
-          "likes": 635,
-          "url": "https://x.com/KobeissiLetter/status/2129364184802439348",
+          "content": "I spoke with @MarioNawfal on where you should put your extra money right now:\n\n“If you had extra liquidity, I wouldn’t be putting it in the stock market. I’d be putting it in a money market fund. And ",
+          "likes": 25,
+          "url": "https://x.com/steve_hanke/status/2129531043862679669",
           "is_kol": true,
           "sentiment": "neutral"
         },
         {
-          "author": "MikeZaccardi",
-          "author_name": "MikeZaccardi",
-          "content": "Gold is having a great year in bitcoin terms.. YTD sub-asset class returns GS\n\nRussell 1000 Value putting together a stellar 2026 https://t.co/jMSd2ryb68",
-          "likes": 6,
-          "url": "https://x.com/MikeZaccardi/status/2129380564461289915",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "symbol": "SOL",
-      "name": "Solana",
-      "mention_count": 2,
-      "engagement": 6711,
-      "kol_mentions": 2,
-      "signal_strength": 47.2,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 0.5,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.5,
-        "neutral_ratio": 0.5,
-        "kol_weighted_sentiment": -0.5,
-        "engagement_weighted_sentiment": -0.007,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 1,
-        "total_count": 2
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "unusual_whales",
-          "author_name": "unusual_whales",
-          "content": "BREAKING: Soldiers at Fort Hood were told to film Nidal Hasan's firing squad execution from multiple angles so Hegseth and other officials may post it on social media, per CBS.",
-          "likes": 6291,
-          "url": "https://x.com/unusual_whales/status/2129356875967938592",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "TheBondFreak",
-          "author_name": "TheBondFreak",
-          "content": "RT @TxBoogAlorian: He murdered a soldier begging for the life of her unborn baby. \nI can’t stress this enough, FUCK THIS CUNT",
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "RT @SilverSeekcom: A Premeditated Bear Raid Greets the Job Report\n\nBy: Ed Steer\n\nThe U.S. banks hold their smallest net short position in s…",
           "likes": 0,
-          "url": "https://x.com/TheBondFreak/status/2129348844492148938",
+          "url": "https://x.com/goldseek/status/2129297769185841228",
           "is_kol": true,
           "sentiment": "bearish"
         }
@@ -348,10 +502,10 @@
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "mention_count": 1,
-      "engagement": 160,
-      "kol_mentions": 1,
-      "signal_strength": 23.6,
+      "mention_count": 2,
+      "engagement": 559,
+      "kol_mentions": 2,
+      "signal_strength": 28.1,
       "consensus": {
         "consensus_score": 0.0,
         "opinion_density": 0.0,
@@ -363,8 +517,8 @@
         "engagement_weighted_sentiment": 0.0,
         "bull_count": 0,
         "bear_count": 0,
-        "neutral_count": 1,
-        "total_count": 1
+        "neutral_count": 2,
+        "total_count": 2
       },
       "reliability": "数据不足",
       "sample_reliable": false,
@@ -373,8 +527,17 @@
           "author": "aleabitoreddit",
           "author_name": "aleabitoreddit",
           "content": "I think US policy as of recent primarily looks at everything through the lens of GPUs + $NVDA, which is one part of a multifaceted equation.\n\nTo actually slow Huawei + Chinese AI capabilities down, I ",
-          "likes": 154,
+          "likes": 422,
           "url": "https://x.com/aleabitoreddit/status/2129386922799952287",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "elerianm",
+          "author_name": "elerianm",
+          "content": "In a week when the world lost Warren Buffett, the best example of enduring and humble stewardship, the global economy and markets navigated more Nvidia-related uncertainties, crypto contagion, a disap",
+          "likes": 96,
+          "url": "https://x.com/elerianm/status/2129455767292141610",
           "is_kol": true,
           "sentiment": "neutral"
         }
@@ -386,42 +549,7 @@
       "mention_count": 1,
       "engagement": 8,
       "kol_mentions": 1,
-      "signal_strength": 19.6,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 1,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "MikeZaccardi",
-          "author_name": "MikeZaccardi",
-          "content": "$TIP vs $IEF ... just about the lowest level since early March... as oil retreats https://t.co/IVKFQ4CWYF",
-          "likes": 7,
-          "url": "https://x.com/MikeZaccardi/status/2129351230799360016",
-          "is_kol": true,
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "symbol": "IEF",
-      "name": "美债7-10年ETF",
-      "mention_count": 1,
-      "engagement": 8,
-      "kol_mentions": 1,
-      "signal_strength": 19.6,
+      "signal_strength": 17.5,
       "consensus": {
         "consensus_score": 0.0,
         "opinion_density": 0.0,
@@ -456,7 +584,7 @@
       "mention_count": 1,
       "engagement": 762,
       "kol_mentions": 1,
-      "signal_strength": 38.6,
+      "signal_strength": 36.5,
       "consensus": {
         "consensus_score": 1.0,
         "opinion_density": 1.0,
@@ -491,7 +619,7 @@
       "mention_count": 1,
       "engagement": 762,
       "kol_mentions": 1,
-      "signal_strength": 38.6,
+      "signal_strength": 36.5,
       "consensus": {
         "consensus_score": 1.0,
         "opinion_density": 1.0,
@@ -519,63 +647,28 @@
           "sentiment": "bullish"
         }
       ]
-    },
-    {
-      "symbol": "XAG",
-      "name": "白银",
-      "mention_count": 1,
-      "engagement": 2,
-      "kol_mentions": 1,
-      "signal_strength": 29.1,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 1.0,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 1.0,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": -1.0,
-        "engagement_weighted_sentiment": -1.0,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 0,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "goldseek",
-          "author_name": "goldseek",
-          "content": "RT @SilverSeekcom: A Premeditated Bear Raid Greets the Job Report\n\nBy: Ed Steer\n\nThe U.S. banks hold their smallest net short position in s…",
-          "likes": 0,
-          "url": "https://x.com/goldseek/status/2129297769185841228",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
     }
   ],
   "top_themes": [
     {
       "theme": "原油_能源",
-      "tweet_count": 19,
-      "engagement": 15731,
-      "kol_mentions": 19,
-      "signal_strength": 87.5,
+      "tweet_count": 29,
+      "engagement": 22584,
+      "kol_mentions": 29,
+      "signal_strength": 85.7,
       "consensus": {
-        "consensus_score": 0.5,
-        "opinion_density": 0.211,
-        "kol_consensus": 0.5,
-        "bull_ratio": 0.053,
-        "bear_ratio": 0.158,
-        "neutral_ratio": 0.789,
-        "kol_weighted_sentiment": -0.105,
-        "engagement_weighted_sentiment": 0.133,
-        "bull_count": 1,
-        "bear_count": 3,
-        "neutral_count": 15,
-        "total_count": 19
+        "consensus_score": 0.429,
+        "opinion_density": 0.241,
+        "kol_consensus": 0.429,
+        "bull_ratio": 0.069,
+        "bear_ratio": 0.172,
+        "neutral_ratio": 0.759,
+        "kol_weighted_sentiment": -0.095,
+        "engagement_weighted_sentiment": 0.104,
+        "bull_count": 2,
+        "bear_count": 5,
+        "neutral_count": 22,
+        "total_count": 29
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -611,23 +704,23 @@
     },
     {
       "theme": "加密货币",
-      "tweet_count": 15,
-      "engagement": 9356,
-      "kol_mentions": 15,
-      "signal_strength": 87.5,
+      "tweet_count": 22,
+      "engagement": 11501,
+      "kol_mentions": 22,
+      "signal_strength": 90.0,
       "consensus": {
-        "consensus_score": 0.5,
-        "opinion_density": 0.267,
-        "kol_consensus": 0.5,
-        "bull_ratio": 0.067,
-        "bear_ratio": 0.2,
-        "neutral_ratio": 0.733,
-        "kol_weighted_sentiment": -0.133,
-        "engagement_weighted_sentiment": -0.005,
+        "consensus_score": 0.6,
+        "opinion_density": 0.227,
+        "kol_consensus": 0.6,
+        "bull_ratio": 0.045,
+        "bear_ratio": 0.182,
+        "neutral_ratio": 0.773,
+        "kol_weighted_sentiment": -0.119,
+        "engagement_weighted_sentiment": -0.012,
         "bull_count": 1,
-        "bear_count": 3,
-        "neutral_count": 11,
-        "total_count": 15
+        "bear_count": 4,
+        "neutral_count": 17,
+        "total_count": 22
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -651,35 +744,87 @@
           "sentiment": "neutral"
         },
         {
-          "author": "SawyerMerritt",
-          "author_name": "SawyerMerritt",
-          "content": "SpaceX is running a new @Tesla Holiday offer for Tesla owners in the U.S. and Canada through December 31, 2026.\n\n• $99 Starlink Mini V1 ($149 in Canad",
-          "likes": 585,
-          "url": "https://x.com/SawyerMerritt/status/2129300124908060909",
+          "author": "xiaomustock",
+          "author_name": "xiaomustock",
+          "content": "sbf本来可以深度参与anthropic，做大股东。\n加密本来可以做在ai头上拉屎，\n这今天的一切在那年夫妻俩搞死ftx就注定了。 https://t.co/IBiDXkOLFu",
+          "likes": 862,
+          "url": "https://x.com/xiaomustock/status/2129428097611227385",
           "is_kol": true,
           "sentiment": "neutral"
         }
       ]
     },
     {
+      "theme": "AI_科技",
+      "tweet_count": 9,
+      "engagement": 2049,
+      "kol_mentions": 9,
+      "signal_strength": 80.0,
+      "consensus": {
+        "consensus_score": 0.2,
+        "opinion_density": 0.556,
+        "kol_consensus": 0.2,
+        "bull_ratio": 0.333,
+        "bear_ratio": 0.222,
+        "neutral_ratio": 0.444,
+        "kol_weighted_sentiment": 0.111,
+        "engagement_weighted_sentiment": 0.175,
+        "bull_count": 3,
+        "bear_count": 2,
+        "neutral_count": 4,
+        "total_count": 9
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "aleabitoreddit",
+          "author_name": "aleabitoreddit",
+          "content": "马斯克今天表示 $SPCX 观察到，大型 GPU 集群的租金正在“显著”上涨，而小规模 GPU 集群的租金却在下降\n\n我认为，对 $NBIS, Sharon AI, IREN CoreWeave 等专做 GPU 算力的云服务商来说，这是一个很强的利好信号\n\n马斯克还说, SpaceX 迫切希望租到更",
+          "likes": 717,
+          "url": "https://x.com/aleabitoreddit/status/2129333094318854452",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "aleabitoreddit",
+          "author_name": "aleabitoreddit",
+          "content": "I think US policy as of recent primarily looks at everything through the lens of GPUs + $NVDA, which is one part of a multifaceted equation.\n\nTo actua",
+          "likes": 422,
+          "url": "https://x.com/aleabitoreddit/status/2129386922799952287",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "Thousands of people marched across the Brooklyn Bridge demanding justice for Jacky Liang, a chef and father who was jumped and beaten to death in an N",
+          "likes": 273,
+          "url": "https://x.com/steve_hanke/status/2129389611646374055",
+          "is_kol": true,
+          "sentiment": "bullish"
+        }
+      ]
+    },
+    {
       "theme": "地缘政治",
-      "tweet_count": 7,
-      "engagement": 1379,
-      "kol_mentions": 7,
+      "tweet_count": 9,
+      "engagement": 1611,
+      "kol_mentions": 9,
       "signal_strength": 100.0,
       "consensus": {
         "consensus_score": 1.0,
-        "opinion_density": 0.429,
+        "opinion_density": 0.333,
         "kol_consensus": 1.0,
         "bull_ratio": 0.0,
-        "bear_ratio": 0.429,
-        "neutral_ratio": 0.571,
-        "kol_weighted_sentiment": -0.429,
-        "engagement_weighted_sentiment": -0.09,
+        "bear_ratio": 0.333,
+        "neutral_ratio": 0.667,
+        "kol_weighted_sentiment": -0.333,
+        "engagement_weighted_sentiment": -0.129,
         "bull_count": 0,
         "bear_count": 3,
-        "neutral_count": 4,
-        "total_count": 7
+        "neutral_count": 6,
+        "total_count": 9
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -705,85 +850,33 @@
         {
           "author": "steve_hanke",
           "author_name": "steve_hanke",
-          "content": "Today, an Indian oil tanker was struck near the port of Fujairah, UAE, just outside the Strait of Hormuz.\n\nFOR ALL PRACTICAL PURPOSES, THE STRAIT OF H",
-          "likes": 62,
-          "url": "https://x.com/steve_hanke/status/2129322735163822442",
+          "content": "Today, Hezbollah and Lebanese troops remained locked in a TENSE STANDOFF on the road to Beirut's airport.\n\nHEZBOLLAH IS GETTING SICK AND TIRED OF GETT",
+          "likes": 88,
+          "url": "https://x.com/steve_hanke/status/2129399677980491907",
           "is_kol": true,
           "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "theme": "AI_科技",
-      "tweet_count": 7,
-      "engagement": 1366,
-      "kol_mentions": 7,
-      "signal_strength": 80.0,
-      "consensus": {
-        "consensus_score": 0.2,
-        "opinion_density": 0.714,
-        "kol_consensus": 0.2,
-        "bull_ratio": 0.429,
-        "bear_ratio": 0.286,
-        "neutral_ratio": 0.286,
-        "kol_weighted_sentiment": 0.143,
-        "engagement_weighted_sentiment": 0.173,
-        "bull_count": 3,
-        "bear_count": 2,
-        "neutral_count": 2,
-        "total_count": 7
-      },
-      "reliability": "可靠",
-      "sample_reliable": true,
-      "top_tweets": [
-        {
-          "author": "aleabitoreddit",
-          "author_name": "aleabitoreddit",
-          "content": "马斯克今天表示 $SPCX 观察到，大型 GPU 集群的租金正在“显著”上涨，而小规模 GPU 集群的租金却在下降\n\n我认为，对 $NBIS, Sharon AI, IREN CoreWeave 等专做 GPU 算力的云服务商来说，这是一个很强的利好信号\n\n马斯克还说, SpaceX 迫切希望租到更",
-          "likes": 717,
-          "url": "https://x.com/aleabitoreddit/status/2129333094318854452",
-          "is_kol": true,
-          "sentiment": "bullish"
-        },
-        {
-          "author": "convertbond",
-          "author_name": "convertbond",
-          "content": "SoftBank / Oracle / OpenAI exposure. \n\nCredit leads equities…",
-          "likes": 171,
-          "url": "https://x.com/convertbond/status/2129309639846301733",
-          "is_kol": true,
-          "sentiment": "bearish"
-        },
-        {
-          "author": "aleabitoreddit",
-          "author_name": "aleabitoreddit",
-          "content": "I think US policy as of recent primarily looks at everything through the lens of GPUs + $NVDA, which is one part of a multifaceted equation.\n\nTo actua",
-          "likes": 154,
-          "url": "https://x.com/aleabitoreddit/status/2129386922799952287",
-          "is_kol": true,
-          "sentiment": "neutral"
         }
       ]
     },
     {
       "theme": "公司_财报",
-      "tweet_count": 5,
-      "engagement": 4033,
-      "kol_mentions": 5,
-      "signal_strength": 87.5,
+      "tweet_count": 8,
+      "engagement": 4331,
+      "kol_mentions": 8,
+      "signal_strength": 90.0,
       "consensus": {
-        "consensus_score": 0.5,
-        "opinion_density": 0.8,
-        "kol_consensus": 0.5,
-        "bull_ratio": 0.6,
-        "bear_ratio": 0.2,
-        "neutral_ratio": 0.2,
-        "kol_weighted_sentiment": 0.4,
-        "engagement_weighted_sentiment": 0.758,
-        "bull_count": 3,
+        "consensus_score": 0.6,
+        "opinion_density": 0.625,
+        "kol_consensus": 0.6,
+        "bull_ratio": 0.5,
+        "bear_ratio": 0.125,
+        "neutral_ratio": 0.375,
+        "kol_weighted_sentiment": 0.375,
+        "engagement_weighted_sentiment": 0.769,
+        "bull_count": 4,
         "bear_count": 1,
-        "neutral_count": 1,
-        "total_count": 5
+        "neutral_count": 3,
+        "total_count": 8
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -807,11 +900,11 @@
           "sentiment": "bearish"
         },
         {
-          "author": "SoberLook",
-          "author_name": "SoberLook",
-          "content": "Semiconductors are expected to account for nearly 60% of S&amp;P 500 earnings growth in 2027, up from about 36% in 2026.\n\nSource: @_rob_anderson https",
-          "likes": 60,
-          "url": "https://x.com/SoberLook/status/2129326931120427038",
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "Thousands of people marched across the Brooklyn Bridge demanding justice for Jacky Liang, a chef and father who was jumped and beaten to death in an N",
+          "likes": 273,
+          "url": "https://x.com/steve_hanke/status/2129389611646374055",
           "is_kol": true,
           "sentiment": "bullish"
         }
@@ -819,26 +912,26 @@
     },
     {
       "theme": "黄金_贵金属",
-      "tweet_count": 3,
-      "engagement": 724,
-      "kol_mentions": 3,
-      "signal_strength": 55.7,
+      "tweet_count": 5,
+      "engagement": 932,
+      "kol_mentions": 5,
+      "signal_strength": 99.4,
       "consensus": {
         "consensus_score": 1.0,
-        "opinion_density": 0.667,
+        "opinion_density": 0.4,
         "kol_consensus": 1.0,
         "bull_ratio": 0.0,
-        "bear_ratio": 0.667,
-        "neutral_ratio": 0.333,
-        "kol_weighted_sentiment": -0.667,
-        "engagement_weighted_sentiment": -0.025,
+        "bear_ratio": 0.4,
+        "neutral_ratio": 0.6,
+        "kol_weighted_sentiment": -0.354,
+        "engagement_weighted_sentiment": 0.014,
         "bull_count": 0,
         "bear_count": 2,
-        "neutral_count": 1,
-        "total_count": 3
+        "neutral_count": 3,
+        "total_count": 5
       },
-      "reliability": "数据不足",
-      "sample_reliable": false,
+      "reliability": "可靠",
+      "sample_reliable": true,
       "top_tweets": [
         {
           "author": "KobeissiLetter",
@@ -850,48 +943,118 @@
           "sentiment": "neutral"
         },
         {
-          "author": "MikeZaccardi",
-          "author_name": "MikeZaccardi",
-          "content": "Gold is having a great year in bitcoin terms.. YTD sub-asset class returns GS\n\nRussell 1000 Value putting together a stellar 2026 https://t.co/jMSd2ry",
-          "likes": 6,
-          "url": "https://x.com/MikeZaccardi/status/2129380564461289915",
+          "author": "Ole_S_Hansen",
+          "author_name": "Ole_S_Hansen",
+          "content": "Gold: Mounting signs of selling fatigue\n\nTwo major intra-day sell-offs, two weeks apart, have both been met with a strong buying response, in the proc",
+          "likes": 156,
+          "url": "https://x.com/Ole_S_Hansen/status/2129497040803500042",
           "is_kol": true,
-          "sentiment": "bearish"
+          "sentiment": "neutral"
         },
         {
-          "author": "goldseek",
-          "author_name": "goldseek",
-          "content": "RT @SilverSeekcom: A Premeditated Bear Raid Greets the Job Report\n\nBy: Ed Steer\n\nThe U.S. banks hold their smallest net short position in s…",
-          "likes": 0,
-          "url": "https://x.com/goldseek/status/2129297769185841228",
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "I spoke with @MarioNawfal on where you should put your extra money right now:\n\n“If you had extra liquidity, I wouldn’t be putting it in the stock mark",
+          "likes": 25,
+          "url": "https://x.com/steve_hanke/status/2129531043862679669",
           "is_kol": true,
-          "sentiment": "bearish"
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "theme": "宏观_利率政策",
+      "tweet_count": 5,
+      "engagement": 1050,
+      "kol_mentions": 5,
+      "signal_strength": 74.4,
+      "consensus": {
+        "consensus_score": 0.0,
+        "opinion_density": 0.0,
+        "kol_consensus": 0.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "neutral_ratio": 1.0,
+        "kol_weighted_sentiment": 0.0,
+        "engagement_weighted_sentiment": 0.0,
+        "bull_count": 0,
+        "bear_count": 0,
+        "neutral_count": 5,
+        "total_count": 5
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: Global central banks purchased +40 tonnes of gold in October, marking their 7th consecutive monthly purchase.\n\nThis follows +60 tonnes in Se",
+          "likes": 635,
+          "url": "https://x.com/KobeissiLetter/status/2129364184802439348",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "financialjuice",
+          "author_name": "financialjuice",
+          "content": "BoJ notifies government of plan to raise policy interest rate to 1.5% from 1.25% at next meeting on Dec. 17-18, Kyodo reports",
+          "likes": 238,
+          "url": "https://x.com/financialjuice/status/2129460959739588683",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "I spoke with @MarioNawfal on the US economy's dependence on AI:\n\n“AI is huge and has been driving what appears to be a very robust economy. But if you",
+          "likes": 21,
+          "url": "https://x.com/steve_hanke/status/2129496566264393744",
+          "is_kol": true,
+          "sentiment": "neutral"
         }
       ]
     },
     {
       "theme": "美债_固定收益",
-      "tweet_count": 2,
-      "engagement": 11,
-      "kol_mentions": 2,
-      "signal_strength": 44.6,
+      "tweet_count": 4,
+      "engagement": 124,
+      "kol_mentions": 4,
+      "signal_strength": 41.1,
       "consensus": {
-        "consensus_score": 1.0,
+        "consensus_score": 0.0,
         "opinion_density": 0.5,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.5,
+        "kol_consensus": 0.0,
+        "bull_ratio": 0.25,
+        "bear_ratio": 0.25,
         "neutral_ratio": 0.5,
-        "kol_weighted_sentiment": -0.5,
-        "engagement_weighted_sentiment": -0.229,
-        "bull_count": 0,
+        "kol_weighted_sentiment": 0.0,
+        "engagement_weighted_sentiment": 0.351,
+        "bull_count": 1,
         "bear_count": 1,
-        "neutral_count": 1,
-        "total_count": 2
+        "neutral_count": 2,
+        "total_count": 4
       },
       "reliability": "数据不足",
       "sample_reliable": false,
       "top_tweets": [
+        {
+          "author": "SCMPNews",
+          "author_name": "SCMPNews",
+          "content": "Chef’s New York subway killing sparks widespread grief and anger on Chinese social media\nhttps://t.co/lMWO9IOKDJ",
+          "likes": 77,
+          "url": "https://x.com/SCMPNews/status/2129419824363409487",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "elerianm",
+          "author_name": "elerianm",
+          "content": "A very happy 25th anniversary to the Center for Global Development.\nFrom its inception, the CGD has been driven by the belief that rigorous, independe",
+          "likes": 24,
+          "url": "https://x.com/elerianm/status/2129491660459708671",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
         {
           "author": "MikeZaccardi",
           "author_name": "MikeZaccardi",
@@ -900,67 +1063,15 @@
           "url": "https://x.com/MikeZaccardi/status/2129351230799360016",
           "is_kol": true,
           "sentiment": "neutral"
-        },
-        {
-          "author": "KitcoNewsNOW",
-          "author_name": "KitcoNewsNOW",
-          "content": "RT @MooninPapa: Bitcoin can print a TBT Wave trough before a TBO Close Short, but that doesn’t make it a buy signal. I walk through real ch…",
-          "likes": 0,
-          "url": "https://x.com/KitcoNewsNOW/status/2129391851136602513",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "theme": "宏观_利率政策",
-      "tweet_count": 2,
-      "engagement": 721,
-      "kol_mentions": 2,
-      "signal_strength": 32.2,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 2,
-        "total_count": 2
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "top_tweets": [
-        {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "BREAKING: Global central banks purchased +40 tonnes of gold in October, marking their 7th consecutive monthly purchase.\n\nThis follows +60 tonnes in Se",
-          "likes": 635,
-          "url": "https://x.com/KobeissiLetter/status/2129364184802439348",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "SCMPNews",
-          "author_name": "SCMPNews",
-          "content": "Old allies, new terms: why the Philippines is caught between Donald Trump and China\nhttps://t.co/N6YTGWVC0p",
-          "likes": 3,
-          "url": "https://x.com/SCMPNews/status/2129336580917559402",
-          "is_kol": true,
-          "sentiment": "neutral"
         }
       ]
     },
     {
       "theme": "美股_大盘",
-      "tweet_count": 2,
-      "engagement": 532,
-      "kol_mentions": 2,
-      "signal_strength": 32.2,
+      "tweet_count": 3,
+      "engagement": 609,
+      "kol_mentions": 3,
+      "signal_strength": 34.6,
       "consensus": {
         "consensus_score": 0.0,
         "opinion_density": 0.0,
@@ -972,8 +1083,8 @@
         "engagement_weighted_sentiment": 0.0,
         "bull_count": 0,
         "bear_count": 0,
-        "neutral_count": 2,
-        "total_count": 2
+        "neutral_count": 3,
+        "total_count": 3
       },
       "reliability": "数据不足",
       "sample_reliable": false,
@@ -984,6 +1095,15 @@
           "content": "Japanese retail demand for government bonds is skyrocketing:\n\nRetail investors purchased +¥2.0 trillion in Japanese government bonds (JGBs) in Novembe",
           "likes": 430,
           "url": "https://x.com/KobeissiLetter/status/2129336265740869820",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "qinbafrank",
+          "author_name": "qinbafrank",
+          "content": "机构2027投资展望之一：贝莱德27年展望。最近看了大量机构对2027年的投资展望报告：有的悲观、有的乐观，萌生一个念头把这些机构对27年看法做一个系列梳理，不是只是看多空结论，而是看其逻辑在哪里，哪些合理哪些不合理又缺失了哪些维度。如本周看大摩Wilson激进看多报告里还专门聊了 https://",
+          "likes": 64,
+          "url": "https://x.com/qinbafrank/status/2129428581302386941",
           "is_kol": true,
           "sentiment": "neutral"
         },
@@ -1000,10 +1120,10 @@
     },
     {
       "theme": "A股_港股",
-      "tweet_count": 1,
-      "engagement": 925,
-      "kol_mentions": 1,
-      "signal_strength": 23.6,
+      "tweet_count": 2,
+      "engagement": 926,
+      "kol_mentions": 2,
+      "signal_strength": 28.1,
       "consensus": {
         "consensus_score": 0.0,
         "opinion_density": 0.0,
@@ -1015,8 +1135,8 @@
         "engagement_weighted_sentiment": 0.0,
         "bull_count": 0,
         "bear_count": 0,
-        "neutral_count": 1,
-        "total_count": 1
+        "neutral_count": 2,
+        "total_count": 2
       },
       "reliability": "数据不足",
       "sample_reliable": false,
@@ -1029,6 +1149,15 @@
           "url": "https://x.com/KobeissiLetter/status/2129324772274163817",
           "is_kol": true,
           "sentiment": "neutral"
+        },
+        {
+          "author": "JIEDUJUN",
+          "author_name": "JIEDUJUN",
+          "content": "根士丹利中国首席股票策略师王滢关于2027年中国股市展望的主题演讲。我们去掉了开场寒暄，完整保留七因子框架、盈利与地产、估值、地缘窗口，以及A股与港股相对配置的核心论述。",
+          "likes": 0,
+          "url": "https://x.com/JIEDUJUN/status/2129459873767415982",
+          "is_kol": true,
+          "sentiment": "neutral"
         }
       ]
     }
@@ -1037,60 +1166,115 @@
     {
       "author": "steve_hanke",
       "author_name": "steve_hanke",
-      "content": "Today, Hezbollah and Lebanese troops remained locked in a TENSE STANDOFF on the road to Beirut's airport.\n\nHEZBOLLAH IS GETTING SICK AND TIRED OF GETTING KICKED AROUND BY THE ISRAELIS AND THE LEBANSE GOVERNMENT. https://t.co/gHsZm7lNxi",
-      "likes": 6,
-      "reposts": 3,
-      "replies": 2,
-      "views": 3878,
-      "created_at": "2026-12-06T02:17:00+00:00",
-      "url": "https://x.com/steve_hanke/status/2129399677980491907",
-      "assets": [],
+      "content": "I spoke with @MarioNawfal on where you should put your extra money right now:\n\n“If you had extra liquidity, I wouldn’t be putting it in the stock market. I’d be putting it in a money market fund. And if you don't have a position in gold or silver, you should put your toe in those https://t.co/XbPVY04qXz",
+      "likes": 25,
+      "reposts": 4,
+      "replies": 3,
+      "views": 6559,
+      "created_at": "2026-12-06T10:59:00+00:00",
+      "url": "https://x.com/steve_hanke/status/2129531043862679669",
+      "assets": [
+        [
+          "XAU",
+          "黄金"
+        ],
+        [
+          "XAG",
+          "白银"
+        ]
+      ],
       "themes": [
-        "地缘政治"
+        "黄金_贵金属"
       ],
       "quality_score": 0.0,
       "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.167
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
     },
     {
-      "author": "KitcoNewsNOW",
-      "author_name": "KitcoNewsNOW",
-      "content": "RT @MooninPapa: Bitcoin can print a TBT Wave trough before a TBO Close Short, but that doesn’t make it a buy signal. I walk through real ch…",
-      "likes": 0,
-      "reposts": 3,
+      "author": "SCMPNews",
+      "author_name": "SCMPNews",
+      "content": "Jacky Liang’s subway killing: actor Daniel Kim tells Mamdani to deliver ‘change’\nhttps://t.co/CUwHEggfUC",
+      "likes": 10,
+      "reposts": 2,
+      "replies": 2,
+      "views": 3889,
+      "created_at": "2026-12-06T09:51:11+00:00",
+      "url": "https://x.com/SCMPNews/status/2129513979630456879",
+      "assets": [
+        [
+          "AMD",
+          "AMD"
+        ]
+      ],
+      "themes": [
+        "AI_科技"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "convertbond",
+      "author_name": "convertbond",
+      "content": "NY City Budget \n\n2026: $155B\n2016: $90B\n2006: $61B\n\n*NYC lost ~$5B per year in tax revenue since 2020 as millionaires fled to FL/TX. Statewide, $11B\n\n**S&amp;P ratings: AA “stable” outlook???",
+      "likes": 8,
+      "reposts": 1,
+      "replies": 1,
+      "views": 2604,
+      "created_at": "2026-12-06T09:50:49+00:00",
+      "url": "https://x.com/convertbond/status/2129513887162589374",
+      "assets": [],
+      "themes": [
+        "原油_能源",
+        "公司_财报"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "steve_hanke",
+      "author_name": "steve_hanke",
+      "content": "LIBYA IS YET ANOTHER BATTLEGROUND FOR RUSSIA AND UKRAINE.\n\nRussia has up to 3,000 troops in eastern Libya, while Ukraine is believed to have about 200 military and intelligence personnel in the west.\n\nTHIS IS WHAT NATO'S OVERTHROW OF GADDAFI IN 2011 LEFT BEHIND. https://t.co/kNZOnLrfHr",
+      "likes": 31,
+      "reposts": 7,
       "replies": 0,
-      "views": 901,
-      "created_at": "2026-12-06T01:45:54+00:00",
-      "url": "https://x.com/KitcoNewsNOW/status/2129391851136602513",
+      "views": 8249,
+      "created_at": "2026-12-06T09:27:00+00:00",
+      "url": "https://x.com/steve_hanke/status/2129507891069505734",
+      "assets": [],
+      "themes": [
+        "地缘政治",
+        "原油_能源"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "balajis",
+      "author_name": "balajis",
+      "content": "RT @benafisch: How long would it take to migrate Bitcoin to quantum-safe addresses using Espresso's new PQSB protocol?\n\nTake this estimate…",
+      "likes": 0,
+      "reposts": 66,
+      "replies": 0,
+      "views": 8556,
+      "created_at": "2026-12-06T09:05:28+00:00",
+      "url": "https://x.com/balajis/status/2129502472565899636",
       "assets": [
         [
           "BTC",
           "比特币"
         ]
       ],
-      "themes": [
-        "加密货币",
-        "美债_固定收益"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.5
-    },
-    {
-      "author": "TheStalwart",
-      "author_name": "TheStalwart",
-      "content": "RT @tysonbrody: The empanada man has arrived at the only potluck that matters @talmonsmith https://t.co/YhGp8tG0Mx",
-      "likes": 0,
-      "reposts": 3,
-      "replies": 0,
-      "views": 706,
-      "created_at": "2026-12-06T01:43:53+00:00",
-      "url": "https://x.com/TheStalwart/status/2129391346670780902",
-      "assets": [],
       "themes": [
         "加密货币"
       ],
@@ -1101,192 +1285,15 @@
       "sentiment_intensity": 0.0
     },
     {
-      "author": "steve_hanke",
-      "author_name": "steve_hanke",
-      "content": "Thousands of people marched across the Brooklyn Bridge demanding justice for Jacky Liang, a chef and father who was jumped and beaten to death in an NYC subway by 2 teenage boys and a teenage girl.\n\nWELCOME TO DEMOCRATIC SOCIALIST MAMDANI'S NEW YORK. https://t.co/uNns10WnV7",
-      "likes": 34,
-      "reposts": 7,
-      "replies": 4,
-      "views": 5873,
-      "created_at": "2026-12-06T01:37:00+00:00",
-      "url": "https://x.com/steve_hanke/status/2129389611646374055",
-      "assets": [
-        [
-          "AMD",
-          "AMD"
-        ]
-      ],
-      "themes": [
-        "AI_科技",
-        "公司_财报"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bullish",
-      "sentiment_score": 1.0,
-      "sentiment_intensity": 0.833
-    },
-    {
-      "author": "aleabitoreddit",
-      "author_name": "aleabitoreddit",
-      "content": "I think US policy as of recent primarily looks at everything through the lens of GPUs + $NVDA, which is one part of a multifaceted equation.\n\nTo actually slow Huawei + Chinese AI capabilities down, I would argue the best way is to cripple their ability to scale up in the first",
-      "likes": 154,
-      "reposts": 6,
-      "replies": 51,
-      "views": 47638,
-      "created_at": "2026-12-06T01:26:19+00:00",
-      "url": "https://x.com/aleabitoreddit/status/2129386922799952287",
-      "assets": [
-        [
-          "NVDA",
-          "英伟达"
-        ]
-      ],
-      "themes": [
-        "AI_科技",
-        "加密货币",
-        "原油_能源"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "MikeZaccardi",
-      "author_name": "MikeZaccardi",
-      "content": "Gold is having a great year in bitcoin terms.. YTD sub-asset class returns GS\n\nRussell 1000 Value putting together a stellar 2026 https://t.co/jMSd2ryb68",
-      "likes": 6,
-      "reposts": 0,
-      "replies": 1,
-      "views": 2515,
-      "created_at": "2026-12-06T01:01:03+00:00",
-      "url": "https://x.com/MikeZaccardi/status/2129380564461289915",
-      "assets": [
-        [
-          "BTC",
-          "比特币"
-        ],
-        [
-          "ETH",
-          "以太坊"
-        ],
-        [
-          "XAU",
-          "黄金"
-        ]
-      ],
-      "themes": [
-        "加密货币",
-        "黄金_贵金属"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.5
-    },
-    {
-      "author": "unusual_whales",
-      "author_name": "unusual_whales",
-      "content": "Warren Buffett's last life advice:\n\n\"Don't beat yourself up over past mistakes — learn at least a little from them and move on. It is never too late to improve.\"\n\nAnd his sign-off: \"Yes, even the jerks; it's never too late to change.\"",
-      "likes": 3129,
-      "reposts": 320,
-      "replies": 60,
-      "views": 143886,
-      "created_at": "2026-12-06T01:01:00+00:00",
-      "url": "https://x.com/unusual_whales/status/2129380552692445231",
-      "assets": [],
-      "themes": [
-        "原油_能源",
-        "公司_财报",
-        "地缘政治"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bullish",
-      "sentiment_score": 1.0,
-      "sentiment_intensity": 0.667
-    },
-    {
-      "author": "PeterLBrandt",
-      "author_name": "PeterLBrandt",
-      "content": "WARNING TO ASPIRING TRADERS\n\nThere is no course, video series, YouTube channel, X feed, seminar, book or any other material that can make you into a profitable trader\n\nBelieve me or not. Your journey to consistent speculation resides in you. You are your own worst enemy and only",
-      "likes": 411,
-      "reposts": 39,
-      "replies": 34,
-      "views": 23828,
-      "created_at": "2026-12-06T00:56:46+00:00",
-      "url": "https://x.com/PeterLBrandt/status/2129379486991008168",
-      "assets": [],
-      "themes": [
-        "原油_能源",
-        "公司_财报",
-        "地缘政治"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.167
-    },
-    {
-      "author": "MikeZaccardi",
-      "author_name": "MikeZaccardi",
-      "content": "S&amp;P 500 sector valuations.. tech now third lowest.. only Financials &amp; Energy 'cheaper' GS https://t.co/F2MLCI5r3f",
-      "likes": 15,
-      "reposts": 3,
-      "replies": 0,
-      "views": 2941,
-      "created_at": "2026-12-06T00:40:25+00:00",
-      "url": "https://x.com/MikeZaccardi/status/2129375373137768805",
-      "assets": [],
-      "themes": [
-        "公司_财报"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "MishGEA",
-      "author_name": "MishGEA",
-      "content": "Friendly Fire: Did the US, Israel, or Other Ally Shoot Down the F-16?\n\n@tyillc @jlounsbury59 @USRoute41 @mtmalinen @JonFraserTF @GratkeWealth @grok @dgsommersmkts @jimiuorio\n\nMy base case has been Hegseth will not survive. This may speed up the process.\n\nhttps://t.co/Rw4jj3zxpV",
-      "likes": 4,
-      "reposts": 0,
-      "replies": 1,
-      "views": 605,
-      "created_at": "2026-12-06T00:23:15+00:00",
-      "url": "https://x.com/MishGEA/status/2129371052115738686",
-      "assets": [
-        [
-          "ETH",
-          "以太坊"
-        ]
-      ],
-      "themes": [
-        "加密货币",
-        "地缘政治"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "KobeissiLetter",
-      "author_name": "KobeissiLetter",
-      "content": "BREAKING: Global central banks purchased +40 tonnes of gold in October, marking their 7th consecutive monthly purchase.\n\nThis follows +60 tonnes in September and +39 tonnes in August.\n\nThis also brings the 3-month moving average of purchases up to +46 tonnes, its highest since https://t.co/B1HiRzVjaR",
-      "likes": 635,
-      "reposts": 81,
-      "replies": 73,
-      "views": 93233,
-      "created_at": "2026-12-05T23:55:57+00:00",
-      "url": "https://x.com/KobeissiLetter/status/2129364184802439348",
+      "author": "Ole_S_Hansen",
+      "author_name": "Ole_S_Hansen",
+      "content": "Gold: Mounting signs of selling fatigue\n\nTwo major intra-day sell-offs, two weeks apart, have both been met with a strong buying response, in the process forming two bullish hammer candles. These developments point to mounting selling fatigue, raising the possibility that a https://t.co/VgFCgSrYbE",
+      "likes": 156,
+      "reposts": 23,
+      "replies": 8,
+      "views": 13159,
+      "created_at": "2026-12-06T08:43:53+00:00",
+      "url": "https://x.com/Ole_S_Hansen/status/2129497040803500042",
       "assets": [
         [
           "XAU",
@@ -1295,6 +1302,26 @@
       ],
       "themes": [
         "黄金_贵金属",
+        "原油_能源"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.231,
+      "sentiment_intensity": 1.0
+    },
+    {
+      "author": "steve_hanke",
+      "author_name": "steve_hanke",
+      "content": "I spoke with @MarioNawfal on the US economy's dependence on AI:\n\n“AI is huge and has been driving what appears to be a very robust economy. But if you look under the hood, nothing else is doing very well. If the AI stumbles badly, the US will probably enter a recession.\" https://t.co/xq8N56k4jQ",
+      "likes": 21,
+      "reposts": 3,
+      "replies": 4,
+      "views": 7860,
+      "created_at": "2026-12-06T08:42:00+00:00",
+      "url": "https://x.com/steve_hanke/status/2129496566264393744",
+      "assets": [],
+      "themes": [
         "宏观_利率政策"
       ],
       "quality_score": 0.0,
@@ -1304,39 +1331,130 @@
       "sentiment_intensity": 0.0
     },
     {
-      "author": "TheStalwart",
-      "author_name": "TheStalwart",
-      "content": "RT @brunellaism: @stevehou https://t.co/bfuzVv2Scm",
-      "likes": 0,
+      "author": "elerianm",
+      "author_name": "elerianm",
+      "content": "A very happy 25th anniversary to the Center for Global Development.\nFrom its inception, the CGD has been driven by the belief that rigorous, independent research should not just sit on a shelf, but engage with the real world to improve development policies and architectures … https://t.co/MzOfUb4EZA",
+      "likes": 24,
       "reposts": 1,
-      "replies": 0,
-      "views": 1139,
-      "created_at": "2026-12-05T23:44:08+00:00",
-      "url": "https://x.com/TheStalwart/status/2129361210810175683",
+      "replies": 1,
+      "views": 12032,
+      "created_at": "2026-12-06T08:22:30+00:00",
+      "url": "https://x.com/elerianm/status/2129491660459708671",
+      "assets": [
+        [
+          "IEF",
+          "美债7-10年ETF"
+        ]
+      ],
+      "themes": [
+        "美债_固定收益",
+        "原油_能源"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bullish",
+      "sentiment_score": 1.0,
+      "sentiment_intensity": 0.167
+    },
+    {
+      "author": "SCMPNews",
+      "author_name": "SCMPNews",
+      "content": "New Yorkers march for Chinese chef Jacky Liang, who died after teens beat him on subway\nhttps://t.co/XfaqO5GAGc",
+      "likes": 14,
+      "reposts": 2,
+      "replies": 2,
+      "views": 4365,
+      "created_at": "2026-12-06T08:01:42+00:00",
+      "url": "https://x.com/SCMPNews/status/2129486426970693938",
+      "assets": [],
+      "themes": [
+        "公司_财报"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bullish",
+      "sentiment_score": 1.0,
+      "sentiment_intensity": 0.5
+    },
+    {
+      "author": "elerianm",
+      "author_name": "elerianm",
+      "content": "The WSJ on the US labor market’s “divide between seasoned and new graduates:”\n“There’s a stark divide in America’s labor market. While hiring is weak for entry-level roles, demand is rising across industries for workers with advanced training and many years of experience.” https://t.co/ESg1fGA20w",
+      "likes": 81,
+      "reposts": 18,
+      "replies": 13,
+      "views": 14804,
+      "created_at": "2026-12-06T07:12:29+00:00",
+      "url": "https://x.com/elerianm/status/2129474039966052457",
       "assets": [],
       "themes": [
         "原油_能源"
       ],
       "quality_score": 0.0,
       "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.167
     },
     {
-      "author": "ArtofSpecuycky",
-      "author_name": "ArtofSpecuycky",
-      "content": "BTC现在看还在不断假跌破打流动性，昨天假跌破41500到40800后出现反弹，但30分钟 1小时没有出现大阳线放量的情况，所以大概率还没到底，我还在盯着38500附近来个假跌破后的大反弹。好消息是funding rate短期一直维持负的，多吸引些late https://t.co/tdaigtFz6X",
-      "likes": 18,
-      "reposts": 4,
-      "replies": 6,
-      "views": 7218,
-      "created_at": "2026-12-05T23:33:41+00:00",
-      "url": "https://x.com/ArtofSpecuycky/status/2129358579530633672",
+      "author": "HaoHong_CFA",
+      "author_name": "HaoHong_CFA",
+      "content": "Snow falling on the Forbidden City. Soft snow veils the solemn red walls and green tiles that have borne centuries of weight, turning the ancient capital into a quiet, gentle whisper. \n\n寒风几度轻摇佩，瑞雪初飘乍点衣。 https://t.co/TKWptSR393",
+      "likes": 207,
+      "reposts": 8,
+      "replies": 19,
+      "views": 19568,
+      "created_at": "2026-12-06T06:54:03+00:00",
+      "url": "https://x.com/HaoHong_CFA/status/2129469400877256783",
       "assets": [
         [
-          "BTC",
-          "比特币"
+          "SOL",
+          "Solana"
+        ]
+      ],
+      "themes": [
+        "加密货币"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -0.5,
+      "sentiment_intensity": 0.667
+    },
+    {
+      "author": "John_Hempton",
+      "author_name": "John_Hempton",
+      "content": "RT @TheBenSchmark: Even he has a memory shortage",
+      "likes": 0,
+      "reposts": 6,
+      "replies": 0,
+      "views": 259,
+      "created_at": "2026-12-06T06:53:29+00:00",
+      "url": "https://x.com/John_Hempton/status/2129469257033363693",
+      "assets": [],
+      "themes": [
+        "原油_能源"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.5
+    },
+    {
+      "author": "jackli727",
+      "author_name": "jackli727",
+      "content": "eth：今天反抽的阻力1404-1434（防守1450）。最大压力1474-1482（防守1500）。短线上空这两个范围。\n\n今天的反弹是8-12小时下跌动能减弱的反抽，起涨点是昨晚低点1242，低点不会一下收到1316之上。故1400以上的空单依然1366、1336、1316分批止盈。1300以下不追。 https://t.co/YjVsB7z3Tv",
+      "likes": 8,
+      "reposts": 0,
+      "replies": 2,
+      "views": 5003,
+      "created_at": "2026-12-06T06:52:57+00:00",
+      "url": "https://x.com/jackli727/status/2129469123977437187",
+      "assets": [
+        [
+          "ETH",
+          "以太坊"
         ]
       ],
       "themes": [
@@ -1345,20 +1463,24 @@
       "quality_score": 0.0,
       "is_kol": true,
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.667
+      "sentiment_score": -0.111,
+      "sentiment_intensity": 1.0
     },
     {
-      "author": "unusual_whales",
-      "author_name": "unusual_whales",
-      "content": "BREAKING: Soldiers at Fort Hood were told to film Nidal Hasan's firing squad execution from multiple angles so Hegseth and other officials may post it on social media, per CBS.",
-      "likes": 6291,
-      "reposts": 325,
-      "replies": 287,
-      "views": 662103,
-      "created_at": "2026-12-05T23:26:55+00:00",
-      "url": "https://x.com/unusual_whales/status/2129356875967938592",
+      "author": "qinbafrank",
+      "author_name": "qinbafrank",
+      "content": "Bitget也开始行动，成立抗量子研究实验室。看介绍核心成员已经在内部干了一年，实验室本身不只盯“什么时候量子机能打穿ECDSA”，还同时评估量子计算和AI驱动的密码分析，跟踪BTC、ETH、SOL的升级提案，并且在自己的钱包、托管架构上做密码学敏捷性准备。",
+      "likes": 16,
+      "reposts": 1,
+      "replies": 14,
+      "views": 10230,
+      "created_at": "2026-12-06T06:45:44+00:00",
+      "url": "https://x.com/qinbafrank/status/2129467309370835022",
       "assets": [
+        [
+          "BTC",
+          "比特币"
+        ],
         [
           "ETH",
           "以太坊"
@@ -1378,110 +1500,15 @@
       "sentiment_intensity": 0.0
     },
     {
-      "author": "qinbafrank",
-      "author_name": "qinbafrank",
-      "content": "OpenAI和Anthropic最新联合声明！\n\n这两家人工智能公司刚刚确认，过去几个月里，它们曾各自利用尚未发布的人工智能模型，发现了用于“保护我们互联网安全”的密码学方法中的漏洞。这些漏洞存在于底层数学本身，因此一直都存在！（美国政府12月2日的公告说的正是这件事）\n\n声明中的几个要点：",
-      "likes": 73,
-      "reposts": 6,
-      "replies": 29,
-      "views": 19346,
-      "created_at": "2026-12-05T23:25:32+00:00",
-      "url": "https://x.com/qinbafrank/status/2129356529715523969",
-      "assets": [],
-      "themes": [
-        "AI_科技"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "ripster47",
-      "author_name": "ripster47",
-      "content": "RT @RGV_TRADES: Multi-timeframe Ripster EMA Clouds on @Deepvue! 🔥\n\nDaily: 10/12, 20/21, 50/55\nHourly: 34/50\nIntraday: 5/12, 8/9, 34/50\nAll…",
-      "likes": 0,
-      "reposts": 3,
+      "author": "UrbanKaoboy",
+      "author_name": "UrbanKaoboy",
+      "content": "Musings of the Day, 12/5/26\n\nIt’s not everyday that at a private party you get to see:\n\nRudy Sarzo - bass player for Quiet Riot and Ozzy\n\nRobin Zander - lead singer for Cheap Trick\n\nPat Smear - guitarist for Nirvana and Foo Fighters\n\nGene Simmons - singer and bass player for KISS https://t.co/pvxHZRFrnw",
+      "likes": 12,
+      "reposts": 0,
       "replies": 0,
-      "views": 9787,
-      "created_at": "2026-12-05T23:16:20+00:00",
-      "url": "https://x.com/ripster47/status/2129354214216507832",
-      "assets": [],
-      "themes": [
-        "加密货币"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "MikeZaccardi",
-      "author_name": "MikeZaccardi",
-      "content": "$TIP vs $IEF ... just about the lowest level since early March... as oil retreats https://t.co/IVKFQ4CWYF",
-      "likes": 7,
-      "reposts": 1,
-      "replies": 1,
-      "views": 3238,
-      "created_at": "2026-12-05T23:04:29+00:00",
-      "url": "https://x.com/MikeZaccardi/status/2129351230799360016",
-      "assets": [
-        [
-          "TIP",
-          "TIP"
-        ],
-        [
-          "IEF",
-          "美债7-10年ETF"
-        ]
-      ],
-      "themes": [
-        "原油_能源",
-        "美债_固定收益"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "unusual_whales",
-      "author_name": "unusual_whales",
-      "content": "Well this is unique.\n\n@ChrisCamillo talks with Unusual Bets about his unusual bet.\n\nDoes he think AI will be safe?\n\n\"We are in a new age where things will be happening, unfortunately... that will put the entirety of our system at risk.\"\n\nEpisode comes out next week. https://t.co/Lamdfcu2eM",
-      "likes": 49,
-      "reposts": 6,
-      "replies": 21,
-      "views": 92611,
-      "created_at": "2026-12-05T23:01:00+00:00",
-      "url": "https://x.com/unusual_whales/status/2129350353892372611",
-      "assets": [
-        [
-          "AMD",
-          "AMD"
-        ]
-      ],
-      "themes": [
-        "AI_科技"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.167
-    },
-    {
-      "author": "TheStalwart",
-      "author_name": "TheStalwart",
-      "content": "RT @stevehou: Joe loves his limited edition Bloomberg chore coat https://t.co/XN2aiArtV6",
-      "likes": 0,
-      "reposts": 4,
-      "replies": 0,
-      "views": 1096,
-      "created_at": "2026-12-05T22:59:33+00:00",
-      "url": "https://x.com/TheStalwart/status/2129349987834134560",
+      "views": 3121,
+      "created_at": "2026-12-06T06:43:49+00:00",
+      "url": "https://x.com/UrbanKaoboy/status/2129466824723190094",
       "assets": [],
       "themes": [
         "原油_能源"
@@ -1493,29 +1520,113 @@
       "sentiment_intensity": 0.0
     },
     {
-      "author": "TheBondFreak",
-      "author_name": "TheBondFreak",
-      "content": "RT @TxBoogAlorian: He murdered a soldier begging for the life of her unborn baby. \nI can’t stress this enough, FUCK THIS CUNT",
-      "likes": 0,
-      "reposts": 95,
-      "replies": 0,
-      "views": 405,
-      "created_at": "2026-12-05T22:55:00+00:00",
-      "url": "https://x.com/TheBondFreak/status/2129348844492148938",
-      "assets": [
-        [
-          "SOL",
-          "Solana"
-        ]
-      ],
+      "author": "financialjuice",
+      "author_name": "financialjuice",
+      "content": "BoJ notifies government of plan to raise policy interest rate to 1.5% from 1.25% at next meeting on Dec. 17-18, Kyodo reports",
+      "likes": 238,
+      "reposts": 59,
+      "replies": 12,
+      "views": 50197,
+      "created_at": "2026-12-06T06:20:30+00:00",
+      "url": "https://x.com/financialjuice/status/2129460959739588683",
+      "assets": [],
       "themes": [
-        "加密货币"
+        "宏观_利率政策"
       ],
       "quality_score": 0.0,
       "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.333
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "JIEDUJUN",
+      "author_name": "JIEDUJUN",
+      "content": "根士丹利中国首席股票策略师王滢关于2027年中国股市展望的主题演讲。我们去掉了开场寒暄，完整保留七因子框架、盈利与地产、估值、地缘窗口，以及A股与港股相对配置的核心论述。",
+      "likes": 0,
+      "reposts": 1,
+      "replies": 0,
+      "views": 1342,
+      "created_at": "2026-12-06T06:16:12+00:00",
+      "url": "https://x.com/JIEDUJUN/status/2129459873767415982",
+      "assets": [],
+      "themes": [
+        "A股_港股",
+        "公司_财报"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "elerianm",
+      "author_name": "elerianm",
+      "content": "In a week when the world lost Warren Buffett, the best example of enduring and humble stewardship, the global economy and markets navigated more Nvidia-related uncertainties, crypto contagion, a disappointing US Jobs Report, and widening emerging-market divergences.\nFor more https://t.co/v5iSMy3o3l",
+      "likes": 96,
+      "reposts": 13,
+      "replies": 10,
+      "views": 16578,
+      "created_at": "2026-12-06T05:59:52+00:00",
+      "url": "https://x.com/elerianm/status/2129455767292141610",
+      "assets": [
+        [
+          "NVDA",
+          "英伟达"
+        ]
+      ],
+      "themes": [
+        "加密货币",
+        "AI_科技",
+        "地缘政治"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "steve_hanke",
+      "author_name": "steve_hanke",
+      "content": "Last year, 42 tankers crossed the Strait of Hormuz on December 4.\n\nThis year, trackers show 0 tankers crossed on December 4.\n\nCONTRARY TO PRES. TRUMP'S MUSINGS, THE STRAIT IS, FOR ALL PRACTICAL PURPOSES, CLOSED. https://t.co/sj2UPPg3ue",
+      "likes": 75,
+      "reposts": 14,
+      "replies": 1,
+      "views": 10562,
+      "created_at": "2026-12-06T05:05:00+00:00",
+      "url": "https://x.com/steve_hanke/status/2129441956921069637",
+      "assets": [],
+      "themes": [
+        "原油_能源",
+        "地缘政治"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "SCMPNews",
+      "author_name": "SCMPNews",
+      "content": "Old allies, new terms: why the Philippines is caught between Donald Trump and China\nhttps://t.co/Rg4K5c4lYS",
+      "likes": 7,
+      "reposts": 1,
+      "replies": 2,
+      "views": 4280,
+      "created_at": "2026-12-06T04:32:51+00:00",
+      "url": "https://x.com/SCMPNews/status/2129433866553471406",
+      "assets": [],
+      "themes": [
+        "宏观_利率政策"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
     }
   ],
   "kol_summary": [
@@ -1621,6 +1732,19 @@
       "sentiment_score": 0.0
     },
     {
+      "author": "xiaomustock",
+      "author_name": "xiaomustock",
+      "content": "sbf本来可以深度参与anthropic，做大股东。\n加密本来可以做在ai头上拉屎，\n这今天的一切在那年夫妻俩搞死ftx就注定了。 https://t.co/IBiDXkOLFu",
+      "likes": 862,
+      "url": "https://x.com/xiaomustock/status/2129428097611227385",
+      "assets": [],
+      "themes": [
+        "加密货币"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
       "author": "KobeissiLetter",
       "author_name": "KobeissiLetter",
       "content": "US tech profitability has never been stronger:\n\nProfit margins across tech-related sectors are up to a record 23.5% over the last 12 months.\n\nThis is more than double the ~10.0% margins across non-tech-related sectors.\n\nTo put this into perspective, from 2005 to 2007, tech and https://t.co/6tHIeIrkNp",
@@ -1697,6 +1821,25 @@
       "sentiment_score": 0.0
     },
     {
+      "author": "charliebilello",
+      "author_name": "charliebilello",
+      "content": "Bitcoin fell 43% over the last 4 weeks, its 4th biggest 4-week decline in history.\n\nFollowing the 14 other biggest 4-week declines, Bitcoin was higher 3 years later every single time.\n\nIs this time different? $BTC https://t.co/qTyuLBCimV",
+      "likes": 468,
+      "url": "https://x.com/charliebilello/status/2129423714525528084",
+      "assets": [
+        [
+          "BTC",
+          "比特币"
+        ]
+      ],
+      "themes": [
+        "加密货币",
+        "原油_能源"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
       "author": "KobeissiLetter",
       "author_name": "KobeissiLetter",
       "content": "Japanese retail demand for government bonds is skyrocketing:\n\nRetail investors purchased +¥2.0 trillion in Japanese government bonds (JGBs) in November, their largest monthly purchase since 2006.\n\nThis brings the year-to-date total to a record ¥10.3 trillion, already +94% above https://t.co/Ir3n53FVF2",
@@ -1705,6 +1848,26 @@
       "assets": [],
       "themes": [
         "美股_大盘"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "author": "aleabitoreddit",
+      "author_name": "aleabitoreddit",
+      "content": "I think US policy as of recent primarily looks at everything through the lens of GPUs + $NVDA, which is one part of a multifaceted equation.\n\nTo actually slow Huawei + Chinese AI capabilities down, I would argue the best way is to cripple their ability to scale up in the first",
+      "likes": 422,
+      "url": "https://x.com/aleabitoreddit/status/2129386922799952287",
+      "assets": [
+        [
+          "NVDA",
+          "英伟达"
+        ]
+      ],
+      "themes": [
+        "AI_科技",
+        "加密货币",
+        "原油_能源"
       ],
       "sentiment": "neutral",
       "sentiment_score": 0.0
@@ -1723,45 +1886,8 @@
       ],
       "sentiment": "bearish",
       "sentiment_score": -1.0
-    },
-    {
-      "author": "RayDalio",
-      "author_name": "RayDalio",
-      "content": "Put your insecurities away and get on with achieving your goals. \n\nReflect and remind yourself that an accurate criticism is the most valuable feedback you can receive. #principleoftheday https://t.co/H68OsGccaZ",
-      "likes": 405,
-      "url": "https://x.com/RayDalio/status/2129312492170145823",
-      "assets": [],
-      "themes": [
-        "原油_能源"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0.0
-    },
-    {
-      "author": "KathyLienFX",
-      "author_name": "KathyLienFX",
-      "content": "As an Asian American and a lifelong New Yorker, I am heartbroken and outraged by the senseless killing of Jacky Liang.\n\nOur city must do better @NYCMayor \n\nEvery New Yorker deserves to return home safely after a hard day’s work. That is not a privilege. It is a basic right.\n\nHe",
-      "likes": 199,
-      "url": "https://x.com/KathyLienFX/status/2129343025079828804",
-      "assets": [],
-      "themes": [
-        "原油_能源"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0.0
-    },
-    {
-      "author": "convertbond",
-      "author_name": "convertbond",
-      "content": "SoftBank / Oracle / OpenAI exposure. \n\nCredit leads equities…",
-      "likes": 171,
-      "url": "https://x.com/convertbond/status/2129309639846301733",
-      "assets": [],
-      "themes": [
-        "AI_科技"
-      ],
-      "sentiment": "bearish",
-      "sentiment_score": -1.0
     }
-  ]
+  ],
+  "source": "hybrid",
+  "version": "2.0-hybrid"
 }
