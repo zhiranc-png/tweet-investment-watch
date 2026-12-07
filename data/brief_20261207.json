@@ -1,52 +1,197 @@
 {
-  "generated_at": "2026-12-07T08:39:38.593886",
+  "generated_at": "2026-12-07T13:20:22.772299",
   "stats": {
-    "total_tweets": 76,
-    "kol_tweets": 76,
-    "unique_authors": 18,
-    "kol_count": 18,
-    "total_likes": 44310,
-    "total_reposts": 6356,
-    "total_replies": 2855,
-    "total_views": 4865165,
-    "unique_assets": 13,
-    "unique_themes": 9
+    "total_tweets": 352,
+    "kol_tweets": 213,
+    "unique_authors": 37,
+    "kol_count": 37,
+    "total_likes": 71706,
+    "total_reposts": 9643,
+    "total_replies": 4727,
+    "total_views": 9125359,
+    "unique_assets": 25,
+    "unique_themes": 10,
+    "classified_tweets": 213,
+    "kols_total": 92,
+    "kols_ok": 92
   },
   "overall_market_sentiment": {
-    "consensus_score": 0.13,
-    "opinion_density": 0.303,
-    "kol_consensus": 0.13,
-    "bull_ratio": 0.132,
-    "bear_ratio": 0.171,
-    "neutral_ratio": 0.697,
-    "kol_weighted_sentiment": -0.038,
-    "engagement_weighted_sentiment": -0.242,
-    "bull_count": 10,
-    "bear_count": 13,
-    "neutral_count": 53,
-    "total_count": 76
+    "consensus_score": 0.333,
+    "opinion_density": 0.338,
+    "kol_consensus": 0.333,
+    "bull_ratio": 0.113,
+    "bear_ratio": 0.225,
+    "neutral_ratio": 0.662,
+    "kol_weighted_sentiment": -0.111,
+    "engagement_weighted_sentiment": -0.157,
+    "bull_count": 24,
+    "bear_count": 48,
+    "neutral_count": 141,
+    "total_count": 213
   },
   "top_assets": [
     {
-      "symbol": "NVDA",
-      "name": "英伟达",
-      "mention_count": 8,
-      "engagement": 4992,
-      "kol_mentions": 8,
+      "symbol": "TSLA",
+      "name": "特斯拉",
+      "mention_count": 22,
+      "engagement": 17415,
+      "kol_mentions": 22,
       "signal_strength": 100.0,
       "consensus": {
         "consensus_score": 1.0,
-        "opinion_density": 0.125,
+        "opinion_density": 0.091,
         "kol_consensus": 1.0,
         "bull_ratio": 0.0,
-        "bear_ratio": 0.125,
-        "neutral_ratio": 0.875,
-        "kol_weighted_sentiment": -0.125,
-        "engagement_weighted_sentiment": -0.576,
+        "bear_ratio": 0.091,
+        "neutral_ratio": 0.909,
+        "kol_weighted_sentiment": -0.091,
+        "engagement_weighted_sentiment": -0.049,
         "bull_count": 0,
-        "bear_count": 1,
+        "bear_count": 2,
+        "neutral_count": 20,
+        "total_count": 22
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "Elon Musk in new interview on his wealth:\n\n\"My so-called \"wealth\" is just shares in the companies that I've built. Almost entirely Tesla and SpaceX. It's not like I've got some vast amount of cash. It",
+          "likes": 4552,
+          "url": "https://x.com/SawyerMerritt/status/2129763423340892330",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "The Tesla Roadster just arrived at Starbase at @SpaceX's Pad 2. https://t.co/CFUe99QB0g",
+          "likes": 2295,
+          "url": "https://x.com/SawyerMerritt/status/2129683796945408490",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "Fully Unsupervised Tesla Cybercab spotted driving on the highway near Miami with no one inside it. https://t.co/7PEjN79JIC",
+          "likes": 1933,
+          "url": "https://x.com/SawyerMerritt/status/2129684490310070560",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "$TSLA $SPCX  - TESLA AND SPACEX TERMINATE MERGER TALKS\n\nTesla and SpaceX have ended discussions over a potential business combination, according to an SEC filing.\n\nThe companies' special committees fa",
+          "likes": 1086,
+          "url": "https://x.com/DeItAone/status/2129905818229203274",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "Tesla's 5 millionth vehicle at Giga Shanghai is a Cosmic Silver Model Y L https://t.co/ps3ppakw14",
+          "likes": 1082,
+          "url": "https://x.com/SawyerMerritt/status/2129811530220757216",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "BTC",
+      "name": "比特币",
+      "mention_count": 13,
+      "engagement": 659,
+      "kol_mentions": 13,
+      "signal_strength": 94.4,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.462,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.462,
+        "neutral_ratio": 0.538,
+        "kol_weighted_sentiment": -0.379,
+        "engagement_weighted_sentiment": -0.482,
+        "bull_count": 0,
+        "bear_count": 6,
         "neutral_count": 7,
-        "total_count": 8
+        "total_count": 13
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "CathieDWood",
+          "author_name": "CathieDWood",
+          "content": "On In the Know this week, @downingARK put the drama around AI and #Bitcoin into perspective. The sense of urgency caused by AI-based breakthroughs in cryptography has galvanized core developers to act",
+          "likes": 194,
+          "url": "https://x.com/CathieDWood/status/2129795006596849986",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "bitcoin:native  - DEUTSCHE BANK WARNS BITCOIN FACES RISKS BEYOND QUANTUM COMPUTING\n\nDeutsche Bank says Bitcoin faces mounting pressure from Fed tightening, record ETF outflows and competition from AI ",
+          "likes": 99,
+          "url": "https://x.com/DeItAone/status/2129918235847876839",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "Bitcoin was never gold. \n\nGold doesn’t store all your transaction history into a public database. \n\nBitcoin doesn’t protect your privacy. \n\nBitcoin never leaves the network. You can never virtually ho",
+          "likes": 67,
+          "url": "https://x.com/goldseek/status/2129903881349935263",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "I spoke with @MarioNawfal on bitcoin's CRASH:\n\n\"Bitcoin is a highly speculative asset that has zero fundamental value. So you can easily have a Wile E. Coyote moment with Bitcoin. And that's what we'r",
+          "likes": 59,
+          "url": "https://x.com/steve_hanke/status/2129774146414669947",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "Standard Chartered has cut its year-end 2026 bitcoin price target to $60,000 from $100,000 and halved its targets for 2027 through 2030, citing growing AI and quantum computing risks",
+          "likes": 50,
+          "url": "https://x.com/unusual_whales/status/2129923128256049230",
+          "is_kol": true,
+          "sentiment": "bearish"
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "name": "英伟达",
+      "mention_count": 13,
+      "engagement": 5754,
+      "kol_mentions": 13,
+      "signal_strength": 94.4,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.308,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.308,
+        "neutral_ratio": 0.692,
+        "kol_weighted_sentiment": -0.308,
+        "engagement_weighted_sentiment": -0.562,
+        "bull_count": 0,
+        "bear_count": 4,
+        "neutral_count": 9,
+        "total_count": 13
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -70,6 +215,15 @@
           "sentiment": "neutral"
         },
         {
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "$NVDA : CITIGROUP CUTS TARGET PRICE TO $190 FROM $240",
+          "likes": 391,
+          "url": "https://x.com/DeItAone/status/2129901041487597723",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
           "author": "StockMKTNewz",
           "author_name": "StockMKTNewz",
           "content": "🇺🇸 Attorney General Todd Blanche said today that \n\n- The US Department of Justice has no evidence that Nvidia $NVDA or CEO Jensen Huang committed any crimes https://t.co/DGD6XhKUyE",
@@ -79,116 +233,249 @@
           "sentiment": "neutral"
         },
         {
-          "author": "financialjuice",
-          "author_name": "financialjuice",
-          "content": "Nvidia shares dip as May 23 US stock trading begins",
-          "likes": 26,
-          "url": "https://x.com/financialjuice/status/2129758754816008205",
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "$NVDA  - LYNX EQUITY MAINTAINS $135 TARGET AMID FILING DELAY\n\nLynx Equity maintained its $135 price target on Nvidia, warning of further downside after the company's reported failure to file its quart",
+          "likes": 125,
+          "url": "https://x.com/DeItAone/status/2129911052959637927",
           "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "MikeZaccardi",
-          "author_name": "MikeZaccardi",
-          "content": "$NVDA is having a great year... +28%\n\nIn bitcoin terms https://t.co/AEXbcNYwlM",
-          "likes": 24,
-          "url": "https://x.com/MikeZaccardi/status/2129674993650815111",
-          "is_kol": true,
-          "sentiment": "neutral"
+          "sentiment": "bearish"
         }
       ]
     },
     {
-      "symbol": "TSLA",
-      "name": "特斯拉",
+      "symbol": "SPCX",
+      "name": "SPCX",
       "mention_count": 7,
-      "engagement": 6173,
+      "engagement": 2171,
       "kol_mentions": 7,
-      "signal_strength": 75.0,
+      "signal_strength": 83.1,
       "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
+        "consensus_score": 1.0,
+        "opinion_density": 0.143,
+        "kol_consensus": 1.0,
         "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
+        "bear_ratio": 0.143,
+        "neutral_ratio": 0.857,
+        "kol_weighted_sentiment": -0.143,
+        "engagement_weighted_sentiment": -0.046,
         "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 7,
+        "bear_count": 1,
+        "neutral_count": 6,
         "total_count": 7
       },
       "reliability": "可靠",
       "sample_reliable": true,
       "sample_tweets": [
         {
-          "author": "SawyerMerritt",
-          "author_name": "SawyerMerritt",
-          "content": "The Tesla Roadster just arrived at Starbase at @SpaceX's Pad 2. https://t.co/CFUe99QB0g",
-          "likes": 2295,
-          "url": "https://x.com/SawyerMerritt/status/2129683796945408490",
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "$TSLA $SPCX  - TESLA AND SPACEX TERMINATE MERGER TALKS\n\nTesla and SpaceX have ended discussions over a potential business combination, according to an SEC filing.\n\nThe companies' special committees fa",
+          "likes": 1086,
+          "url": "https://x.com/DeItAone/status/2129905818229203274",
           "is_kol": true,
           "sentiment": "neutral"
         },
         {
-          "author": "SawyerMerritt",
-          "author_name": "SawyerMerritt",
-          "content": "Fully Unsupervised Tesla Cybercab spotted driving on the highway near Miami with no one inside it. https://t.co/7PEjN79JIC",
-          "likes": 1933,
-          "url": "https://x.com/SawyerMerritt/status/2129684490310070560",
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "JUST IN \n\nTesla $TSLA and SpaceX $SPCX have reportedly ended talk on a potential merger after failing to agree in terms including valuation https://t.co/bOmX5NKng1",
+          "likes": 435,
+          "url": "https://x.com/StockMKTNewz/status/2129905946180854173",
           "is_kol": true,
           "sentiment": "neutral"
         },
         {
-          "author": "SawyerMerritt",
-          "author_name": "SawyerMerritt",
-          "content": "Tesla FSD subscriptions will likely cross 2 million this quarter, which would equate to $1.4 billion in annualized revenue, up ~3x from Q1 2026. https://t.co/G9wlFtkKD7",
-          "likes": 868,
-          "url": "https://x.com/SawyerMerritt/status/2129746647026643000",
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "Here is the full statement just put out by SpaceX $SPCX:\n\n\"We previously disclosed that a special committee of our board of directors was evaluating a potential combination between SpaceX and Tesla. F",
+          "likes": 131,
+          "url": "https://x.com/StockMKTNewz/status/2129916651692785873",
           "is_kol": true,
           "sentiment": "neutral"
         },
         {
-          "author": "SawyerMerritt",
-          "author_name": "SawyerMerritt",
-          "content": "Q4 2026 is shaping up to be a record quarter for Tesla’s FSD and Robotaxi programs:\n\n• FSD Supervised got approved in four new European countries\n• Crossed 1,000 Cybercabs operating in Texas, up 3.5x ",
-          "likes": 546,
-          "url": "https://x.com/SawyerMerritt/status/2129746019000971335",
+          "author": "TheStalwart",
+          "author_name": "TheStalwart",
+          "content": "Not gonna lie, I wasn't paying close attention to the $TSLA / $SPCX merger talk. Was anyone saying it was going to fall through? I just sorta figured that if Elon wanted it, it would happen",
+          "likes": 129,
+          "url": "https://x.com/TheStalwart/status/2129910862487920901",
           "is_kol": true,
-          "sentiment": "neutral"
+          "sentiment": "bearish"
         },
         {
-          "author": "SawyerMerritt",
-          "author_name": "SawyerMerritt",
-          "content": "Elon Musk in new interview on his wealth:\n\n\"My so-called \"wealth\" is just shares in the companies that I've built. Almost entirely Tesla and SpaceX. It's not like I've got some vast amount of cash. It",
-          "likes": 67,
-          "url": "https://x.com/SawyerMerritt/status/2129763423340892330",
+          "author": "TheStalwart",
+          "author_name": "TheStalwart",
+          "content": "$TSLA -8%\n$SPCX +3%",
+          "likes": 62,
+          "url": "https://x.com/TheStalwart/status/2129908436175610361",
           "is_kol": true,
           "sentiment": "neutral"
         }
       ]
     },
     {
-      "symbol": "SOL",
-      "name": "Solana",
-      "mention_count": 3,
-      "engagement": 181,
-      "kol_mentions": 3,
-      "signal_strength": 48.5,
+      "symbol": "XAU",
+      "name": "黄金",
+      "mention_count": 6,
+      "engagement": 322,
+      "kol_mentions": 6,
+      "signal_strength": 56.3,
+      "consensus": {
+        "consensus_score": 0.0,
+        "opinion_density": 0.333,
+        "kol_consensus": 0.0,
+        "bull_ratio": 0.167,
+        "bear_ratio": 0.167,
+        "neutral_ratio": 0.667,
+        "kol_weighted_sentiment": 0.024,
+        "engagement_weighted_sentiment": -0.017,
+        "bull_count": 1,
+        "bear_count": 1,
+        "neutral_count": 4,
+        "total_count": 6
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "Ole_S_Hansen",
+          "author_name": "Ole_S_Hansen",
+          "content": "Gold: China extends buying streak to 25 consecutive months\n\nChina increased its official gold reserves for a 25th consecutive month in November, even as its foreign exchange reserves declined, highlig",
+          "likes": 110,
+          "url": "https://x.com/Ole_S_Hansen/status/2129890463414980971",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "Reuters: Gold, silver to get support from commodity index rebalancing in January\n\nFunds that use the ​S&amp;P GSCI (.SPGSCI), and Bloomberg (.BCOM), commodity indexes have ​to adjust their holdings du",
+          "likes": 71,
+          "url": "https://x.com/goldseek/status/2129856130209677460",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "Bitcoin was never gold. \n\nGold doesn’t store all your transaction history into a public database. \n\nBitcoin doesn’t protect your privacy. \n\nBitcoin never leaves the network. You can never virtually ho",
+          "likes": 67,
+          "url": "https://x.com/goldseek/status/2129903881349935263",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "Bitcoin is worth its weight in gold.",
+          "likes": 17,
+          "url": "https://x.com/goldseek/status/2129904119095988681",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "Sino_Market",
+          "author_name": "Sino_Market",
+          "content": "🇭🇰📈Hong Kong shares opened higher, with the HSI up 0.29% and the Hang Seng Tech Index up 0.01%. Large language models, gold and lithium battery stocks led gains; MiniMax-W rose more than 5%. \n\nMiniMax",
+          "likes": 10,
+          "url": "https://x.com/Sino_Market/status/2129749952083677415",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "AAPL",
+      "name": "苹果",
+      "mention_count": 5,
+      "engagement": 196,
+      "kol_mentions": 5,
+      "signal_strength": 79.4,
       "consensus": {
         "consensus_score": 1.0,
-        "opinion_density": 0.333,
+        "opinion_density": 0.6,
         "kol_consensus": 1.0,
         "bull_ratio": 0.0,
-        "bear_ratio": 0.333,
-        "neutral_ratio": 0.667,
-        "kol_weighted_sentiment": -0.333,
-        "engagement_weighted_sentiment": -0.165,
+        "bear_ratio": 0.6,
+        "neutral_ratio": 0.4,
+        "kol_weighted_sentiment": -0.6,
+        "engagement_weighted_sentiment": -0.351,
+        "bull_count": 0,
+        "bear_count": 3,
+        "neutral_count": 2,
+        "total_count": 5
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "sample_tweets": [
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "Meta Platform's $META Muse AI agent app has appeared on the Apple iOS App Store in the European Union 🇪🇺 - MacRumors https://t.co/1MaDGqx0Lp",
+          "likes": 147,
+          "url": "https://x.com/StockMKTNewz/status/2129903121836949562",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "financialjuice",
+          "author_name": "financialjuice",
+          "content": "Morgan Stanley raises target price of Apple to $373.00 from $350.00",
+          "likes": 35,
+          "url": "https://x.com/financialjuice/status/2129901773640839488",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "financialjuice",
+          "author_name": "financialjuice",
+          "content": "Foresta Group announces torrefied wood pellet production plant at Apple Tree Creek, Queensland",
+          "likes": 3,
+          "url": "https://x.com/financialjuice/status/2129706431691846067",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "MikeZaccardi",
+          "author_name": "MikeZaccardi",
+          "content": "Savita BofA: The S&amp;P 500 is statistically expensive on 18 of 20 metrics, and trades rich versus its Tech Bubble metrics on 5 of 20. \n\nBut comparing today’s index valuation to that of the 80s, 90s,",
+          "likes": 2,
+          "url": "https://x.com/MikeZaccardi/status/2129919732237185296",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "caixin",
+          "author_name": "caixin",
+          "content": "Guangzhou Automobile Group plans to sell a controlling stake in its logistics subsidiary for about 2.2 billion yuan, its latest move to shed noncore assets as the Chinese state-owned automaker grapple",
+          "likes": 1,
+          "url": "https://x.com/caixin/status/2129908804594921616",
+          "is_kol": true,
+          "sentiment": "bearish"
+        }
+      ]
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "mention_count": 4,
+      "engagement": 212,
+      "kol_mentions": 4,
+      "signal_strength": 46.5,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.25,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.25,
+        "neutral_ratio": 0.75,
+        "kol_weighted_sentiment": -0.25,
+        "engagement_weighted_sentiment": -0.145,
         "bull_count": 0,
         "bear_count": 1,
-        "neutral_count": 2,
-        "total_count": 3
+        "neutral_count": 3,
+        "total_count": 4
       },
       "reliability": "数据不足",
       "sample_reliable": false,
@@ -212,6 +499,15 @@
           "sentiment": "bearish"
         },
         {
+          "author": "LiveSquawk",
+          "author_name": "LiveSquawk",
+          "content": "Tesla And SpaceX Terminate Business Combination Discussions; Tesla Special Committee Dissolved - SEC Filing $TSLA $SPCX",
+          "likes": 22,
+          "url": "https://x.com/LiveSquawk/status/2129905660925977076",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
           "author": "financialjuice",
           "author_name": "financialjuice",
           "content": "LG Energy Solution to suspend all of its plants in South Korea and globally",
@@ -223,24 +519,201 @@
       ]
     },
     {
-      "symbol": "XAU",
-      "name": "黄金",
-      "mention_count": 2,
-      "engagement": 13,
-      "kol_mentions": 2,
-      "signal_strength": 25.5,
+      "symbol": "ETH",
+      "name": "以太坊",
+      "mention_count": 4,
+      "engagement": 116,
+      "kol_mentions": 4,
+      "signal_strength": 46.5,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.25,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.25,
+        "neutral_ratio": 0.75,
+        "kol_weighted_sentiment": -0.25,
+        "engagement_weighted_sentiment": -0.456,
+        "bull_count": 0,
+        "bear_count": 1,
+        "neutral_count": 3,
+        "total_count": 4
+      },
+      "reliability": "数据不足",
+      "sample_reliable": false,
+      "sample_tweets": [
+        {
+          "author": "steve_hanke",
+          "author_name": "steve_hanke",
+          "content": "Distinguished Columbia Univ. Prof. Jeff Sachs on whether China threatens its neighbors in the South and East China Seas:\n\n“China is not a threat to its own neighbors because for hundreds of years, if ",
+          "likes": 75,
+          "url": "https://x.com/steve_hanke/status/2129819444193186122",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "LiveSquawk",
+          "author_name": "LiveSquawk",
+          "content": "#ETH #ZEC #ADA #ALGO",
+          "likes": 6,
+          "url": "https://x.com/LiveSquawk/status/2129669635343880669",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "caixin",
+          "author_name": "caixin",
+          "content": "Cover Story: Banks face a growing challenge as fraudsters use screen-sharing software, remote access and AI videos to bypass security checks, raising questions about whether passwords, fingerprints an",
+          "likes": 2,
+          "url": "https://x.com/caixin/status/2129898267710488656",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "RT @WOLF_Financial: THE STOCK MARKET OPENS FOR 23 HOURS A WEEKDAY TONIGHT. HERE'S WHAT ACTUALLY CHANGES FOR YOU\n\nWhether you can trade over…",
+          "likes": 0,
+          "url": "https://x.com/StockMKTNewz/status/2129696018442654021",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "XAG",
+      "name": "白银",
+      "mention_count": 4,
+      "engagement": 1419,
+      "kol_mentions": 4,
+      "signal_strength": 31.5,
       "consensus": {
         "consensus_score": 0.0,
-        "opinion_density": 0.0,
+        "opinion_density": 0.5,
         "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.071,
-        "engagement_weighted_sentiment": 0.074,
-        "bull_count": 0,
-        "bear_count": 0,
+        "bull_ratio": 0.25,
+        "bear_ratio": 0.25,
+        "neutral_ratio": 0.5,
+        "kol_weighted_sentiment": 0.0,
+        "engagement_weighted_sentiment": 0.01,
+        "bull_count": 1,
+        "bear_count": 1,
         "neutral_count": 2,
+        "total_count": 4
+      },
+      "reliability": "数据不足",
+      "sample_reliable": false,
+      "sample_tweets": [
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "Tesla's 5 millionth vehicle at Giga Shanghai is a Cosmic Silver Model Y L https://t.co/ps3ppakw14",
+          "likes": 1082,
+          "url": "https://x.com/SawyerMerritt/status/2129811530220757216",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "🔥 72 Million Silver ounces to be purchased and added in January…",
+          "likes": 100,
+          "url": "https://x.com/goldseek/status/2129857153838264600",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "Ole_S_Hansen",
+          "author_name": "Ole_S_Hansen",
+          "content": "#Silver: Falling COMEX inventories signal renewed physical demand\n\nTime to dust off this chart, which tracks COMEX silver inventories alongside open interest in the most actively traded March futures ",
+          "likes": 76,
+          "url": "https://x.com/Ole_S_Hansen/status/2129890951459922244",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "Reuters: Gold, silver to get support from commodity index rebalancing in January\n\nFunds that use the ​S&amp;P GSCI (.SPGSCI), and Bloomberg (.BCOM), commodity indexes have ​to adjust their holdings du",
+          "likes": 71,
+          "url": "https://x.com/goldseek/status/2129856130209677460",
+          "is_kol": true,
+          "sentiment": "bullish"
+        }
+      ]
+    },
+    {
+      "symbol": "META",
+      "name": "Meta",
+      "mention_count": 3,
+      "engagement": 197,
+      "kol_mentions": 3,
+      "signal_strength": 42.4,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 1.0,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 1.0,
+        "neutral_ratio": 0.0,
+        "kol_weighted_sentiment": -1.0,
+        "engagement_weighted_sentiment": -1.0,
+        "bull_count": 0,
+        "bear_count": 3,
+        "neutral_count": 0,
+        "total_count": 3
+      },
+      "reliability": "数据不足",
+      "sample_reliable": false,
+      "sample_tweets": [
+        {
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "Meta Platform's $META Muse AI agent app has appeared on the Apple iOS App Store in the European Union 🇪🇺 - MacRumors https://t.co/1MaDGqx0Lp",
+          "likes": 147,
+          "url": "https://x.com/StockMKTNewz/status/2129903121836949562",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "Ole_S_Hansen",
+          "author_name": "Ole_S_Hansen",
+          "content": "COT update: Speculative commodity buying resumes after 11 weeks of selling, led by Brent crude and selected agricultural contracts. Metals, however, saw continued selling despite recovering prices, wh",
+          "likes": 22,
+          "url": "https://x.com/Ole_S_Hansen/status/2129868925512884447",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "CathieDWood",
+          "author_name": "CathieDWood",
+          "content": "RT @wintonARK: Measured on weekly active users ChatGPT is likely to surpass Facebook, Instagram, WhatsApp, and Youtube in '27/'28 https://t…",
+          "likes": 0,
+          "url": "https://x.com/CathieDWood/status/2129791187402027281",
+          "is_kol": true,
+          "sentiment": "bearish"
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "name": "标普500ETF",
+      "mention_count": 2,
+      "engagement": 6,
+      "kol_mentions": 2,
+      "signal_strength": 33.0,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.5,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.5,
+        "neutral_ratio": 0.5,
+        "kol_weighted_sentiment": -0.5,
+        "engagement_weighted_sentiment": -0.501,
+        "bull_count": 0,
+        "bear_count": 1,
+        "neutral_count": 1,
         "total_count": 2
       },
       "reliability": "数据不足",
@@ -249,20 +722,64 @@
         {
           "author": "MikeZaccardi",
           "author_name": "MikeZaccardi",
-          "content": "Week ahead... quiet Monday... Fed Weds... CPI Thurs\nGoldman sees headline -0.18%, core +0.16%... 3.64% headline YoY, 2.84% core\n\nGoolsbee, Barkin, Waller, Cook speak Friday https://t.co/vhDbHMkFAn",
-          "likes": 7,
-          "url": "https://x.com/MikeZaccardi/status/2129709287161098718",
+          "content": "Short interest in the SPY ETF has tumbled to its lowest level since 2018... but with leverage &amp; inverse ETFs, more options trading.. not sure how much this matters \n@markets @soberlook https://t.c",
+          "likes": 2,
+          "url": "https://x.com/MikeZaccardi/status/2129912183093948920",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "MikeZaccardi",
+          "author_name": "MikeZaccardi",
+          "content": "$RSP vs $SPY ... highs back to May 2025 @stockcharts https://t.co/8OBnCQc6fa",
+          "likes": 2,
+          "url": "https://x.com/MikeZaccardi/status/2129911553470132703",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "symbol": "IEF",
+      "name": "美债7-10年ETF",
+      "mention_count": 2,
+      "engagement": 28,
+      "kol_mentions": 2,
+      "signal_strength": 38.3,
+      "consensus": {
+        "consensus_score": 1.0,
+        "opinion_density": 0.5,
+        "kol_consensus": 1.0,
+        "bull_ratio": 0.5,
+        "bear_ratio": 0.0,
+        "neutral_ratio": 0.5,
+        "kol_weighted_sentiment": 0.5,
+        "engagement_weighted_sentiment": 0.156,
+        "bull_count": 1,
+        "bear_count": 0,
+        "neutral_count": 1,
+        "total_count": 2
+      },
+      "reliability": "数据不足",
+      "sample_reliable": false,
+      "sample_tweets": [
+        {
+          "author": "SCMPNews",
+          "author_name": "SCMPNews",
+          "content": "Vice-Premier Zhang Guoqing to replace ousted Shanghai party chief https://t.co/RnPZl5eq6v",
+          "likes": 15,
+          "url": "https://x.com/SCMPNews/status/2129881823282925902",
           "is_kol": true,
           "sentiment": "neutral"
         },
         {
-          "author": "Sino_Market",
-          "author_name": "Sino_Market",
-          "content": "🇭🇰📈Hong Kong shares opened higher, with the HSI up 0.29% and the Hang Seng Tech Index up 0.01%. Large language models, gold and lithium battery stocks led gains; MiniMax-W rose more than 5%. \n\nMiniMax",
-          "likes": 3,
-          "url": "https://x.com/Sino_Market/status/2129749952083677415",
+          "author": "caixin",
+          "author_name": "caixin",
+          "content": "China’s growth could reach 4.5% in 2027 as domestic demand replaces exports as the main driver, with fiscal policy playing a crucial role, Deutsche Bank’s chief Greater China economist Xiong Yi said. ",
+          "likes": 4,
+          "url": "https://x.com/caixin/status/2129863497936703539",
           "is_kol": true,
-          "sentiment": "neutral"
+          "sentiment": "bullish"
         }
       ]
     },
@@ -272,7 +789,7 @@
       "mention_count": 2,
       "engagement": 11184,
       "kol_mentions": 2,
-      "signal_strength": 42.3,
+      "signal_strength": 38.3,
       "consensus": {
         "consensus_score": 1.0,
         "opinion_density": 0.5,
@@ -311,170 +828,47 @@
       ]
     },
     {
-      "symbol": "ETH",
-      "name": "以太坊",
-      "mention_count": 2,
-      "engagement": 17,
-      "kol_mentions": 2,
-      "signal_strength": 26.8,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 2,
-        "total_count": 2
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "LiveSquawk",
-          "author_name": "LiveSquawk",
-          "content": "#ETH #ZEC #ADA #ALGO",
-          "likes": 6,
-          "url": "https://x.com/LiveSquawk/status/2129669635343880669",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "StockMKTNewz",
-          "author_name": "StockMKTNewz",
-          "content": "RT @WOLF_Financial: THE STOCK MARKET OPENS FOR 23 HOURS A WEEKDAY TONIGHT. HERE'S WHAT ACTUALLY CHANGES FOR YOU\n\nWhether you can trade over…",
-          "likes": 0,
-          "url": "https://x.com/StockMKTNewz/status/2129696018442654021",
-          "is_kol": true,
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "symbol": "BTC",
-      "name": "比特币",
-      "mention_count": 2,
-      "engagement": 65,
-      "kol_mentions": 2,
-      "signal_strength": 27.3,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 2,
-        "total_count": 2
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "MikeZaccardi",
-          "author_name": "MikeZaccardi",
-          "content": "Bitcoin.. 'off the lows' https://t.co/466WOfV92W",
-          "likes": 35,
-          "url": "https://x.com/MikeZaccardi/status/2129668447395062058",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "MikeZaccardi",
-          "author_name": "MikeZaccardi",
-          "content": "$NVDA is having a great year... +28%\n\nIn bitcoin terms https://t.co/AEXbcNYwlM",
-          "likes": 24,
-          "url": "https://x.com/MikeZaccardi/status/2129674993650815111",
-          "is_kol": true,
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "symbol": "GOOGL",
-      "name": "谷歌",
-      "mention_count": 1,
-      "engagement": 1984,
-      "kol_mentions": 1,
-      "signal_strength": 36.2,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 1.0,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 1.0,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": -1.0,
-        "engagement_weighted_sentiment": -1.0,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 0,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "unusual_whales",
-          "author_name": "unusual_whales",
-          "content": "BREAKING: The NSA is weighing sweeping restrictions on AI-powered cryptography research by AI companies, per Reuters.\n\nIdeas include security clearances for researchers and giving the NSA a first look",
-          "likes": 1787,
-          "url": "https://x.com/unusual_whales/status/2129710455631618384",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "symbol": "AAPL",
-      "name": "苹果",
+      "symbol": "ACN",
+      "name": "ACN",
       "mention_count": 1,
       "engagement": 3,
       "kol_mentions": 1,
-      "signal_strength": 13.1,
+      "signal_strength": 26.1,
       "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
+        "consensus_score": 1.0,
+        "opinion_density": 1.0,
+        "kol_consensus": 1.0,
         "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
+        "bear_ratio": 1.0,
+        "neutral_ratio": 0.0,
+        "kol_weighted_sentiment": -1.0,
+        "engagement_weighted_sentiment": -1.0,
         "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 1,
+        "bear_count": 1,
+        "neutral_count": 0,
         "total_count": 1
       },
       "reliability": "数据不足",
       "sample_reliable": false,
       "sample_tweets": [
         {
-          "author": "financialjuice",
-          "author_name": "financialjuice",
-          "content": "Foresta Group announces torrefied wood pellet production plant at Apple Tree Creek, Queensland",
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "Accenture $ACN just fired its CEO for the Americas for cause after ‌an independent review found he had an undisclosed personal ​relationship with an employee - Reuters https://t.co/Q6nutTIUXj",
           "likes": 3,
-          "url": "https://x.com/financialjuice/status/2129706431691846067",
+          "url": "https://x.com/StockMKTNewz/status/2129927400611799484",
           "is_kol": true,
-          "sentiment": "neutral"
+          "sentiment": "bearish"
         }
       ]
     },
     {
-      "symbol": "SMCI",
-      "name": "SMCI",
+      "symbol": "MSFT",
+      "name": "微软",
       "mention_count": 1,
-      "engagement": 10,
+      "engagement": 53,
       "kol_mentions": 1,
-      "signal_strength": 18.1,
+      "signal_strength": 19.1,
       "consensus": {
         "consensus_score": 0.0,
         "opinion_density": 0.0,
@@ -493,118 +887,13 @@
       "sample_reliable": false,
       "sample_tweets": [
         {
-          "author": "muddywatersre",
-          "author_name": "muddywatersre",
-          "content": "RT @AureliusValue: As Bamboo Union gangsters smuggled restricted $NVDA chips on behalf of the Chinese military, the $SMCI sales manager all…",
-          "likes": 0,
-          "url": "https://x.com/muddywatersre/status/2129704895695766005",
+          "author": "StockMKTNewz",
+          "author_name": "StockMKTNewz",
+          "content": "BLOOMBERG INTELLIGENCE JUST CUT ITS FORECASTS FOR AI DATA CENTER SPEND THROUGH 2030\n\nNeocloud capex from 2027 to 2030 is now expected to total $754.8 billion, down from Bloomberg Intelligence's prior ",
+          "likes": 46,
+          "url": "https://x.com/StockMKTNewz/status/2129924778064535908",
           "is_kol": true,
           "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "symbol": "GTLB",
-      "name": "GTLB",
-      "mention_count": 1,
-      "engagement": 17,
-      "kol_mentions": 1,
-      "signal_strength": 35.6,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 1.0,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 1.0,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": -1.0,
-        "engagement_weighted_sentiment": -1.0,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 0,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "ripster47",
-          "author_name": "ripster47",
-          "content": "💡 3 Earning Setups with Ripster Clouds that can make you Consistent Trader for life \n\nLearn these 3 Setups , we trade these Live every earning season: \n\n✅ Gap &amp; Crap Earnings $GTLB Short\n✅ Gap Dow",
-          "likes": 15,
-          "url": "https://x.com/ripster47/status/2129696849728843896",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "MRVL",
-      "mention_count": 1,
-      "engagement": 17,
-      "kol_mentions": 1,
-      "signal_strength": 35.6,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 1.0,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 1.0,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": -1.0,
-        "engagement_weighted_sentiment": -1.0,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 0,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "ripster47",
-          "author_name": "ripster47",
-          "content": "💡 3 Earning Setups with Ripster Clouds that can make you Consistent Trader for life \n\nLearn these 3 Setups , we trade these Live every earning season: \n\n✅ Gap &amp; Crap Earnings $GTLB Short\n✅ Gap Dow",
-          "likes": 15,
-          "url": "https://x.com/ripster47/status/2129696849728843896",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "symbol": "MDB",
-      "name": "MDB",
-      "mention_count": 1,
-      "engagement": 17,
-      "kol_mentions": 1,
-      "signal_strength": 35.6,
-      "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 1.0,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 1.0,
-        "neutral_ratio": 0.0,
-        "kol_weighted_sentiment": -1.0,
-        "engagement_weighted_sentiment": -1.0,
-        "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 0,
-        "total_count": 1
-      },
-      "reliability": "数据不足",
-      "sample_reliable": false,
-      "sample_tweets": [
-        {
-          "author": "ripster47",
-          "author_name": "ripster47",
-          "content": "💡 3 Earning Setups with Ripster Clouds that can make you Consistent Trader for life \n\nLearn these 3 Setups , we trade these Live every earning season: \n\n✅ Gap &amp; Crap Earnings $GTLB Short\n✅ Gap Dow",
-          "likes": 15,
-          "url": "https://x.com/ripster47/status/2129696849728843896",
-          "is_kol": true,
-          "sentiment": "bearish"
         }
       ]
     }
@@ -612,27 +901,36 @@
   "top_themes": [
     {
       "theme": "原油_能源",
-      "tweet_count": 28,
-      "engagement": 20409,
-      "kol_mentions": 28,
-      "signal_strength": 83.3,
+      "tweet_count": 83,
+      "engagement": 38084,
+      "kol_mentions": 83,
+      "signal_strength": 84.8,
       "consensus": {
-        "consensus_score": 0.333,
-        "opinion_density": 0.214,
-        "kol_consensus": 0.333,
-        "bull_ratio": 0.071,
-        "bear_ratio": 0.143,
-        "neutral_ratio": 0.786,
-        "kol_weighted_sentiment": -0.066,
-        "engagement_weighted_sentiment": -0.175,
-        "bull_count": 2,
-        "bear_count": 4,
-        "neutral_count": 22,
-        "total_count": 28
+        "consensus_score": 0.391,
+        "opinion_density": 0.277,
+        "kol_consensus": 0.391,
+        "bull_ratio": 0.084,
+        "bear_ratio": 0.193,
+        "neutral_ratio": 0.723,
+        "kol_weighted_sentiment": -0.107,
+        "engagement_weighted_sentiment": -0.144,
+        "bull_count": 7,
+        "bear_count": 16,
+        "neutral_count": 60,
+        "total_count": 83
       },
       "reliability": "可靠",
       "sample_reliable": true,
       "top_tweets": [
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "Elon Musk in new interview on his wealth:\n\n\"My so-called \"wealth\" is just shares in the companies that I've built. Almost entirely Tesla and SpaceX. I",
+          "likes": 4552,
+          "url": "https://x.com/SawyerMerritt/status/2129763423340892330",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
         {
           "author": "KobeissiLetter",
           "author_name": "KobeissiLetter",
@@ -650,13 +948,160 @@
           "url": "https://x.com/unusual_whales/status/2129682542085169272",
           "is_kol": true,
           "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "theme": "宏观_利率政策",
+      "tweet_count": 42,
+      "engagement": 2961,
+      "kol_mentions": 42,
+      "signal_strength": 76.5,
+      "consensus": {
+        "consensus_score": 0.059,
+        "opinion_density": 0.405,
+        "kol_consensus": 0.059,
+        "bull_ratio": 0.19,
+        "bear_ratio": 0.214,
+        "neutral_ratio": 0.595,
+        "kol_weighted_sentiment": -0.01,
+        "engagement_weighted_sentiment": 0.286,
+        "bull_count": 8,
+        "bear_count": 9,
+        "neutral_count": 25,
+        "total_count": 42
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "More US households are moving into higher income brackets:\n\nThe proportion of US households earning at least $150,000 per year rose to a record 28% in",
+          "likes": 644,
+          "url": "https://x.com/KobeissiLetter/status/2129847127572459649",
+          "is_kol": true,
+          "sentiment": "bullish"
         },
         {
-          "author": "SawyerMerritt",
-          "author_name": "SawyerMerritt",
-          "content": "The Tesla Roadster just arrived at Starbase at @SpaceX's Pad 2. https://t.co/CFUe99QB0g",
-          "likes": 2295,
-          "url": "https://x.com/SawyerMerritt/status/2129683796945408490",
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "US consumer spending is struggling to outpace inflation:\n\nUS retail sales rose +0.2% MoM in October, down from +0.8% increase in September.\n\nAt the sa",
+          "likes": 507,
+          "url": "https://x.com/KobeissiLetter/status/2129814914227449934",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "NickTimiraos",
+          "author_name": "NickTimiraos",
+          "content": "Six months in, Kevin Warsh is caught between the Fed he wants and the Fed he has. \n\nHe wants a Fed that makes better decisions because it says less an",
+          "likes": 273,
+          "url": "https://x.com/NickTimiraos/status/2129899670260383861",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "theme": "AI_科技",
+      "tweet_count": 35,
+      "engagement": 29163,
+      "kol_mentions": 35,
+      "signal_strength": 96.4,
+      "consensus": {
+        "consensus_score": 0.857,
+        "opinion_density": 0.4,
+        "kol_consensus": 0.857,
+        "bull_ratio": 0.029,
+        "bear_ratio": 0.371,
+        "neutral_ratio": 0.6,
+        "kol_weighted_sentiment": -0.343,
+        "engagement_weighted_sentiment": -0.487,
+        "bull_count": 1,
+        "bear_count": 13,
+        "neutral_count": 21,
+        "total_count": 35
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "NYC's wealthy second-home owners are becoming reluctant landlords to cover Mayor Mamdani's pied-à-terre tax, per NY Post.\n\nOne West Village owner hit ",
+          "likes": 7328,
+          "url": "https://x.com/unusual_whales/status/2129652342983422426",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: The Nasdaq and NYSE Arca have officially transitioned to 23-hour trading, 5 days a week.\n\nUS stocks will now trade from 9 PM ET on Sunday th",
+          "likes": 6079,
+          "url": "https://x.com/KobeissiLetter/status/2129759444279963841",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "BREAKING: President Trump says the US government is “ready, willing, and able to help New York City get rid of crime.”\n\n“If Mayor Mamdani would call, ",
+          "likes": 3361,
+          "url": "https://x.com/KobeissiLetter/status/2129723277668933726",
+          "is_kol": true,
+          "sentiment": "neutral"
+        }
+      ]
+    },
+    {
+      "theme": "加密货币",
+      "tweet_count": 32,
+      "engagement": 3810,
+      "kol_mentions": 32,
+      "signal_strength": 90.6,
+      "consensus": {
+        "consensus_score": 0.625,
+        "opinion_density": 0.5,
+        "kol_consensus": 0.625,
+        "bull_ratio": 0.094,
+        "bear_ratio": 0.406,
+        "neutral_ratio": 0.5,
+        "kol_weighted_sentiment": -0.3,
+        "engagement_weighted_sentiment": -0.473,
+        "bull_count": 3,
+        "bear_count": 13,
+        "neutral_count": 16,
+        "total_count": 32
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "BREAKING: The NSA is weighing sweeping restrictions on AI-powered cryptography research by AI companies, per Reuters.\n\nIdeas include security clearanc",
+          "likes": 1787,
+          "url": "https://x.com/unusual_whales/status/2129710455631618384",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "unusual_whales",
+          "author_name": "unusual_whales",
+          "content": "A Trump memecoin company sent $500,000 to an account tied to an associate of Floyd Mayweather, per Forbes.\n\nThe payment came Nov. 2, weeks after Maywe",
+          "likes": 584,
+          "url": "https://x.com/unusual_whales/status/2129897961341501909",
+          "is_kol": true,
+          "sentiment": "bullish"
+        },
+        {
+          "author": "CathieDWood",
+          "author_name": "CathieDWood",
+          "content": "On In the Know this week, @downingARK put the drama around AI and #Bitcoin into perspective. The sense of urgency caused by AI-based breakthroughs in ",
+          "likes": 194,
+          "url": "https://x.com/CathieDWood/status/2129795006596849986",
           "is_kol": true,
           "sentiment": "neutral"
         }
@@ -664,23 +1109,23 @@
     },
     {
       "theme": "地缘政治",
-      "tweet_count": 18,
-      "engagement": 12632,
-      "kol_mentions": 18,
-      "signal_strength": 75.0,
+      "tweet_count": 30,
+      "engagement": 13617,
+      "kol_mentions": 30,
+      "signal_strength": 83.3,
       "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.333,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.167,
-        "bear_ratio": 0.167,
-        "neutral_ratio": 0.667,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.008,
+        "consensus_score": 0.333,
+        "opinion_density": 0.3,
+        "kol_consensus": 0.333,
+        "bull_ratio": 0.1,
+        "bear_ratio": 0.2,
+        "neutral_ratio": 0.7,
+        "kol_weighted_sentiment": -0.1,
+        "engagement_weighted_sentiment": -0.023,
         "bull_count": 3,
-        "bear_count": 3,
-        "neutral_count": 12,
-        "total_count": 18
+        "bear_count": 6,
+        "neutral_count": 21,
+        "total_count": 30
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -715,184 +1160,37 @@
       ]
     },
     {
-      "theme": "AI_科技",
-      "tweet_count": 16,
-      "engagement": 19903,
-      "kol_mentions": 16,
-      "signal_strength": 91.7,
-      "consensus": {
-        "consensus_score": 0.667,
-        "opinion_density": 0.375,
-        "kol_consensus": 0.667,
-        "bull_ratio": 0.062,
-        "bear_ratio": 0.312,
-        "neutral_ratio": 0.625,
-        "kol_weighted_sentiment": -0.25,
-        "engagement_weighted_sentiment": -0.695,
-        "bull_count": 1,
-        "bear_count": 5,
-        "neutral_count": 10,
-        "total_count": 16
-      },
-      "reliability": "可靠",
-      "sample_reliable": true,
-      "top_tweets": [
-        {
-          "author": "unusual_whales",
-          "author_name": "unusual_whales",
-          "content": "NYC's wealthy second-home owners are becoming reluctant landlords to cover Mayor Mamdani's pied-à-terre tax, per NY Post.\n\nOne West Village owner hit ",
-          "likes": 7328,
-          "url": "https://x.com/unusual_whales/status/2129652342983422426",
-          "is_kol": true,
-          "sentiment": "bearish"
-        },
-        {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "BREAKING: President Trump says the US government is “ready, willing, and able to help New York City get rid of crime.”\n\n“If Mayor Mamdani would call, ",
-          "likes": 3361,
-          "url": "https://x.com/KobeissiLetter/status/2129723277668933726",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "KobeissiLetter",
-          "author_name": "KobeissiLetter",
-          "content": "Current situation:\n\nPublic sentiment: Nvidia, $NVDA, is \"the next Enron\" and Jensen Huang should go to jail.\n\nDepartment of Justice today: There is \"n",
-          "likes": 3011,
-          "url": "https://x.com/KobeissiLetter/status/2129694464234914057",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
-      "theme": "宏观_利率政策",
-      "tweet_count": 13,
-      "engagement": 490,
-      "kol_mentions": 13,
-      "signal_strength": 75.0,
-      "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.308,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.154,
-        "bear_ratio": 0.154,
-        "neutral_ratio": 0.692,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": -0.098,
-        "bull_count": 2,
-        "bear_count": 2,
-        "neutral_count": 9,
-        "total_count": 13
-      },
-      "reliability": "可靠",
-      "sample_reliable": true,
-      "top_tweets": [
-        {
-          "author": "MikeZaccardi",
-          "author_name": "MikeZaccardi",
-          "content": "GS: We Expect Inflation to Fall Substantially in 2027 as the Effects of Tariffs, the Energy Shock, and AI Price Pressures Fade...\n\n...Which Should Lea",
-          "likes": 186,
-          "url": "https://x.com/MikeZaccardi/status/2129709646252257519",
-          "is_kol": true,
-          "sentiment": "bearish"
-        },
-        {
-          "author": "steve_hanke",
-          "author_name": "steve_hanke",
-          "content": "#VNZWatch🇻🇪: Venezuela’s central bank president Luis Alberto Perez REJECTS dollarization — the replacement of the bolivar with the US dollar.\n\nSince P",
-          "likes": 78,
-          "url": "https://x.com/steve_hanke/status/2129661482493485321",
-          "is_kol": true,
-          "sentiment": "bullish"
-        },
-        {
-          "author": "financialjuice",
-          "author_name": "financialjuice",
-          "content": "Venezuela deputy finance minister estimates inflation will reach about 80% by end of 2027",
-          "likes": 29,
-          "url": "https://x.com/financialjuice/status/2129712417185964355",
-          "is_kol": true,
-          "sentiment": "neutral"
-        }
-      ]
-    },
-    {
-      "theme": "加密货币",
-      "tweet_count": 12,
-      "engagement": 2397,
-      "kol_mentions": 12,
-      "signal_strength": 90.0,
-      "consensus": {
-        "consensus_score": 0.6,
-        "opinion_density": 0.417,
-        "kol_consensus": 0.6,
-        "bull_ratio": 0.083,
-        "bear_ratio": 0.333,
-        "neutral_ratio": 0.583,
-        "kol_weighted_sentiment": -0.25,
-        "engagement_weighted_sentiment": -0.681,
-        "bull_count": 1,
-        "bear_count": 4,
-        "neutral_count": 7,
-        "total_count": 12
-      },
-      "reliability": "可靠",
-      "sample_reliable": true,
-      "top_tweets": [
-        {
-          "author": "unusual_whales",
-          "author_name": "unusual_whales",
-          "content": "BREAKING: The NSA is weighing sweeping restrictions on AI-powered cryptography research by AI companies, per Reuters.\n\nIdeas include security clearanc",
-          "likes": 1787,
-          "url": "https://x.com/unusual_whales/status/2129710455631618384",
-          "is_kol": true,
-          "sentiment": "bearish"
-        },
-        {
-          "author": "financialjuice",
-          "author_name": "financialjuice",
-          "content": "LG Energy Solution to suspend all of its plants in South Korea and globally; suspension due to cyberattacks on December 6",
-          "likes": 71,
-          "url": "https://x.com/financialjuice/status/2129743235064971320",
-          "is_kol": true,
-          "sentiment": "neutral"
-        },
-        {
-          "author": "steve_hanke",
-          "author_name": "steve_hanke",
-          "content": "Prof. Aswath Damodaran, the world's top valuation expert, on the AI industry's $5T CapEx buildout:\n\n“We've sold the hype. We've got people to invest h",
-          "likes": 47,
-          "url": "https://x.com/steve_hanke/status/2129713496464224423",
-          "is_kol": true,
-          "sentiment": "bearish"
-        }
-      ]
-    },
-    {
       "theme": "外汇_汇率",
-      "tweet_count": 9,
-      "engagement": 6414,
-      "kol_mentions": 9,
-      "signal_strength": 100.0,
+      "tweet_count": 29,
+      "engagement": 13864,
+      "kol_mentions": 29,
+      "signal_strength": 78.6,
       "consensus": {
-        "consensus_score": 1.0,
-        "opinion_density": 0.222,
-        "kol_consensus": 1.0,
-        "bull_ratio": 0.222,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 0.778,
-        "kol_weighted_sentiment": 0.222,
-        "engagement_weighted_sentiment": 0.433,
-        "bull_count": 2,
-        "bear_count": 0,
-        "neutral_count": 7,
-        "total_count": 9
+        "consensus_score": 0.143,
+        "opinion_density": 0.241,
+        "kol_consensus": 0.143,
+        "bull_ratio": 0.103,
+        "bear_ratio": 0.138,
+        "neutral_ratio": 0.759,
+        "kol_weighted_sentiment": -0.034,
+        "engagement_weighted_sentiment": 0.149,
+        "bull_count": 3,
+        "bear_count": 4,
+        "neutral_count": 22,
+        "total_count": 29
       },
       "reliability": "可靠",
       "sample_reliable": true,
       "top_tweets": [
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "Elon Musk in new interview on his wealth:\n\n\"My so-called \"wealth\" is just shares in the companies that I've built. Almost entirely Tesla and SpaceX. I",
+          "likes": 4552,
+          "url": "https://x.com/SawyerMerritt/status/2129763423340892330",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
         {
           "author": "BillAckman",
           "author_name": "BillAckman",
@@ -910,37 +1208,28 @@
           "url": "https://x.com/unusual_whales/status/2129701596707921948",
           "is_kol": true,
           "sentiment": "bullish"
-        },
-        {
-          "author": "SawyerMerritt",
-          "author_name": "SawyerMerritt",
-          "content": "Q4 2026 is shaping up to be a record quarter for Tesla’s FSD and Robotaxi programs:\n\n• FSD Supervised got approved in four new European countries\n• Cr",
-          "likes": 546,
-          "url": "https://x.com/SawyerMerritt/status/2129746019000971335",
-          "is_kol": true,
-          "sentiment": "neutral"
         }
       ]
     },
     {
       "theme": "公司_财报",
-      "tweet_count": 7,
-      "engagement": 3534,
-      "kol_mentions": 7,
-      "signal_strength": 75.0,
+      "tweet_count": 28,
+      "engagement": 6519,
+      "kol_mentions": 28,
+      "signal_strength": 79.2,
       "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.571,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.286,
-        "bear_ratio": 0.286,
-        "neutral_ratio": 0.429,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.666,
-        "bull_count": 2,
-        "bear_count": 2,
-        "neutral_count": 3,
-        "total_count": 7
+        "consensus_score": 0.167,
+        "opinion_density": 0.429,
+        "kol_consensus": 0.167,
+        "bull_ratio": 0.179,
+        "bear_ratio": 0.25,
+        "neutral_ratio": 0.571,
+        "kol_weighted_sentiment": -0.092,
+        "engagement_weighted_sentiment": 0.238,
+        "bull_count": 5,
+        "bear_count": 7,
+        "neutral_count": 16,
+        "total_count": 28
       },
       "reliability": "可靠",
       "sample_reliable": true,
@@ -955,6 +1244,15 @@
           "sentiment": "bullish"
         },
         {
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "$TSLA $SPCX  - TESLA AND SPACEX TERMINATE MERGER TALKS\n\nTesla and SpaceX have ended discussions over a potential business combination, according to an",
+          "likes": 1086,
+          "url": "https://x.com/DeItAone/status/2129905818229203274",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
           "author": "SawyerMerritt",
           "author_name": "SawyerMerritt",
           "content": "Tesla FSD subscriptions will likely cross 2 million this quarter, which would equate to $1.4 billion in annualized revenue, up ~3x from Q1 2026. https",
@@ -962,46 +1260,37 @@
           "url": "https://x.com/SawyerMerritt/status/2129746647026643000",
           "is_kol": true,
           "sentiment": "neutral"
-        },
-        {
-          "author": "financialjuice",
-          "author_name": "financialjuice",
-          "content": "US rejects Japan's requests to increase domestic production of Patriot missiles",
-          "likes": 47,
-          "url": "https://x.com/financialjuice/status/2129725251894522161",
-          "is_kol": true,
-          "sentiment": "neutral"
         }
       ]
     },
     {
       "theme": "美股_大盘",
-      "tweet_count": 3,
-      "engagement": 1178,
-      "kol_mentions": 3,
-      "signal_strength": 33.5,
+      "tweet_count": 15,
+      "engagement": 8482,
+      "kol_mentions": 15,
+      "signal_strength": 81.5,
       "consensus": {
-        "consensus_score": 0.0,
-        "opinion_density": 0.0,
-        "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.0,
-        "engagement_weighted_sentiment": 0.0,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 3,
-        "total_count": 3
+        "consensus_score": 0.333,
+        "opinion_density": 0.2,
+        "kol_consensus": 0.333,
+        "bull_ratio": 0.133,
+        "bear_ratio": 0.067,
+        "neutral_ratio": 0.8,
+        "kol_weighted_sentiment": 0.029,
+        "engagement_weighted_sentiment": 0.123,
+        "bull_count": 2,
+        "bear_count": 1,
+        "neutral_count": 12,
+        "total_count": 15
       },
-      "reliability": "数据不足",
-      "sample_reliable": false,
+      "reliability": "可靠",
+      "sample_reliable": true,
       "top_tweets": [
         {
           "author": "KobeissiLetter",
           "author_name": "KobeissiLetter",
           "content": "BREAKING: The Nasdaq and NYSE Arca have officially transitioned to 23-hour trading, 5 days a week.\n\nUS stocks will now trade from 9 PM ET on Sunday th",
-          "likes": 870,
+          "likes": 6079,
           "url": "https://x.com/KobeissiLetter/status/2129759444279963841",
           "is_kol": true,
           "sentiment": "neutral"
@@ -1009,500 +1298,197 @@
         {
           "author": "StockMKTNewz",
           "author_name": "StockMKTNewz",
-          "content": "Did you know that the US Stock Market used to be open on Saturdays until 1952",
-          "likes": 163,
-          "url": "https://x.com/StockMKTNewz/status/2129686541307986120",
+          "content": "*THE US STOCK MARKET IS NOW OFFICALLY OPEN FOR 23 HOURS A WEEKDAY",
+          "likes": 568,
+          "url": "https://x.com/StockMKTNewz/status/2129769685013107178",
           "is_kol": true,
           "sentiment": "neutral"
         },
         {
-          "author": "financialjuice",
-          "author_name": "financialjuice",
-          "content": "Nvidia shares dip as May 23 US stock trading begins",
-          "likes": 26,
-          "url": "https://x.com/financialjuice/status/2129758754816008205",
+          "author": "KobeissiLetter",
+          "author_name": "KobeissiLetter",
+          "content": "US consumer spending is struggling to outpace inflation:\n\nUS retail sales rose +0.2% MoM in October, down from +0.8% increase in September.\n\nAt the sa",
+          "likes": 507,
+          "url": "https://x.com/KobeissiLetter/status/2129814914227449934",
+          "is_kol": true,
+          "sentiment": "bullish"
+        }
+      ]
+    },
+    {
+      "theme": "黄金_贵金属",
+      "tweet_count": 10,
+      "engagement": 1663,
+      "kol_mentions": 10,
+      "signal_strength": 72.1,
+      "consensus": {
+        "consensus_score": 0.333,
+        "opinion_density": 0.3,
+        "kol_consensus": 0.333,
+        "bull_ratio": 0.1,
+        "bear_ratio": 0.2,
+        "neutral_ratio": 0.7,
+        "kol_weighted_sentiment": -0.097,
+        "engagement_weighted_sentiment": -0.071,
+        "bull_count": 1,
+        "bear_count": 2,
+        "neutral_count": 7,
+        "total_count": 10
+      },
+      "reliability": "可靠",
+      "sample_reliable": true,
+      "top_tweets": [
+        {
+          "author": "SawyerMerritt",
+          "author_name": "SawyerMerritt",
+          "content": "Tesla's 5 millionth vehicle at Giga Shanghai is a Cosmic Silver Model Y L https://t.co/ps3ppakw14",
+          "likes": 1082,
+          "url": "https://x.com/SawyerMerritt/status/2129811530220757216",
+          "is_kol": true,
+          "sentiment": "neutral"
+        },
+        {
+          "author": "Ole_S_Hansen",
+          "author_name": "Ole_S_Hansen",
+          "content": "Gold: China extends buying streak to 25 consecutive months\n\nChina increased its official gold reserves for a 25th consecutive month in November, even ",
+          "likes": 110,
+          "url": "https://x.com/Ole_S_Hansen/status/2129890463414980971",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "goldseek",
+          "author_name": "goldseek",
+          "content": "🔥 72 Million Silver ounces to be purchased and added in January…",
+          "likes": 100,
+          "url": "https://x.com/goldseek/status/2129857153838264600",
           "is_kol": true,
           "sentiment": "neutral"
         }
       ]
     },
     {
-      "theme": "黄金_贵金属",
-      "tweet_count": 2,
-      "engagement": 13,
-      "kol_mentions": 2,
-      "signal_strength": 25.5,
+      "theme": "美债_固定收益",
+      "tweet_count": 3,
+      "engagement": 152,
+      "kol_mentions": 3,
+      "signal_strength": 27.4,
       "consensus": {
         "consensus_score": 0.0,
-        "opinion_density": 0.0,
+        "opinion_density": 0.667,
         "kol_consensus": 0.0,
-        "bull_ratio": 0.0,
-        "bear_ratio": 0.0,
-        "neutral_ratio": 1.0,
-        "kol_weighted_sentiment": 0.071,
-        "engagement_weighted_sentiment": 0.074,
-        "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 2,
-        "total_count": 2
+        "bull_ratio": 0.333,
+        "bear_ratio": 0.333,
+        "neutral_ratio": 0.333,
+        "kol_weighted_sentiment": 0.19,
+        "engagement_weighted_sentiment": -0.369,
+        "bull_count": 1,
+        "bear_count": 1,
+        "neutral_count": 1,
+        "total_count": 3
       },
       "reliability": "数据不足",
       "sample_reliable": false,
       "top_tweets": [
         {
-          "author": "MikeZaccardi",
-          "author_name": "MikeZaccardi",
-          "content": "Week ahead... quiet Monday... Fed Weds... CPI Thurs\nGoldman sees headline -0.18%, core +0.16%... 3.64% headline YoY, 2.84% core\n\nGoolsbee, Barkin, Wal",
-          "likes": 7,
-          "url": "https://x.com/MikeZaccardi/status/2129709287161098718",
+          "author": "DeItAone",
+          "author_name": "DeItAone",
+          "content": "WE DON'T SEE ANY SIGN OF A DISORDERLY MARKET SELLOFF IN AI SECTOR-BANK FOR INTERNATIONAL SETTLEMENTS\n\nSURGE IN AI DEBT ISSUANCE HAS ONLY HAD 'VERY LIM",
+          "likes": 109,
+          "url": "https://x.com/DeItAone/status/2129909000078537062",
+          "is_kol": true,
+          "sentiment": "bearish"
+        },
+        {
+          "author": "SCMPNews",
+          "author_name": "SCMPNews",
+          "content": "Vice-Premier Zhang Guoqing to replace ousted Shanghai party chief https://t.co/RnPZl5eq6v",
+          "likes": 15,
+          "url": "https://x.com/SCMPNews/status/2129881823282925902",
           "is_kol": true,
           "sentiment": "neutral"
         },
         {
-          "author": "Sino_Market",
-          "author_name": "Sino_Market",
-          "content": "🇭🇰📈Hong Kong shares opened higher, with the HSI up 0.29% and the Hang Seng Tech Index up 0.01%. Large language models, gold and lithium battery stocks",
-          "likes": 3,
-          "url": "https://x.com/Sino_Market/status/2129749952083677415",
+          "author": "caixin",
+          "author_name": "caixin",
+          "content": "China’s growth could reach 4.5% in 2027 as domestic demand replaces exports as the main driver, with fiscal policy playing a crucial role, Deutsche Ba",
+          "likes": 4,
+          "url": "https://x.com/caixin/status/2129863497936703539",
           "is_kol": true,
-          "sentiment": "neutral"
+          "sentiment": "bullish"
         }
       ]
     }
   ],
   "top_tweets": [
     {
-      "author": "SawyerMerritt",
-      "author_name": "SawyerMerritt",
-      "content": "Elon Musk in new interview on his wealth:\n\n\"My so-called \"wealth\" is just shares in the companies that I've built. Almost entirely Tesla and SpaceX. It's not like I've got some vast amount of cash. It's not that I have a trillion actual dollars, it's that my percentage ownership",
-      "likes": 67,
-      "reposts": 8,
-      "replies": 0,
-      "views": 4881,
-      "created_at": "2026-12-07T02:22:23+00:00",
-      "url": "https://x.com/SawyerMerritt/status/2129763423340892330",
-      "assets": [
-        [
-          "TSLA",
-          "特斯拉"
-        ]
-      ],
-      "themes": [
-        "原油_能源",
-        "外汇_汇率"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "S. Korea central bank says sells 91-day monetary stabilization bonds at 3.280% yield",
-      "likes": 7,
-      "reposts": 0,
-      "replies": 0,
-      "views": 19329,
-      "created_at": "2026-12-07T02:15:35+00:00",
-      "url": "https://x.com/financialjuice/status/2129761710416228414",
-      "assets": [],
-      "themes": [
-        "宏观_利率政策"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.5
-    },
-    {
-      "author": "KobeissiLetter",
-      "author_name": "KobeissiLetter",
-      "content": "BREAKING: The Nasdaq and NYSE Arca have officially transitioned to 23-hour trading, 5 days a week.\n\nUS stocks will now trade from 9 PM ET on Sunday through 8 PM ET on Friday, with just a 1-hour daily pause for maintenance.\n\nThis marks the most significant change to US stock",
-      "likes": 870,
-      "reposts": 108,
-      "replies": 76,
-      "views": 59698,
-      "created_at": "2026-12-07T02:06:35+00:00",
-      "url": "https://x.com/KobeissiLetter/status/2129759444279963841",
-      "assets": [],
-      "themes": [
-        "AI_科技",
-        "美股_大盘"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "steve_hanke",
-      "author_name": "steve_hanke",
-      "content": "#IranWatch🇮🇷: Today, I measure Iran’s inflation at a CRUSHING 156%/yr.\n\nThat is the WORLD’S 3RD HIGHEST rate, only behind Sudan (1st), and Venezuela (2nd).\n\nI REMAIN THE ONLY ACCURATE SOURCE FOR INFLATION MEASUREMENTS IN IRAN. https://t.co/z1x5ycHvVh",
-      "likes": 11,
-      "reposts": 3,
-      "replies": 0,
-      "views": 3565,
-      "created_at": "2026-12-07T02:05:00+00:00",
-      "url": "https://x.com/steve_hanke/status/2129759046181757194",
-      "assets": [],
-      "themes": [
-        "宏观_利率政策",
-        "地缘政治"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "Nvidia shares dip as May 23 US stock trading begins",
-      "likes": 26,
-      "reposts": 2,
-      "replies": 10,
-      "views": 28308,
-      "created_at": "2026-12-07T02:03:50+00:00",
-      "url": "https://x.com/financialjuice/status/2129758754816008205",
-      "assets": [
-        [
-          "NVDA",
-          "英伟达"
-        ]
-      ],
-      "themes": [
-        "AI_科技",
-        "美股_大盘"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "Sino_Market",
-      "author_name": "Sino_Market",
-      "content": "🇨🇳🇺🇸China quantum technology stocks open lower; NSA seeks limits on AI cryptography work\nChina’s A-share quantum technology stocks opened lower, with Xiongdi Technology down nearly 6% and QuantumCTek, Guochuang Software, Forstar, Chutian Dragon and GUANGZHOU WEIDE INFORMATION",
-      "likes": 8,
-      "reposts": 4,
-      "replies": 1,
-      "views": 4589,
-      "created_at": "2026-12-07T01:38:48+00:00",
-      "url": "https://x.com/Sino_Market/status/2129752455558918395",
-      "assets": [],
-      "themes": [
-        "加密货币",
-        "地缘政治"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.333
-    },
-    {
-      "author": "SCMPNews",
-      "author_name": "SCMPNews",
-      "content": "Does Tesla have to dispose of its Shanghai assembly amid merger talks with SpaceX?\nhttps://t.co/DJOZ5hLZ0r",
-      "likes": 2,
-      "reposts": 0,
-      "replies": 0,
-      "views": 2128,
-      "created_at": "2026-12-07T01:31:28+00:00",
-      "url": "https://x.com/SCMPNews/status/2129750607640895583",
-      "assets": [
-        [
-          "TSLA",
-          "特斯拉"
-        ]
-      ],
-      "themes": [
-        "原油_能源",
-        "公司_财报"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "China cbank injects 340.5 bln yuan via overnight reverse repos at 1.25%: statement",
-      "likes": 12,
-      "reposts": 0,
-      "replies": 2,
-      "views": 26777,
-      "created_at": "2026-12-07T01:30:36+00:00",
-      "url": "https://x.com/financialjuice/status/2129750390644027473",
-      "assets": [],
-      "themes": [
-        "原油_能源",
-        "外汇_汇率"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "Sino_Market",
-      "author_name": "Sino_Market",
-      "content": "🇭🇰📈Hong Kong shares opened higher, with the HSI up 0.29% and the Hang Seng Tech Index up 0.01%. Large language models, gold and lithium battery stocks led gains; MiniMax-W rose more than 5%. \n\nMiniMax Founder Yan Junjie said China faces a severe HBM shortage, prompting the https://t.co/eBZ1GMLzsv",
+      "author": "StockMKTNewz",
+      "author_name": "StockMKTNewz",
+      "content": "Accenture $ACN just fired its CEO for the Americas for cause after ‌an independent review found he had an undisclosed personal ​relationship with an employee - Reuters https://t.co/Q6nutTIUXj",
       "likes": 3,
-      "reposts": 1,
-      "replies": 0,
-      "views": 4094,
-      "created_at": "2026-12-07T01:28:52+00:00",
-      "url": "https://x.com/Sino_Market/status/2129749952083677415",
+      "reposts": 0,
+      "replies": 1,
+      "views": 3710,
+      "created_at": "2026-12-07T13:13:59+00:00",
+      "url": "https://x.com/StockMKTNewz/status/2129927400611799484",
       "assets": [
         [
-          "XAU",
-          "黄金"
+          "ACN",
+          "ACN"
         ]
       ],
       "themes": [
-        "原油_能源",
-        "黄金_贵金属",
-        "A股_港股"
+        "原油_能源"
       ],
       "quality_score": 0.0,
       "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.143,
-      "sentiment_intensity": 1.0
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.167
     },
     {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "China central bank injects 304.5 billion yuan via overnight reverse repos at 1.25%: statement",
-      "likes": 19,
-      "reposts": 2,
-      "replies": 1,
-      "views": 25726,
-      "created_at": "2026-12-07T01:21:48+00:00",
-      "url": "https://x.com/financialjuice/status/2129748175829532761",
-      "assets": [],
-      "themes": [
-        "原油_能源",
-        "宏观_利率政策",
-        "外汇_汇率"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "ripster47",
-      "author_name": "ripster47",
-      "content": "🚨 New Overnight Session Explained:\n\nOvernight stock trading isn't new. BOATS (Blue Ocean) has run 8 PM–4 AM ET since 2021, and Robinhood, Webull and IBKR route there.\nWhat's new tonight is Nasdaq, NYSE Arca and Cboe opening their own sessions at 9 PM ET. Trades hit the tape in https://t.co/ogR09NcJ9T",
-      "likes": 65,
+      "author": "StockMKTNewz",
+      "author_name": "StockMKTNewz",
+      "content": "BLOOMBERG INTELLIGENCE JUST CUT ITS FORECASTS FOR AI DATA CENTER SPEND THROUGH 2030\n\nNeocloud capex from 2027 to 2030 is now expected to total $754.8 billion, down from Bloomberg Intelligence's prior forecast of $1.27 trillion (-40%).\n\nHyperscaler spending, including Microsoft https://t.co/VE6FmNPtS2",
+      "likes": 46,
       "reposts": 7,
       "replies": 8,
-      "views": 17495,
-      "created_at": "2026-12-07T01:17:40+00:00",
-      "url": "https://x.com/ripster47/status/2129747133473448054",
-      "assets": [],
+      "views": 11168,
+      "created_at": "2026-12-07T13:03:33+00:00",
+      "url": "https://x.com/StockMKTNewz/status/2129924778064535908",
+      "assets": [
+        [
+          "MSFT",
+          "微软"
+        ]
+      ],
       "themes": [
         "AI_科技"
       ],
       "quality_score": 0.0,
       "is_kol": true,
-      "sentiment": "bullish",
-      "sentiment_score": 1.0,
-      "sentiment_intensity": 0.167
-    },
-    {
-      "author": "SawyerMerritt",
-      "author_name": "SawyerMerritt",
-      "content": "Tesla FSD subscriptions will likely cross 2 million this quarter, which would equate to $1.4 billion in annualized revenue, up ~3x from Q1 2026. https://t.co/G9wlFtkKD7",
-      "likes": 868,
-      "reposts": 60,
-      "replies": 53,
-      "views": 28772,
-      "created_at": "2026-12-07T01:15:44+00:00",
-      "url": "https://x.com/SawyerMerritt/status/2129746647026643000",
-      "assets": [
-        [
-          "TSLA",
-          "特斯拉"
-        ]
-      ],
-      "themes": [
-        "原油_能源",
-        "公司_财报"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "sentiment_intensity": 0.0
-    },
-    {
-      "author": "SawyerMerritt",
-      "author_name": "SawyerMerritt",
-      "content": "Q4 2026 is shaping up to be a record quarter for Tesla’s FSD and Robotaxi programs:\n\n• FSD Supervised got approved in four new European countries\n• Crossed 1,000 Cybercabs operating in Texas, up 3.5x from the start of the quarter.\n• Unsupervised Robotaxi rides launched in two https://t.co/1wjgfqc6X5",
-      "likes": 546,
-      "reposts": 55,
-      "replies": 36,
-      "views": 26804,
-      "created_at": "2026-12-07T01:13:14+00:00",
-      "url": "https://x.com/SawyerMerritt/status/2129746019000971335",
-      "assets": [
-        [
-          "TSLA",
-          "特斯拉"
-        ]
-      ],
-      "themes": [
-        "外汇_汇率",
-        "原油_能源"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "biancoresearch",
-      "author_name": "biancoresearch",
-      "content": "Customers of Principal Financial Group have had trouble accessing their money the last several days (repost).\n\nAnd now this red headline is crossing on Bloomberg terminals now.\n\n*LG ENERGY HALTS ALL GLOBAL OUTPUT AFTER CYBERATTACK",
-      "likes": 202,
-      "reposts": 44,
-      "replies": 18,
-      "views": 30361,
-      "created_at": "2026-12-07T01:12:28+00:00",
-      "url": "https://x.com/biancoresearch/status/2129745824699850956",
-      "assets": [],
-      "themes": [
-        "原油_能源"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bearish",
-      "sentiment_score": -1.0,
-      "sentiment_intensity": 0.167
-    },
-    {
-      "author": "BillAckman",
-      "author_name": "BillAckman",
-      "content": "RT @Ryanrz: Nobody helped Jacky Liang while he was being beat to death by three teenagers. Nobody. \n\nIn part, this is because NY has shown…",
-      "likes": 0,
-      "reposts": 153,
-      "replies": 0,
-      "views": 7850,
-      "created_at": "2026-12-07T01:05:18+00:00",
-      "url": "https://x.com/BillAckman/status/2129744024953106939",
-      "assets": [],
-      "themes": [
-        "公司_财报"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "bullish",
-      "sentiment_score": 1.0,
-      "sentiment_intensity": 0.5
     },
     {
       "author": "financialjuice",
       "author_name": "financialjuice",
-      "content": "LG Energy Solution to suspend all of its plants in South Korea and globally; suspension due to cyberattacks on December 6",
-      "likes": 71,
-      "reposts": 29,
-      "replies": 7,
-      "views": 33483,
-      "created_at": "2026-12-07T01:02:10+00:00",
-      "url": "https://x.com/financialjuice/status/2129743235064971320",
-      "assets": [
-        [
-          "SOL",
-          "Solana"
-        ]
-      ],
-      "themes": [
-        "加密货币"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "MikeZaccardi",
-      "author_name": "MikeZaccardi",
-      "content": "$NVDA $137 https://t.co/LtmE3E3SZg",
-      "likes": 9,
-      "reposts": 0,
+      "content": "Strategy buys 500 bitcoin for an avg. purchase price $48,270, aggregate purchase price $24.1m, Nov. 30 to Dec. 6",
+      "likes": 10,
+      "reposts": 3,
       "replies": 2,
-      "views": 3833,
-      "created_at": "2026-12-07T01:02:07+00:00",
-      "url": "https://x.com/MikeZaccardi/status/2129743223958421964",
+      "views": 17008,
+      "created_at": "2026-12-07T13:01:53+00:00",
+      "url": "https://x.com/financialjuice/status/2129924355664535967",
       "assets": [
         [
-          "NVDA",
-          "英伟达"
-        ]
-      ],
-      "themes": [
-        "AI_科技"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "LG Energy Solution to suspend all of its plants in South Korea and globally",
-      "likes": 21,
-      "reposts": 9,
-      "replies": 1,
-      "views": 24812,
-      "created_at": "2026-12-07T01:02:01+00:00",
-      "url": "https://x.com/financialjuice/status/2129743198708801595",
-      "assets": [
-        [
-          "SOL",
-          "Solana"
+          "BTC",
+          "比特币"
         ]
       ],
       "themes": [
         "加密货币"
-      ],
-      "quality_score": 0.0,
-      "is_kol": true,
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_intensity": 0.0
-    },
-    {
-      "author": "financialjuice",
-      "author_name": "financialjuice",
-      "content": "Taiwan overnight interbank rate starts at 0.805% vs 0.805% in previous session",
-      "likes": 5,
-      "reposts": 1,
-      "replies": 0,
-      "views": 23619,
-      "created_at": "2026-12-07T01:01:52+00:00",
-      "url": "https://x.com/financialjuice/status/2129743161090355326",
-      "assets": [],
-      "themes": [
-        "原油_能源",
-        "地缘政治"
       ],
       "quality_score": 0.0,
       "is_kol": true,
@@ -1513,15 +1499,150 @@
     {
       "author": "unusual_whales",
       "author_name": "unusual_whales",
-      "content": "Warren Buffett:\n\n\"It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently.\"",
-      "likes": 1128,
-      "reposts": 90,
-      "replies": 65,
-      "views": 110334,
-      "created_at": "2026-12-07T01:01:00+00:00",
-      "url": "https://x.com/unusual_whales/status/2129742940075397407",
+      "content": "Standard Chartered has cut its year-end 2026 bitcoin price target to $60,000 from $100,000 and halved its targets for 2027 through 2030, citing growing AI and quantum computing risks",
+      "likes": 50,
+      "reposts": 7,
+      "replies": 20,
+      "views": 38273,
+      "created_at": "2026-12-07T12:57:00+00:00",
+      "url": "https://x.com/unusual_whales/status/2129923128256049230",
+      "assets": [
+        [
+          "BTC",
+          "比特币"
+        ]
+      ],
+      "themes": [
+        "加密货币"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.333
+    },
+    {
+      "author": "bespokeinvest",
+      "author_name": "bespokeinvest",
+      "content": "Guess the chart.  Hint: it's a retailer https://t.co/LvmO5C6JXX",
+      "likes": 0,
+      "reposts": 1,
+      "replies": 2,
+      "views": 2087,
+      "created_at": "2026-12-07T12:54:11+00:00",
+      "url": "https://x.com/bespokeinvest/status/2129922420962156794",
       "assets": [],
       "themes": [
+        "美股_大盘"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "MikeZaccardi",
+      "author_name": "MikeZaccardi",
+      "content": "Savita BofA: Mid Cycle flirting with Late Cycle, so own quality, dividends\n-Momentum meltdown continues, Value leads\n-10y Tsy ain’t bad vs. implied index returns (-1% p.a.\n-Get paid to wait: Health Care stocks, IG cyclicals",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "views": 100,
+      "created_at": "2026-12-07T12:46:00+00:00",
+      "url": "https://x.com/MikeZaccardi/status/2129920358681632999",
+      "assets": [],
+      "themes": [
+        "公司_财报"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.667
+    },
+    {
+      "author": "MikeZaccardi",
+      "author_name": "MikeZaccardi",
+      "content": "Savita BofA: The S&amp;P 500 is statistically expensive on 18 of 20 metrics, and trades rich versus its Tech Bubble metrics on 5 of 20. \n\nBut comparing today’s index valuation to that of the 80s, 90s, 2000s and 2010s is “apples to oranges” https://t.co/eSZqAppPr2",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 0,
+      "views": 689,
+      "created_at": "2026-12-07T12:43:30+00:00",
+      "url": "https://x.com/MikeZaccardi/status/2129919732237185296",
+      "assets": [
+        [
+          "AAPL",
+          "苹果"
+        ]
+      ],
+      "themes": [
+        "AI_科技",
+        "公司_财报"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.5
+    },
+    {
+      "author": "StockMKTNewz",
+      "author_name": "StockMKTNewz",
+      "content": "The United States 🇺🇸 government plans to further ease regulations as it aims for 10,000 federally licensed rocket launches annually by 2035\n\nThe Transportation Department is set to unveil two proposed Federal Aviation Administration rule changes\n\n- The first would exempt launch https://t.co/ee1UxoP5A6",
+      "likes": 42,
+      "reposts": 4,
+      "replies": 4,
+      "views": 15737,
+      "created_at": "2026-12-07T12:41:42+00:00",
+      "url": "https://x.com/StockMKTNewz/status/2129919276664455659",
+      "assets": [],
+      "themes": [
+        "宏观_利率政策"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bullish",
+      "sentiment_score": 1.0,
+      "sentiment_intensity": 0.333
+    },
+    {
+      "author": "MikeZaccardi",
+      "author_name": "MikeZaccardi",
+      "content": "BofA Section 301 tariffs could raise the US effective tariff rate to nearly 10%. Chart JPMAM\n\n'The measures could therefore recoup a large share of lost revenues but risks to inflation and the fiscal outlook are modest.' https://t.co/E0jw3DLfWm",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 1,
+      "views": 904,
+      "created_at": "2026-12-07T12:41:00+00:00",
+      "url": "https://x.com/MikeZaccardi/status/2129919102672142821",
+      "assets": [],
+      "themes": [
+        "原油_能源",
+        "宏观_利率政策",
+        "公司_财报",
+        "地缘政治"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.167
+    },
+    {
+      "author": "caixin",
+      "author_name": "caixin",
+      "content": "China’s new tax regime for offshore trusts has generated some 160 billion yuan in taxes in under four months, but legal experts are calling for changes to rules they say could conflict with existing laws and impose onerous financial burdens on taxpayers. https://t.co/l1sMvYpOzl",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "views": 335,
+      "created_at": "2026-12-07T12:41:00+00:00",
+      "url": "https://x.com/caixin/status/2129919100713607455",
+      "assets": [],
+      "themes": [
+        "外汇_汇率",
         "地缘政治"
       ],
       "quality_score": 0.0,
@@ -1529,6 +1650,239 @@
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "sentiment_intensity": 0.0
+    },
+    {
+      "author": "DeItAone",
+      "author_name": "DeItAone",
+      "content": "bitcoin:native  - DEUTSCHE BANK WARNS BITCOIN FACES RISKS BEYOND QUANTUM COMPUTING\n\nDeutsche Bank says Bitcoin faces mounting pressure from Fed tightening, record ETF outflows and competition from AI infrastructure.\n\nBitcoin recently fell below $41,000, before recovering above",
+      "likes": 99,
+      "reposts": 19,
+      "replies": 24,
+      "views": 45318,
+      "created_at": "2026-12-07T12:37:34+00:00",
+      "url": "https://x.com/DeItAone/status/2129918235847876839",
+      "assets": [
+        [
+          "BTC",
+          "比特币"
+        ]
+      ],
+      "themes": [
+        "加密货币",
+        "宏观_利率政策",
+        "地缘政治"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.333
+    },
+    {
+      "author": "LiveSquawk",
+      "author_name": "LiveSquawk",
+      "content": "RT @MikeZaccardi: GS: we expect inflation to reaccelerate temporarily in January. We forecast core CPI of 0.31% and core PCE of 0.32%, prim…",
+      "likes": 0,
+      "reposts": 3,
+      "replies": 0,
+      "views": 3265,
+      "created_at": "2026-12-07T12:36:53+00:00",
+      "url": "https://x.com/LiveSquawk/status/2129918067153277281",
+      "assets": [],
+      "themes": [
+        "宏观_利率政策"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "MikeZaccardi",
+      "author_name": "MikeZaccardi",
+      "content": "GS: we expect inflation to reaccelerate temporarily in January. We forecast core CPI of 0.31% and core PCE of 0.32%, primarily reflecting a boost from outsized start-of-the-year price increases\n\nthe new \"January Effect\" https://t.co/jmqlh9Bte0",
+      "likes": 11,
+      "reposts": 2,
+      "replies": 0,
+      "views": 2814,
+      "created_at": "2026-12-07T12:36:00+00:00",
+      "url": "https://x.com/MikeZaccardi/status/2129917844041179580",
+      "assets": [],
+      "themes": [
+        "宏观_利率政策"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "DeItAone",
+      "author_name": "DeItAone",
+      "content": "$TSLA  - SPACEX CONFIRMS END OF TESLA MERGER TALKS\n\nSpaceX has formally discontinued its evaluation of a potential merger with Tesla, according to an SEC filing.\n\nThe companies failed to reach an agreement on valuation and other transaction terms.\n\nSpaceX will continue pursuing",
+      "likes": 148,
+      "reposts": 24,
+      "replies": 17,
+      "views": 52645,
+      "created_at": "2026-12-07T12:34:43+00:00",
+      "url": "https://x.com/DeItAone/status/2129917520366686703",
+      "assets": [
+        [
+          "TSLA",
+          "特斯拉"
+        ]
+      ],
+      "themes": [
+        "原油_能源",
+        "公司_财报"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "DeItAone",
+      "author_name": "DeItAone",
+      "content": "$NVDA  - BAIRD CUTS NVIDIA PRICE TARGET BY 23% TO $154\n\nBaird's Tristan Gerra lowered Nvidia's price target to $154 from $200, maintaining a Neutral rating.\n\nThe analyst warned that restricted China-related demand may leave excess GPU capacity that U.S. hyperscalers cannot",
+      "likes": 124,
+      "reposts": 25,
+      "replies": 17,
+      "views": 53525,
+      "created_at": "2026-12-07T12:34:33+00:00",
+      "url": "https://x.com/DeItAone/status/2129917477463245304",
+      "assets": [
+        [
+          "NVDA",
+          "英伟达"
+        ]
+      ],
+      "themes": [
+        "AI_科技",
+        "地缘政治"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bearish",
+      "sentiment_score": -1.0,
+      "sentiment_intensity": 0.5
+    },
+    {
+      "author": "tj_research",
+      "author_name": "tj_research",
+      "content": "把收购溢价去了，从来我就不希望合并，合并谈崩说明特斯拉的要价对SpaceX过高，怎么看对特斯拉投资者都是好事。\n特斯拉进入回报期，SpaceX进入投资期。",
+      "likes": 70,
+      "reposts": 1,
+      "replies": 16,
+      "views": 9490,
+      "created_at": "2026-12-07T12:33:54+00:00",
+      "url": "https://x.com/tj_research/status/2129917313281593804",
+      "assets": [],
+      "themes": [
+        "公司_财报"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "MikeZaccardi",
+      "author_name": "MikeZaccardi",
+      "content": "GS: $VIX futures term structure vs. VIX historical seasonality... low-mid 20s $VIX priced in through 1H27 https://t.co/AjW8Unl8Ns",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "views": 1256,
+      "created_at": "2026-12-07T12:33:30+00:00",
+      "url": "https://x.com/MikeZaccardi/status/2129917215050785278",
+      "assets": [
+        [
+          "VIX",
+          "恐慌指数"
+        ]
+      ],
+      "themes": [
+        "美股_大盘"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "StockMKTNewz",
+      "author_name": "StockMKTNewz",
+      "content": "Here is the full statement just put out by SpaceX $SPCX:\n\n\"We previously disclosed that a special committee of our board of directors was evaluating a potential combination between SpaceX and Tesla. Following discussions, the parties were unable to reach agreement on price and",
+      "likes": 131,
+      "reposts": 14,
+      "replies": 12,
+      "views": 25003,
+      "created_at": "2026-12-07T12:31:16+00:00",
+      "url": "https://x.com/StockMKTNewz/status/2129916651692785873",
+      "assets": [
+        [
+          "SPCX",
+          "SPCX"
+        ],
+        [
+          "TSLA",
+          "特斯拉"
+        ]
+      ],
+      "themes": [
+        "原油_能源"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "MikeZaccardi",
+      "author_name": "MikeZaccardi",
+      "content": "Not a ton of implied vol priced into Wednesday's Fed decision.. actually a touch more for the CPI report GS https://t.co/E25bfEJcZZ",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "views": 1333,
+      "created_at": "2026-12-07T12:31:00+00:00",
+      "url": "https://x.com/MikeZaccardi/status/2129916585477333195",
+      "assets": [],
+      "themes": [
+        "宏观_利率政策"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_intensity": 0.0
+    },
+    {
+      "author": "LizAnnSonders",
+      "author_name": "LizAnnSonders",
+      "content": "Profitable small caps continue to significantly outperform non-profitable ones YTD by more than 18 percentage points (former handily outperforming S&amp;P 500, too)\n\nSource: Bloomberg, as of 12/4/2026. Profitable companies have trailing 12-month earnings per share greater than $0. https://t.co/2X8FOmHoqE",
+      "likes": 23,
+      "reposts": 1,
+      "replies": 6,
+      "views": 5406,
+      "created_at": "2026-12-07T12:30:21+00:00",
+      "url": "https://x.com/LizAnnSonders/status/2129916419731030139",
+      "assets": [],
+      "themes": [
+        "公司_财报"
+      ],
+      "quality_score": 0.0,
+      "is_kol": true,
+      "sentiment": "bullish",
+      "sentiment_score": 1.0,
+      "sentiment_intensity": 0.5
     }
   ],
   "kol_summary": [
@@ -1549,6 +1903,39 @@
       ],
       "sentiment": "bearish",
       "sentiment_score": -1.0
+    },
+    {
+      "author": "KobeissiLetter",
+      "author_name": "KobeissiLetter",
+      "content": "BREAKING: The Nasdaq and NYSE Arca have officially transitioned to 23-hour trading, 5 days a week.\n\nUS stocks will now trade from 9 PM ET on Sunday through 8 PM ET on Friday, with just a 1-hour daily pause for maintenance.\n\nThis marks the most significant change to US stock",
+      "likes": 6079,
+      "url": "https://x.com/KobeissiLetter/status/2129759444279963841",
+      "assets": [],
+      "themes": [
+        "AI_科技",
+        "美股_大盘"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
+    },
+    {
+      "author": "SawyerMerritt",
+      "author_name": "SawyerMerritt",
+      "content": "Elon Musk in new interview on his wealth:\n\n\"My so-called \"wealth\" is just shares in the companies that I've built. Almost entirely Tesla and SpaceX. It's not like I've got some vast amount of cash. It's not that I have a trillion actual dollars, it's that my percentage ownership",
+      "likes": 4552,
+      "url": "https://x.com/SawyerMerritt/status/2129763423340892330",
+      "assets": [
+        [
+          "TSLA",
+          "特斯拉"
+        ]
+      ],
+      "themes": [
+        "原油_能源",
+        "外汇_汇率"
+      ],
+      "sentiment": "neutral",
+      "sentiment_score": 0.0
     },
     {
       "author": "KobeissiLetter",
@@ -1727,46 +2114,20 @@
     {
       "author": "unusual_whales",
       "author_name": "unusual_whales",
-      "content": "Trump: \"Nvidia is all about Jensen. It's all about him. Without him, I don't think there would be a Nvidia.\"\n\n\"I saw nothing criminal, certainly,\" Trump added. \"I'd like to see the hearings end.\"",
-      "likes": 1336,
-      "url": "https://x.com/unusual_whales/status/2129667442544705814",
-      "assets": [
-        [
-          "NVDA",
-          "英伟达"
-        ]
-      ],
-      "themes": [
-        "AI_科技"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0.0
-    },
-    {
-      "author": "RaoulGMI",
-      "author_name": "RaoulGMI",
-      "content": "Welcome to the rodeo.\n\nThis is how it feels at every market low... like the whole fucking thing was a waste of time, and I'm an idiot for being part of it. I should never have listened to somebody on X. My whole life's fucked right now because I put money into this, and I'm down, https://t.co/KIPBgIxeUL",
-      "likes": 1300,
-      "url": "https://x.com/RaoulGMI/status/2129673688329158996",
+      "content": "OpenAI CFO Sarah Friar says ChatGPT's $3 billion annual ad revenue run rate came from taking one day of sales and multiplying it by 365, per Axios.\n\nThe day: Cyber Monday, one of the biggest shopping days of the year.",
+      "likes": 1414,
+      "url": "https://x.com/unusual_whales/status/2129908027738251270",
       "assets": [],
       "themes": [
-        "原油_能源"
-      ],
-      "sentiment": "neutral",
-      "sentiment_score": 0.0
-    },
-    {
-      "author": "unusual_whales",
-      "author_name": "unusual_whales",
-      "content": "Warren Buffett:\n\n\"It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently.\"",
-      "likes": 1128,
-      "url": "https://x.com/unusual_whales/status/2129742940075397407",
-      "assets": [],
-      "themes": [
-        "地缘政治"
+        "AI_科技",
+        "原油_能源",
+        "宏观_利率政策",
+        "公司_财报"
       ],
       "sentiment": "neutral",
       "sentiment_score": 0.0
     }
-  ]
+  ],
+  "source": "hybrid",
+  "version": "2.0-hybrid"
 }
